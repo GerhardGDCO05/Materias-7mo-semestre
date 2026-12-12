@@ -1,0 +1,185 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace AcademicReports;
+
+public sealed record Student(string Id, string Name, string Email, IReadOnlyList<int> Grades);
+public sealed record GradeSummary(decimal Average, string Status);
+public sealed record ReportRequest(Student Student, string FormatCode, bool SendEmail);
+
+// SRP: regla académica aislada (no archivos ni comunicaciones).
+public interface IGradeCalculator
+{
+    GradeSummary Calculate(Student student);
+}
+public sealed class GradeCalculator : IGradeCalculator
+{
+    public GradeSummary Calculate(Student student)
+    {
+        ArgumentNullException.ThrowIfNull(student);
+        if (student.Grades is null || student.Grades.Count == 0)
+            throw new ArgumentException("El alumno debe tener calificaciones.", nameof(student));
+        if (student.Grades.Any(g => g is < 0 or > 100))
+            throw new ArgumentException("Las calificaciones deben estar entre 0 y 100.");
+
+        decimal average = student.Grades.Sum(g => (decimal)g) / student.Grades.Count;
+        string status = average >= 90 ? "Excellent" : average >= 70 ? "Approved" : "Failed";
+        return new(average, status);
+    }
+}
+
+// Strategy + OCP: formatos nuevos = nuevas implementaciones de la interfaz.
+public interface IReportFormatter
+{
+    string Code { get; }
+    string Extension { get; }
+    string Format(Student student, GradeSummary summary);
+}
+public sealed class CsvReportFormatter : IReportFormatter
+{
+    public string Code => "CSV";
+    public string Extension => "csv";
+    public string Format(Student student, GradeSummary summary)
+    {
+        static string Escape(string value) => $"\"{value.Replace("\"", "\"\"")}\"";
+        return string.Join(",", Escape(student.Id), Escape(student.Name),
+            summary.Average.ToString(CultureInfo.InvariantCulture), Escape(summary.Status));
+    }
+}
+public sealed class TxtReportFormatter : IReportFormatter
+{
+    public string Code => "TXT";
+    public string Extension => "txt";
+    public string Format(Student student, GradeSummary summary) =>
+        $"Student: {student.Name}{Environment.NewLine}" +
+        $"Average: {summary.Average:0.##}{Environment.NewLine}" +
+        $"Status: {summary.Status}";
+}
+public interface IReportFormatterResolver
+{
+    IReportFormatter Resolve(string formatCode);
+}
+public sealed class ReportFormatterResolver : IReportFormatterResolver
+{
+    private readonly Dictionary<string, IReportFormatter> _formatters;
+    public ReportFormatterResolver(IEnumerable<IReportFormatter> formatters)
+    {
+        _formatters = formatters.ToDictionary(f => f.Code, StringComparer.OrdinalIgnoreCase);
+    }
+    public IReportFormatter Resolve(string formatCode)
+    {
+        if (string.IsNullOrWhiteSpace(formatCode) ||
+            !_formatters.TryGetValue(formatCode, out var formatter))
+            throw new NotSupportedException($"Formato no soportado: {formatCode}");
+        return formatter;
+    }
+}
+
+// ISP + LSP: contratos separados; ningún almacenamiento promete enviar correos.
+public interface IReportStorage
+{
+    Task SaveAsync(string fileName, string content, CancellationToken ct);
+}
+public interface IEmailSender
+{
+    Task SendAsync(string email, string content, CancellationToken ct);
+}
+public interface IClock
+{
+    DateTimeOffset UtcNow { get; }
+}
+public interface IReportLogger
+{
+    void Info(string message);
+}
+
+// DIP: todas las colaboraciones se inyectan; no se crean concreciones aquí.
+public sealed class StudentReportService
+{
+    private readonly IGradeCalculator _grades;
+    private readonly IReportFormatterResolver _formatters;
+    private readonly IReportStorage _storage;
+    private readonly IEmailSender _emails;
+    private readonly IClock _clock;
+    private readonly IReportLogger _logger;
+
+    public StudentReportService(IGradeCalculator grades, IReportFormatterResolver formatters,
+        IReportStorage storage, IEmailSender emails, IClock clock, IReportLogger logger)
+    {
+        _grades = grades;
+        _formatters = formatters;
+        _storage = storage;
+        _emails = emails;
+        _clock = clock;
+        _logger = logger;
+    }
+
+    public async Task GenerateAsync(ReportRequest request, CancellationToken ct = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        ArgumentNullException.ThrowIfNull(request.Student);
+        if (string.IsNullOrWhiteSpace(request.Student.Id))
+            throw new ArgumentException("Falta el identificador del estudiante.");
+        if (request.SendEmail && string.IsNullOrWhiteSpace(request.Student.Email))
+            throw new ArgumentException("Falta correo electrónico del estudiante.");
+
+        var grade = _grades.Calculate(request.Student);
+        var formatter = _formatters.Resolve(request.FormatCode);
+        var report = formatter.Format(request.Student, grade);
+        await _storage.SaveAsync($"{request.Student.Id}.{formatter.Extension}", report, ct);
+        if (request.SendEmail)
+            await _emails.SendAsync(request.Student.Email, report, ct);
+        _logger.Info($"Reporte generado en {_clock.UtcNow:O}");
+    }
+}
+
+// Dobles de prueba: permiten verificar el servicio sin archivos, APIs ni reloj real.
+public sealed class InMemoryReportStorage : IReportStorage
+{
+    public Dictionary<string, string> Files { get; } = new();
+    public Task SaveAsync(string fileName, string content, CancellationToken ct)
+    {
+        ct.ThrowIfCancellationRequested();
+        Files[fileName] = content;
+        return Task.CompletedTask;
+    }
+}
+public sealed class CollectingEmailSender : IEmailSender
+{
+    public List<(string To, string Body)> Messages { get; } = new();
+    public Task SendAsync(string email, string content, CancellationToken ct)
+    {
+        ct.ThrowIfCancellationRequested();
+        Messages.Add((email, content));
+        return Task.CompletedTask;
+    }
+}
+public sealed class FixedClock : IClock
+{
+    public DateTimeOffset UtcNow { get; } = new(2026, 10, 16, 12, 0, 0, TimeSpan.Zero);
+}
+public sealed class ConsoleReportLogger : IReportLogger
+{
+    public void Info(string message) => Console.WriteLine(message);
+}
+
+public static class Program
+{
+    public static async Task Main()
+    {
+        var storage = new InMemoryReportStorage();
+        var email = new CollectingEmailSender();
+        var formats = new ReportFormatterResolver([new CsvReportFormatter(), new TxtReportFormatter()]);
+        var service = new StudentReportService(new GradeCalculator(), formats,
+            storage, email, new FixedClock(), new ConsoleReportLogger());
+        var student = new Student("S-001", "Ana Pérez", "ana@universidad.edu", [100, 80, 90]);
+
+        await service.GenerateAsync(new ReportRequest(student, "CSV", SendEmail: true));
+        Console.WriteLine(storage.Files["S-001.csv"]);
+        Console.WriteLine($"Correos simulados: {email.Messages.Count}");
+    }
+}

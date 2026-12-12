@@ -1,0 +1,28 @@
+@host = http://localhost:5000
+@sinPrestamos = 11111111-1111-1111-1111-111111111111
+@conMulta = 22222222-2222-2222-2222-222222222222
+@conTresPrestamos = 33333333-3333-3333-3333-333333333333
+
+### Caso de uso SIN lógica de negocio: consultar préstamos activos
+GET {{host}}/api/socios/{{sinPrestamos}}/prestamos
+
+### Caso de uso CON lógica de negocio: prestar un libro (se permite)
+POST {{host}}/api/prestamos
+Content-Type: application/json
+
+{ "socioId": "{{sinPrestamos}}", "ejemplarId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa" }
+
+### Regla R3: el socio tiene multa pendiente (409)
+POST {{host}}/api/prestamos
+Content-Type: application/json
+
+{ "socioId": "{{conMulta}}", "ejemplarId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa" }
+
+### Regla R1: el socio ya tiene 3 préstamos activos (409)
+POST {{host}}/api/prestamos
+Content-Type: application/json
+
+{ "socioId": "{{conTresPrestamos}}", "ejemplarId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa" }
+
+### Socio que no existe (404)
+GET {{host}}/api/socios/99999999-9999-9999-9999-999999999999/prestamos

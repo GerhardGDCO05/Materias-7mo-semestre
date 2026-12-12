@@ -1,0 +1,215 @@
+using System;
+using System.Collections.Generic;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace DocumentPublishing;
+
+public sealed record DocumentSubmission(
+    string Id, string FileName, string ContentType, byte[] Content);
+public sealed record PublicationRequest(string UserId, DocumentSubmission Document);
+public sealed record PublicationResult(bool Succeeded, string Message, string? DocumentId);
+public enum ScanVerdict { Clean, Infected }
+
+public interface IPublicationFacade
+{
+    Task<PublicationResult> PublishAsync(PublicationRequest request, CancellationToken ct = default);
+}
+public interface IUserPermissionService
+{
+    bool CanPublish(string userId);
+}
+public interface IDocumentValidator
+{
+    void Validate(DocumentSubmission document);
+}
+public interface IThreatScanner
+{
+    Task<ScanVerdict> ScanAsync(DocumentSubmission document, string userId, CancellationToken ct);
+}
+public interface IScanAccessPolicy
+{
+    bool CanScan(string userId);
+}
+public interface IAuditSink
+{
+    void Record(string userId, string documentId, string outcome);
+}
+public interface IDocumentRepository
+{
+    Task SaveDraftAsync(DocumentSubmission document, CancellationToken ct);
+    Task MarkPublishedAsync(string documentId, CancellationToken ct);
+}
+public interface INotificationSender
+{
+    Task NotifyPublishedAsync(string userId, string documentId, CancellationToken ct);
+}
+
+// Facade: punto de entrada simple y orquestación de los pasos del caso de uso.
+public sealed class PublicationFacade : IPublicationFacade
+{
+    private readonly IUserPermissionService _users;
+    private readonly IDocumentValidator _validator;
+    private readonly IThreatScanner _scanner;
+    private readonly IDocumentRepository _documents;
+    private readonly INotificationSender _notifications;
+
+    public PublicationFacade(IUserPermissionService users, IDocumentValidator validator,
+        IThreatScanner scanner, IDocumentRepository documents, INotificationSender notifications)
+    {
+        _users = users;
+        _validator = validator;
+        _scanner = scanner;
+        _documents = documents;
+        _notifications = notifications;
+    }
+
+    public async Task<PublicationResult> PublishAsync(PublicationRequest request,
+        CancellationToken ct = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        ArgumentNullException.ThrowIfNull(request.Document);
+
+        if (!_users.CanPublish(request.UserId))
+            return new(false, "El usuario no puede publicar.", null);
+
+        _validator.Validate(request.Document);
+        var verdict = await _scanner.ScanAsync(request.Document, request.UserId, ct);
+        if (verdict != ScanVerdict.Clean)
+            return new(false, "El análisis de seguridad rechazó el archivo.", null);
+
+        await _documents.SaveDraftAsync(request.Document, ct);
+        await _documents.MarkPublishedAsync(request.Document.Id, ct);
+        await _notifications.NotifyPublishedAsync(request.UserId, request.Document.Id, ct);
+
+        // Producción: usar un Outbox para garantizar notificación eventual si el envío falla.
+        return new(true, "Documento publicado.", request.Document.Id);
+    }
+}
+
+// Proxy: mismo contrato que el cliente real; impone autorización y auditoría.
+public sealed class AuditedThreatScannerProxy : IThreatScanner
+{
+    private readonly IThreatScanner _realScanner;
+    private readonly IScanAccessPolicy _access;
+    private readonly IAuditSink _audit;
+
+    public AuditedThreatScannerProxy(IThreatScanner realScanner,
+        IScanAccessPolicy access, IAuditSink audit)
+    {
+        _realScanner = realScanner;
+        _access = access;
+        _audit = audit;
+    }
+
+    public async Task<ScanVerdict> ScanAsync(DocumentSubmission document,
+        string userId, CancellationToken ct)
+    {
+        string outcome = "Acceso denegado";
+        try
+        {
+            if (!_access.CanScan(userId))
+                throw new UnauthorizedAccessException("Sin permiso para consultar el escáner.");
+            outcome = "Error del servicio externo";
+            var result = await _realScanner.ScanAsync(document, userId, ct);
+            outcome = result.ToString();
+            return result;
+        }
+        finally
+        {
+            _audit.Record(userId, document.Id, outcome);
+        }
+    }
+}
+
+// Infraestructura de ejemplo. La API real se sustituiría aquí, sin cambiar la fachada.
+public sealed class SimulatedExternalThreatScanner : IThreatScanner
+{
+    public async Task<ScanVerdict> ScanAsync(DocumentSubmission document,
+        string userId, CancellationToken ct)
+    {
+        await Task.Delay(20, ct); // Simula latencia: NO es un antivirus real.
+        return document.FileName.Contains("malware", StringComparison.OrdinalIgnoreCase)
+            ? ScanVerdict.Infected : ScanVerdict.Clean;
+    }
+}
+public sealed class EditorPermissions : IUserPermissionService, IScanAccessPolicy
+{
+    public bool CanPublish(string userId) => userId == "editor";
+    public bool CanScan(string userId) => userId == "editor";
+}
+public sealed class FileDocumentValidator : IDocumentValidator
+{
+    public void Validate(DocumentSubmission document)
+    {
+        ArgumentNullException.ThrowIfNull(document);
+        if (string.IsNullOrWhiteSpace(document.Id) || string.IsNullOrWhiteSpace(document.FileName))
+            throw new ArgumentException("Faltan datos del documento.");
+        if (document.Content is null || document.Content.Length is 0 or > 5_000_000)
+            throw new ArgumentException("El archivo debe tener entre 1 y 5 MB.");
+        if (!document.FileName.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase))
+            throw new ArgumentException("Solo se permiten archivos PDF.");
+        if (!string.Equals(document.ContentType, "application/pdf", StringComparison.OrdinalIgnoreCase))
+            throw new ArgumentException("Tipo de contenido no permitido.");
+        // En producción: verificar firma real del archivo, no solo nombre y MIME.
+    }
+}
+public sealed class ConsoleAuditSink : IAuditSink
+{
+    public void Record(string userId, string documentId, string outcome) =>
+        Console.WriteLine($"AUDITORÍA: usuario={userId}, documento={documentId}, resultado={outcome}");
+}
+public sealed class InMemoryDocumentRepository : IDocumentRepository
+{
+    private readonly Dictionary<string, string> _states = new();
+    public Task SaveDraftAsync(DocumentSubmission document, CancellationToken ct)
+    {
+        ct.ThrowIfCancellationRequested();
+        if (!_states.TryAdd(document.Id, "Draft"))
+            throw new InvalidOperationException("El documento ya existe.");
+        return Task.CompletedTask;
+    }
+    public Task MarkPublishedAsync(string documentId, CancellationToken ct)
+    {
+        ct.ThrowIfCancellationRequested();
+        if (!_states.ContainsKey(documentId))
+            throw new KeyNotFoundException("No existe el borrador.");
+        _states[documentId] = "Published";
+        return Task.CompletedTask;
+    }
+}
+public sealed class ConsoleNotificationSender : INotificationSender
+{
+    public Task NotifyPublishedAsync(string userId, string documentId, CancellationToken ct)
+    {
+        ct.ThrowIfCancellationRequested();
+        Console.WriteLine($"Notificación a {userId}: documento {documentId} publicado.");
+        return Task.CompletedTask;
+    }
+}
+
+// El controlador solamente conoce la abstracción de la fachada.
+public sealed class PublicationController
+{
+    private readonly IPublicationFacade _facade;
+    public PublicationController(IPublicationFacade facade) => _facade = facade;
+    public Task<PublicationResult> PublishAsync(PublicationRequest request, CancellationToken ct = default)
+        => _facade.PublishAsync(request, ct);
+}
+
+public static class Program
+{
+    public static async Task Main()
+    {
+        var access = new EditorPermissions();
+        IThreatScanner realScanner = new SimulatedExternalThreatScanner();
+        IThreatScanner proxy = new AuditedThreatScannerProxy(realScanner, access, new ConsoleAuditSink());
+        IPublicationFacade facade = new PublicationFacade(access, new FileDocumentValidator(),
+            proxy, new InMemoryDocumentRepository(), new ConsoleNotificationSender());
+        var controller = new PublicationController(facade);
+
+        var pdf = new DocumentSubmission("DOC-001", "informe.pdf", "application/pdf", [37, 80, 68, 70]);
+        var result = await controller.PublishAsync(new PublicationRequest("editor", pdf));
+        Console.WriteLine($"{result.Succeeded}: {result.Message}");
+    }
+}

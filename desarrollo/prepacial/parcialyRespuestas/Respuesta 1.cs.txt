@@ -1,0 +1,118 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace University.Assessments;
+
+// Composite: hojas y contenedores se utilizan mediante el mismo contrato.
+public interface IAssessmentComponent
+{
+    string Title { get; }
+    decimal GetMaximumScore();
+    decimal GetEarnedScore(IGradingStrategy grading);
+}
+
+// Strategy: la regla de corrección no pertenece a los nodos del examen.
+public interface IGradingStrategy
+{
+    decimal Grade(Question question);
+}
+
+public sealed class Question : IAssessmentComponent
+{
+    public string Title { get; }
+    public decimal MaximumPoints { get; }
+    public int TotalItems { get; }
+    public int CorrectItems { get; }
+
+    public Question(string title, decimal maximumPoints, int totalItems, int correctItems)
+    {
+        if (string.IsNullOrWhiteSpace(title))
+            throw new ArgumentException("La pregunta debe tener un título.", nameof(title));
+        if (maximumPoints < 0)
+            throw new ArgumentOutOfRangeException(nameof(maximumPoints));
+        if (totalItems <= 0)
+            throw new ArgumentOutOfRangeException(nameof(totalItems));
+        if (correctItems < 0 || correctItems > totalItems)
+            throw new ArgumentOutOfRangeException(nameof(correctItems));
+
+        Title = title;
+        MaximumPoints = maximumPoints;
+        TotalItems = totalItems;
+        CorrectItems = correctItems;
+    }
+
+    public decimal GetMaximumScore() => MaximumPoints;
+    public decimal GetEarnedScore(IGradingStrategy grading)
+    {
+        ArgumentNullException.ThrowIfNull(grading);
+        return grading.Grade(this);
+    }
+}
+
+public sealed class Section : IAssessmentComponent
+{
+    private readonly List<IAssessmentComponent> _children = new();
+    public string Title { get; }
+    public IReadOnlyList<IAssessmentComponent> Children => _children.AsReadOnly();
+
+    public Section(string title)
+    {
+        if (string.IsNullOrWhiteSpace(title))
+            throw new ArgumentException("La sección debe tener un título.", nameof(title));
+        Title = title;
+    }
+
+    public void Add(IAssessmentComponent child)
+    {
+        ArgumentNullException.ThrowIfNull(child);
+        if (ReferenceEquals(this, child) || child is Section s && s.Contains(this))
+            throw new InvalidOperationException("No se permiten ciclos en la evaluación.");
+        _children.Add(child);
+    }
+
+    private bool Contains(IAssessmentComponent target) =>
+        ReferenceEquals(this, target) ||
+        _children.OfType<Section>().Any(section => section.Contains(target));
+
+    public decimal GetMaximumScore() => _children.Sum(item => item.GetMaximumScore());
+
+    public decimal GetEarnedScore(IGradingStrategy grading)
+    {
+        ArgumentNullException.ThrowIfNull(grading);
+        return _children.Sum(item => item.GetEarnedScore(grading));
+    }
+}
+
+public sealed class StrictGradingStrategy : IGradingStrategy
+{
+    public decimal Grade(Question question) =>
+        question.CorrectItems == question.TotalItems ? question.MaximumPoints : 0m;
+}
+
+public sealed class PartialGradingStrategy : IGradingStrategy
+{
+    public decimal Grade(Question question) =>
+        question.MaximumPoints * question.CorrectItems / question.TotalItems;
+}
+
+public static class Program
+{
+    public static void Main()
+    {
+        var evaluation = new Section("Primer parcial");
+        evaluation.Add(new Question("Conceptos SOLID", 4m, 2, 2));
+
+        var patterns = new Section("Patrones de diseño");
+        patterns.Add(new Question("Composite", 3m, 3, 2));
+        patterns.Add(new Question("Strategy", 3m, 2, 1));
+        evaluation.Add(patterns);
+
+        IGradingStrategy strict = new StrictGradingStrategy();
+        IGradingStrategy partial = new PartialGradingStrategy();
+
+        Console.WriteLine($"Puntuación máxima: {evaluation.GetMaximumScore():0.##}"); // 10
+        Console.WriteLine($"Calificación estricta: {evaluation.GetEarnedScore(strict):0.##}"); // 4
+        Console.WriteLine($"Calificación parcial: {evaluation.GetEarnedScore(partial):0.##}"); // 7.5
+    }
+}
