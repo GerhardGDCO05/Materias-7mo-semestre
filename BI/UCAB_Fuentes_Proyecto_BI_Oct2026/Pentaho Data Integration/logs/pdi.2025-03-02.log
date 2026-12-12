@@ -1,0 +1,772 @@
+2025-03-02 00:03:59.217 INFO  <Thread-46> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:04:02.674 ERROR <init of Execute SQL script.0 (Thread-47)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ReasonCode (
+    ID, Description, Code, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Código de Razón Genérico', '', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ReasonCode WHERE ID = 0)
+
+Cannot insert the value NULL into column 'HQID', table 'gipsyIDB.Main.ReasonCode'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:04:02.674 ERROR <init of Execute SQL script.0 (Thread-47)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:04:02.675 ERROR <Thread-46> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:04:02.675 INFO  <Thread-46> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:04:02.675 ERROR <Thread-46> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:04:02.675 ERROR <Thread-46> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:05:13.447 INFO  <Thread-50> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:05:16.622 ERROR <init of Execute SQL script.0 (Thread-51)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ReasonCode (ID, Description, Code, HQID, SyncGuid)
+SELECT
+    0, 'Código de Razón Genérico', '', 0, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ReasonCode WHERE ID = 0)
+
+Cannot insert the value NULL into column 'Type', table 'gipsyIDB.Main.ReasonCode'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:05:16.622 ERROR <init of Execute SQL script.0 (Thread-51)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:05:16.623 ERROR <Thread-50> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:05:16.623 INFO  <Thread-50> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:05:16.623 ERROR <Thread-50> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:05:16.624 ERROR <Thread-50> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:06:47.288 INFO  <Thread-54> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:06:50.414 ERROR <init of Execute SQL script.0 (Thread-55)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ReasonCode (ID, Description, Code, HQID, SyncGuid, Type)
+SELECT
+    0, 'Código de Razón Genérico', '', 0, '00000000-0000-0000-000000000000', 'defaultType'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ReasonCode WHERE ID = 0)
+
+
+
+
+
+
+INSERT INTO Main.Dimension (
+    ID, Description, Code, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Dimensión Genérica', '', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.Dimension WHERE ID = 0)
+
+Invalid column name 'Code'.
+
+2025-03-02 00:06:50.414 ERROR <init of Execute SQL script.0 (Thread-55)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:06:50.414 ERROR <Thread-54> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:06:50.415 INFO  <Thread-54> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:06:50.415 ERROR <Thread-54> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:06:50.415 ERROR <Thread-54> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:08:08.143 INFO  <Thread-58> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:08:10.335 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:08:10.335 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-03-02 00:08:20.338 INFO  <Transformation Heartbeat Thread for: ETL_REGISTROS_GENERALES> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Shutting down heartbeat signal for ETL_REGISTROS_GENERALES
+2025-03-02 00:08:45.504 INFO  <Thread-64> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:08:48.693 ERROR <init of Execute SQL script.0 (Thread-65)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ReasonCode (ID, Description, Code, HQID, SyncGuid, Type)
+SELECT
+    0, 'Código de Razón Genérico', '', 0, '00000000-0000-0000-000000000000', 'defaultType'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ReasonCode WHERE ID = 0)
+
+Conversion failed when converting from a character string to uniqueidentifier.
+
+2025-03-02 00:08:48.693 ERROR <init of Execute SQL script.0 (Thread-65)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:08:48.693 ERROR <Thread-64> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:08:48.694 INFO  <Thread-64> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:08:48.694 ERROR <Thread-64> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:08:48.694 ERROR <Thread-64> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:11:26.955 INFO  <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:11:30.208 ERROR <init of Execute SQL script.0 (Thread-69)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ReasonCode (ID, Description, Code, HQID, SyncGuid, Type)
+SELECT
+    0, 'Código de Razón Genérico', '', 0, CAST('00000000-0000-0000-0000-000000000000' AS uniqueidentifier), 'defaultType'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ReasonCode WHERE ID = 0)
+
+Conversion failed when converting the varchar value 'defaultType' to data type int.
+
+2025-03-02 00:11:30.209 ERROR <init of Execute SQL script.0 (Thread-69)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:11:30.209 ERROR <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:11:30.209 INFO  <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:11:30.210 ERROR <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:11:30.210 ERROR <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:18:10.900 INFO  <Thread-72> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:18:14.216 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:18:14.217 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-03-02 00:19:14.532 INFO  <Thread-78> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:19:17.750 ERROR <init of Execute SQL script.0 (Thread-79)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.Dimension (
+    ID, Description, Code, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Dimensión Genérica', '', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.Dimension WHERE ID = 0)
+
+Invalid column name 'Code'.
+
+2025-03-02 00:19:17.750 ERROR <init of Execute SQL script.0 (Thread-79)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:19:17.750 ERROR <Thread-78> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:19:17.750 INFO  <Thread-78> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:19:17.751 ERROR <Thread-78> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:19:17.751 ERROR <Thread-78> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:22:20.898 INFO  <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:22:25.431 ERROR <init of Execute SQL script.0 (Thread-84)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.Dimension (
+    ID, Description, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Dimensión Genérica', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.Dimension WHERE ID = 0)
+
+Cannot insert the value NULL into column 'DimensionName', table 'gipsyIDB.Main.Dimension'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:22:25.431 ERROR <init of Execute SQL script.0 (Thread-84)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:22:25.432 ERROR <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:22:25.432 INFO  <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:22:25.432 ERROR <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:22:25.433 ERROR <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:23:25.080 INFO  <Thread-87> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:23:29.180 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:23:29.180 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-03-02 00:23:59.882 INFO  <Thread-93> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:24:03.425 ERROR <init of Execute SQL script.0 (Thread-94)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, Code, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Invalid column name 'Code'.
+
+2025-03-02 00:24:03.425 ERROR <init of Execute SQL script.0 (Thread-94)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:24:03.425 ERROR <Thread-93> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:24:03.425 INFO  <Thread-93> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:24:03.426 ERROR <Thread-93> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:24:03.427 ERROR <Thread-93> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:31:39.825 INFO  <Thread-97> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:31:42.642 ERROR <init of Execute SQL script.0 (Thread-98)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Cannot insert the value NULL into column 'Dimensions', table 'gipsyIDB.Main.ItemClass'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:31:42.642 ERROR <init of Execute SQL script.0 (Thread-98)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:31:42.642 ERROR <Thread-97> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:31:42.642 INFO  <Thread-97> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:31:42.643 ERROR <Thread-97> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:31:42.643 ERROR <Thread-97> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:33:05.621 INFO  <Thread-102> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:33:09.388 ERROR <init of Execute SQL script.0 (Thread-103)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Cannot insert the value NULL into column 'Title1', table 'gipsyIDB.Main.ItemClass'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:33:09.388 ERROR <init of Execute SQL script.0 (Thread-103)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:33:09.388 ERROR <Thread-102> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:33:09.388 INFO  <Thread-102> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:33:09.389 ERROR <Thread-102> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:33:09.389 ERROR <Thread-102> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:33:45.240 INFO  <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:33:46.212 ERROR <init of Execute SQL script.0 (Thread-107)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, Title1, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, '', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Cannot insert the value NULL into column 'Title2', table 'gipsyIDB.Main.ItemClass'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:33:46.212 ERROR <init of Execute SQL script.0 (Thread-107)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:33:46.213 ERROR <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:33:46.213 INFO  <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:33:46.213 ERROR <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:33:46.214 ERROR <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:34:21.391 INFO  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:34:22.595 ERROR <init of Execute SQL script.0 (Thread-112)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, Title1, Title2, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, 'Valor Predeterminado 1', 'Valor Predeterminado 2', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+String or binary data would be truncated in table 'gipsyIDB.Main.ItemClass', column 'Title1'. Truncated value: 'Valor Predeterminado'.
+
+2025-03-02 00:34:22.596 ERROR <init of Execute SQL script.0 (Thread-112)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:34:22.596 ERROR <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:34:22.596 INFO  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:34:22.596 ERROR <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:34:22.597 ERROR <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:35:39.310 INFO  <Thread-116> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:35:40.271 ERROR <init of Execute SQL script.0 (Thread-117)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, Title1, Title2, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, 'Valor Predeterminado 1', 'Valor Predeterminado 2', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+String or binary data would be truncated in table 'gipsyIDB.Main.ItemClass', column 'Title1'. Truncated value: 'Valor Predeterminado'.
+
+2025-03-02 00:35:40.271 ERROR <init of Execute SQL script.0 (Thread-117)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:35:40.271 ERROR <Thread-116> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:35:40.272 INFO  <Thread-116> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:35:40.272 ERROR <Thread-116> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:35:40.272 ERROR <Thread-116> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:43:19.774 INFO  <Thread-120> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:43:22.498 ERROR <init of Execute SQL script.0 (Thread-121)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Cannot insert the value NULL into column 'Title1', table 'gipsyIDB.Main.ItemClass'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:43:22.498 ERROR <init of Execute SQL script.0 (Thread-121)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:43:22.499 ERROR <Thread-120> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:43:22.499 INFO  <Thread-120> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:43:22.499 ERROR <Thread-120> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:43:22.500 ERROR <Thread-120> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:45:42.189 INFO  <Thread-124> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:45:43.401 ERROR <init of Execute SQL script.0 (Thread-125)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, Title1, Title2, Title3, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, 'Título 1', 'Título 2', 'Título 3', NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Cannot insert the value NULL into column 'ClassType', table 'gipsyIDB.Main.ItemClass'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:45:43.401 ERROR <init of Execute SQL script.0 (Thread-125)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:45:43.401 ERROR <Thread-124> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:45:43.401 INFO  <Thread-124> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:45:43.402 ERROR <Thread-124> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:45:43.402 ERROR <Thread-124> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:47:45.065 INFO  <Thread-128> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:47:46.305 ERROR <init of Execute SQL script.0 (Thread-129)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, Title1, Title2, Title3, ClassType, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, 'Título 1', 'Título 2', 'Título 3', 0, NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Cannot insert the value NULL into column 'UseComponentPrice', table 'gipsyIDB.Main.ItemClass'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:47:46.306 ERROR <init of Execute SQL script.0 (Thread-129)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:47:46.306 ERROR <Thread-128> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:47:46.306 INFO  <Thread-128> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:47:46.307 ERROR <Thread-128> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:47:46.307 ERROR <Thread-128> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:48:58.177 INFO  <Thread-132> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 00:48:59.042 ERROR <init of Execute SQL script.0 (Thread-133)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Main.ItemClass (
+    ID, Description, ItemLookupCode, Dimensions, Title1, Title2, Title3, ClassType, UseComponentPrice, DBTimeStamp, SyncGuid)
+SELECT
+    0, 'Clase de Artículo Genérico', '', 1, 'Título 1', 'Título 2', 'Título 3', 0, 0, NULL, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM Main.ItemClass WHERE ID = 0)
+
+Cannot insert the value NULL into column 'HQID', table 'gipsyIDB.Main.ItemClass'; column does not allow nulls. INSERT fails.
+
+2025-03-02 00:48:59.042 ERROR <init of Execute SQL script.0 (Thread-133)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 00:48:59.043 ERROR <Thread-132> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 00:48:59.043 INFO  <Thread-132> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 00:48:59.043 ERROR <Thread-132> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 00:48:59.044 ERROR <Thread-132> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 01:07:31.084 INFO  <Thread-136> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 01:07:33.072 ERROR <init of Execute SQL script.0 (Thread-137)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO [Main].[QuantityDiscount]
+           ([Description]
+           ,[HQID]
+           ,[ID]
+           ,[DiscountOddItems]
+           ,[Quantity1]
+           ,[Price1]
+           ,[Price1A]
+           ,[Price1B]
+           ,[Price1C]
+           ,[Quantity2]
+           ,[Price2]
+           ,[Price2A]
+           ,[Price2B]
+           ,[Price2C]
+           ,[Quantity3]
+           ,[Price3]
+           ,[Price3A]
+           ,[Price3B]
+           ,[Price3C]
+           ,[Quantity4]
+           ,[Price4]
+           ,[Price4A]
+           ,[Price4B]
+           ,[Price4C]
+           ,[DBTimeStamp]
+           ,[Type]
+           ,[PercentOffPrice1]
+           ,[PercentOffPrice1A]
+           ,[PercentOffPrice1B]
+           ,[PercentOffPrice1C]
+           ,[PercentOffPrice2]
+           ,[PercentOffPrice2A]
+           ,[PercentOffPrice2B]
+           ,[PercentOffPrice2C]
+           ,[PercentOffPrice3]
+           ,[PercentOffPrice3A]
+           ,[PercentOffPrice3B]
+           ,[PercentOffPrice3C]
+           ,[PercentOffPrice4]
+           ,[PercentOffPrice4A]
+           ,[PercentOffPrice4B]
+           ,[PercentOffPrice4C]
+           ,[SyncGuid])
+SELECT 'Descuento Genérico'  
+      ,0  
+      ,0  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,CONVERT(binary(8), 0)  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,'00000000-0000-0000-0000-000000000000'  
+WHERE NOT EXISTS (SELECT 1 FROM [Main].[QuantityDiscount] WHERE [ID] = 0)
+
+Invalid object name 'Main.QuantityDiscount'.
+
+2025-03-02 01:07:33.072 ERROR <init of Execute SQL script.0 (Thread-137)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 01:07:33.073 ERROR <Thread-136> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 01:07:33.073 INFO  <Thread-136> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 01:07:33.073 ERROR <Thread-136> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 01:07:33.073 ERROR <Thread-136> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:23:06.316 INFO  <Thread-21> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 08:23:08.939 ERROR <init of Execute SQL script.0 (Thread-22)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO [Main].[QuantityDiscount]
+           ([Description]
+           ,[HQID]
+           ,[ID]
+           ,[DiscountOddItems]
+           ,[Quantity1]
+           ,[Price1]
+           ,[Price1A]
+           ,[Price1B]
+           ,[Price1C]
+           ,[Quantity2]
+           ,[Price2]
+           ,[Price2A]
+           ,[Price2B]
+           ,[Price2C]
+           ,[Quantity3]
+           ,[Price3]
+           ,[Price3A]
+           ,[Price3B]
+           ,[Price3C]
+           ,[Quantity4]
+           ,[Price4]
+           ,[Price4A]
+           ,[Price4B]
+           ,[Price4C]
+           ,[DBTimeStamp]
+           ,[Type]
+           ,[PercentOffPrice1]
+           ,[PercentOffPrice1A]
+           ,[PercentOffPrice1B]
+           ,[PercentOffPrice1C]
+           ,[PercentOffPrice2]
+           ,[PercentOffPrice2A]
+           ,[PercentOffPrice2B]
+           ,[PercentOffPrice2C]
+           ,[PercentOffPrice3]
+           ,[PercentOffPrice3A]
+           ,[PercentOffPrice3B]
+           ,[PercentOffPrice3C]
+           ,[PercentOffPrice4]
+           ,[PercentOffPrice4A]
+           ,[PercentOffPrice4B]
+           ,[PercentOffPrice4C]
+           ,[SyncGuid])
+SELECT 'Descuento Genérico'  
+      ,0  
+      ,0  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,CONVERT(binary(8), 0)  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,'00000000-0000-0000-0000-000000000000'  
+WHERE NOT EXISTS (SELECT 1 FROM [Main].[QuantityDiscount] WHERE [ID] = 0)
+
+Invalid object name 'Main.QuantityDiscount'.
+
+2025-03-02 08:23:08.940 ERROR <init of Execute SQL script.0 (Thread-22)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 08:23:08.940 ERROR <Thread-21> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 08:23:08.940 INFO  <Thread-21> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 08:23:08.942 ERROR <Thread-21> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:23:08.943 ERROR <Thread-21> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:25:07.574 INFO  <Thread-25> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 08:25:10.235 ERROR <init of Execute SQL script.0 (Thread-26)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Sales.[QuantityDiscount]
+           ([Description]
+           ,[HQID]
+           ,[ID]
+           ,[DiscountOddItems]
+           ,[Quantity1]
+           ,[Price1]
+           ,[Price1A]
+           ,[Price1B]
+           ,[Price1C]
+           ,[Quantity2]
+           ,[Price2]
+           ,[Price2A]
+           ,[Price2B]
+           ,[Price2C]
+           ,[Quantity3]
+           ,[Price3]
+           ,[Price3A]
+           ,[Price3B]
+           ,[Price3C]
+           ,[Quantity4]
+           ,[Price4]
+           ,[Price4A]
+           ,[Price4B]
+           ,[Price4C]
+           ,[DBTimeStamp]
+           ,[Type]
+           ,[PercentOffPrice1]
+           ,[PercentOffPrice1A]
+           ,[PercentOffPrice1B]
+           ,[PercentOffPrice1C]
+           ,[PercentOffPrice2]
+           ,[PercentOffPrice2A]
+           ,[PercentOffPrice2B]
+           ,[PercentOffPrice2C]
+           ,[PercentOffPrice3]
+           ,[PercentOffPrice3A]
+           ,[PercentOffPrice3B]
+           ,[PercentOffPrice3C]
+           ,[PercentOffPrice4]
+           ,[PercentOffPrice4A]
+           ,[PercentOffPrice4B]
+           ,[PercentOffPrice4C]
+           ,[SyncGuid])
+SELECT 'Descuento Genérico'  
+      ,0  
+      ,0  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,CONVERT(binary(8), 0)  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,'00000000-0000-0000-0000-000000000000'  
+WHERE NOT EXISTS (SELECT 1 FROM [Main].[QuantityDiscount] WHERE [ID] = 0)
+
+Invalid object name 'Main.QuantityDiscount'.
+
+2025-03-02 08:25:10.235 ERROR <init of Execute SQL script.0 (Thread-26)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 08:25:10.235 ERROR <Thread-25> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 08:25:10.236 INFO  <Thread-25> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 08:25:10.236 ERROR <Thread-25> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:25:10.236 ERROR <Thread-25> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:25:57.056 INFO  <Thread-29> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 08:25:59.419 ERROR <init of Execute SQL script.0 (Thread-30)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Sales.[QuantityDiscount]
+           ([Description]
+           ,[HQID]
+           ,[ID]
+           ,[DiscountOddItems]
+           ,[Quantity1]
+           ,[Price1]
+           ,[Price1A]
+           ,[Price1B]
+           ,[Price1C]
+           ,[Quantity2]
+           ,[Price2]
+           ,[Price2A]
+           ,[Price2B]
+           ,[Price2C]
+           ,[Quantity3]
+           ,[Price3]
+           ,[Price3A]
+           ,[Price3B]
+           ,[Price3C]
+           ,[Quantity4]
+           ,[Price4]
+           ,[Price4A]
+           ,[Price4B]
+           ,[Price4C]
+           ,[DBTimeStamp]
+           ,[Type]
+           ,[PercentOffPrice1]
+           ,[PercentOffPrice1A]
+           ,[PercentOffPrice1B]
+           ,[PercentOffPrice1C]
+           ,[PercentOffPrice2]
+           ,[PercentOffPrice2A]
+           ,[PercentOffPrice2B]
+           ,[PercentOffPrice2C]
+           ,[PercentOffPrice3]
+           ,[PercentOffPrice3A]
+           ,[PercentOffPrice3B]
+           ,[PercentOffPrice3C]
+           ,[PercentOffPrice4]
+           ,[PercentOffPrice4A]
+           ,[PercentOffPrice4B]
+           ,[PercentOffPrice4C]
+           ,[SyncGuid])
+SELECT 'Descuento Genérico'  
+      ,0  
+      ,0  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,CONVERT(binary(8), 0)  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,'00000000-0000-0000-0000-000000000000'  
+WHERE NOT EXISTS (SELECT 1 FROM [Main].[QuantityDiscount] WHERE [ID] = 0)
+
+Invalid object name 'Main.QuantityDiscount'.
+
+2025-03-02 08:25:59.420 ERROR <init of Execute SQL script.0 (Thread-30)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 08:25:59.420 ERROR <Thread-29> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 08:25:59.420 INFO  <Thread-29> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 08:25:59.420 ERROR <Thread-29> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:25:59.421 ERROR <Thread-29> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:29:11.681 INFO  <Thread-33> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 08:29:12.529 ERROR <init of Execute SQL script.0 (Thread-34)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO Sales.[QuantityDiscount]
+           ([Description]
+           ,[HQID]
+           ,[ID]
+           ,[DiscountOddItems]
+           ,[Quantity1]
+           ,[Price1]
+           ,[Price1A]
+           ,[Price1B]
+           ,[Price1C]
+           ,[Quantity2]
+           ,[Price2]
+           ,[Price2A]
+           ,[Price2B]
+           ,[Price2C]
+           ,[Quantity3]
+           ,[Price3]
+           ,[Price3A]
+           ,[Price3B]
+           ,[Price3C]
+           ,[Quantity4]
+           ,[Price4]
+           ,[Price4A]
+           ,[Price4B]
+           ,[Price4C]
+           ,[DBTimeStamp]
+           ,[Type]
+           ,[PercentOffPrice1]
+           ,[PercentOffPrice1A]
+           ,[PercentOffPrice1B]
+           ,[PercentOffPrice1C]
+           ,[PercentOffPrice2]
+           ,[PercentOffPrice2A]
+           ,[PercentOffPrice2B]
+           ,[PercentOffPrice2C]
+           ,[PercentOffPrice3]
+           ,[PercentOffPrice3A]
+           ,[PercentOffPrice3B]
+           ,[PercentOffPrice3C]
+           ,[PercentOffPrice4]
+           ,[PercentOffPrice4A]
+           ,[PercentOffPrice4B]
+           ,[PercentOffPrice4C]
+           ,[SyncGuid])
+SELECT 'Descuento Genérico'  
+      ,0  
+      ,0  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,CONVERT(binary(8), 0)  
+      ,0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,0.0  
+      ,'00000000-0000-0000-0000-000000000000'  
+WHERE NOT EXISTS (SELECT 1 FROM [Main].[QuantityDiscount] WHERE [ID] = 0)
+
+Invalid object name 'Main.QuantityDiscount'.
+
+2025-03-02 08:29:12.530 ERROR <init of Execute SQL script.0 (Thread-34)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-03-02 08:29:12.530 ERROR <Thread-33> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-03-02 08:29:12.530 INFO  <Thread-33> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 08:29:12.530 ERROR <Thread-33> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:29:12.531 ERROR <Thread-33> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-03-02 08:29:44.438 INFO  <Thread-38> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 08:29:45.373 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 08:29:45.374 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-03-02 08:29:55.376 INFO  <Transformation Heartbeat Thread for: ETL_REGISTROS_GENERALES> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Shutting down heartbeat signal for ETL_REGISTROS_GENERALES
+2025-03-02 08:30:46.283 INFO  <Thread-44> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 08:30:48.864 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 08:30:48.865 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-03-02 08:30:57.719 INFO  <Thread-49> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-03-02 08:30:59.969 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-03-02 08:30:59.969 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)

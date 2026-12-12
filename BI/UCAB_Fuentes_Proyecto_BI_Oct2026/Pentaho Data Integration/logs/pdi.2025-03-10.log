@@ -1,0 +1,1033 @@
+2025-03-10 15:14:24.748 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 15:14:58.283 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 15:14:58.577 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=319, O=0, R=0, W=319, U=0, E=0)
+2025-03-10 15:14:58.608 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - dummy> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=0, O=0, R=319, W=319, U=0, E=0)
+2025-03-10 15:15:14.475 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 15:15:14.623 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=319, O=0, R=0, W=319, U=0, E=0)
+2025-03-10 15:15:14.642 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - dummy> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=0, O=0, R=319, W=319, U=0, E=0)
+2025-03-10 15:16:02.818 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 15:16:02.956 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:16:02.982 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - dummy> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:18:44.896 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 15:18:45.490 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:18:45.512 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - dummy> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:18:45.659 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:21:09.078 INFO  <Thread-60> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:21:10.201 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:21:10.286 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:21:10.366 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:21:10.395 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:22:40.896 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 15:22:41.470 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:22:41.498 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - dummy> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:22:41.621 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:24:10.425 INFO  <Thread-97> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:24:11.020 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:24:11.020 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:24:11.020 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:24:11.020 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:24:11.020 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:24:11.099 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:24:11.175 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:24:11.175 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:24:11.175 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:24:11.176 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:24:11.177 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:24:11.240 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:24:11.269 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:27:50.179 INFO  <Thread-120> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:27:50.868 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:27:50.868 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:27:50.868 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:27:50.868 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:27:50.870 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:27:50.943 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:27:51.036 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:27:51.036 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:27:51.036 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:27:51.036 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:27:51.036 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:27:51.081 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:27:51.096 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:27:51.126 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:36:36.107 INFO  <Thread-158> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:36:36.718 ERROR <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Unexpected error
+2025-03-10 15:36:36.718 ERROR <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:156)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-10 15:36:36.719 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-10 15:36:36.755 WARN  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 15:36:36.756 WARN  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 15:36:36.864 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=1, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 15:36:36.866 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:36:36.867 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:36:36.868 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:36:36.868 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:36:36.869 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:36:37.019 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 15:36:37.019 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 15:36:37.019 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 15:36:37.019 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 15:36:37.020 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 15:36:37.034 ERROR <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:36:37.035 ERROR <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:36:37.043 ERROR <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:37:05.119 INFO  <Thread-184> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:37:05.814 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:05.814 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:05.815 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:05.815 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:05.816 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:05.818 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:37:05.897 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:37:05.902 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:37:05.972 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:05.972 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:05.975 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:05.976 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:05.976 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:37:06.002 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:37:06.007 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:37:47.148 INFO  <Thread-210> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:37:47.914 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:37:47.919 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:37:47.926 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:47.927 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:47.927 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:47.927 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:47.930 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:37:47.934 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:37:48.079 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:48.079 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:48.081 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:48.081 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:37:48.083 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:37:48.121 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:37:48.150 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:38:33.979 INFO  <Thread-243> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:38:35.404 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:38:35.407 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:38:35.407 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:38:35.407 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:38:35.407 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:38:35.408 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:38:35.481 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:38:35.481 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:38:35.501 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:38:35.559 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:38:35.559 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:38:35.560 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:38:35.560 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:38:35.560 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:38:35.690 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:38:35.720 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:48:52.912 INFO  <Thread-289> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:48:53.614 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:48:53.615 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:48:53.615 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:48:53.617 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:48:53.696 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:48:53.697 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:48:53.697 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:48:53.701 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:48:53.705 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:48:53.773 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:48:53.774 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:48:53.774 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:48:53.774 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:48:53.852 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:48:53.859 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:48:53.867 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:48:54.019 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:49:43.661 INFO  <Thread-323> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:49:44.351 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:49:44.351 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:49:44.353 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:49:44.434 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:49:44.434 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:49:44.434 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:49:44.435 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:49:44.438 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:49:44.439 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:49:44.444 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:49:44.510 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:49:44.512 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:49:44.512 INFO  <carga - Table input 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:49:44.588 INFO  <carga - Table input 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:49:44.589 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:49:44.591 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:49:44.596 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:52:14.880 INFO  <Thread-360> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:52:15.548 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:52:15.548 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:52:15.551 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:52:15.625 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:52:15.625 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:52:15.631 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:52:15.637 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:52:15.701 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:52:15.701 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:52:15.771 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:52:15.809 ERROR <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Unexpected error
+2025-03-10 15:52:15.809 ERROR <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Please set a value for the missing field(s) type.
+
+	at org.pentaho.di.trans.step.BaseStep.putRow(BaseStep.java:1263)
+	at org.pentaho.di.trans.steps.fieldsplitter.FieldSplitter.processRow(FieldSplitter.java:182)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-10 15:52:15.810 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 15:52:15.810 WARN  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 15:52:15.810 WARN  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 15:52:15.833 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:52:16.046 ERROR <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:52:16.047 ERROR <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:52:16.055 ERROR <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:52:39.123 INFO  <Thread-386> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:52:39.780 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:52:39.782 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:52:39.785 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:52:39.858 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:52:39.859 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:52:39.862 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:52:39.894 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:52:39.934 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:52:39.936 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:52:40.004 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:52:40.068 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:52:40.087 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:52:40.115 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:55:00.965 INFO  <Thread-416> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:55:02.081 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:55:02.081 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:55:02.083 ERROR <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Unexpected error
+2025-03-10 15:55:02.083 ERROR <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [Name] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.stringoperations.StringOperations.processRow(StringOperations.java:241)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-10 15:55:02.157 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 15:55:02.157 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-03-10 15:55:02.157 WARN  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 15:55:02.158 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4, W=0, U=0, E=0)
+2025-03-10 15:55:02.158 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4, W=0, U=0, E=0)
+2025-03-10 15:55:02.158 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=231, O=0, R=0, W=230, U=0, E=0)
+2025-03-10 15:55:02.158 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=129, W=129, U=0, E=0)
+2025-03-10 15:55:02.158 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:55:02.158 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:55:02.159 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:55:02.159 WARN  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 15:55:02.234 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:55:02.234 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:55:02.844 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=5, O=0, R=0, W=3, U=0, E=0)
+2025-03-10 15:55:02.846 ERROR <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:55:02.847 ERROR <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:55:02.855 ERROR <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 15:55:17.021 INFO  <Thread-450> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 15:55:17.769 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:55:17.769 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 15:55:17.770 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:55:17.775 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 15:55:17.775 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:55:17.778 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 15:55:17.780 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:55:17.933 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 15:55:17.935 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 15:55:17.938 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 15:55:17.943 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 15:55:17.944 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:55:17.948 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 15:55:18.490 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 15:55:18.495 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 15:55:18.645 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 15:55:18.654 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:03:13.692 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 16:03:14.329 ERROR <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Unexpected error
+2025-03-10 16:03:14.330 ERROR <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+CustomNumber2
+Could not find stored procedure 'CustomNumber2'.
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Could not find stored procedure 'CustomNumber2'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.doExecuteStatement(SQLServerStatement.java:929)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement$StmtExecCmd.doExecute(SQLServerStatement.java:823)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeQuery(SQLServerStatement.java:745)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2025-03-10 16:03:14.330 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:03:14.484 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-10 16:03:14.486 WARN  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:03:14.486 WARN  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:03:22.610 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga]
+2025-03-10 16:03:23.191 ERROR <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Unexpected error
+2025-03-10 16:03:23.193 ERROR <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+CustomNumber2
+Could not find stored procedure 'CustomNumber2'.
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Could not find stored procedure 'CustomNumber2'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.doExecuteStatement(SQLServerStatement.java:929)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement$StmtExecCmd.doExecute(SQLServerStatement.java:823)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeQuery(SQLServerStatement.java:745)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2025-03-10 16:03:23.193 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:03:23.345 INFO  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-10 16:03:23.348 WARN  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:03:23.348 WARN  <C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr : carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:05:38.120 INFO  <Thread-500> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:05:38.723 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:05:38.800 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:05:38.801 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:05:38.801 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:05:38.805 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:05:38.805 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:05:38.811 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:05:38.878 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:05:38.960 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:05:38.960 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:05:38.965 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:05:38.970 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:05:38.975 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:05:38.980 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:05:39.235 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:05:39.241 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:05:39.247 INFO  <carga - String operations 2 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:05:39.388 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:05:39.404 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:10:17.075 INFO  <Thread-540> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:10:17.679 ERROR <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  No lookup step specified.
+2025-03-10 16:10:17.679 ERROR <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Unable to read data from lookup-stream.
+2025-03-10 16:10:17.679 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-10 16:10:17.679 WARN  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:10:17.679 WARN  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:10:17.835 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=1, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 16:10:17.837 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:10:17.838 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:10:17.841 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:10:17.988 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 16:10:17.989 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 16:10:18.594 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-10 16:10:18.599 ERROR <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:10:18.600 ERROR <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:10:18.607 ERROR <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:10:41.453 INFO  <Thread-575> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:10:42.432 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:10:42.433 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:10:42.439 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:10:42.439 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:10:42.519 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:10:42.524 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:10:42.527 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:10:42.593 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:10:42.594 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:10:42.635 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:10:42.640 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:10:42.646 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:10:42.649 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:10:42.653 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:10:42.965 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:10:42.969 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:10:43.119 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:10:43.127 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:27:03.831 INFO  <Thread-618> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:27:04.532 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:27:04.532 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:27:04.537 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:27:04.618 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:27:04.617 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:27:04.621 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:27:04.627 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:27:04.693 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:27:04.693 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:27:04.723 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:27:04.774 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:27:04.780 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:27:04.784 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:27:04.789 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:27:05.056 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:27:05.061 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:27:05.208 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:27:05.218 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:27:05.221 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:27:05.228 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:28:16.623 INFO  <Thread-659> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:28:17.244 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:28:17.244 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:28:17.248 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:28:17.324 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:28:17.324 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:28:17.328 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:28:17.346 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:28:17.401 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:28:17.401 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:28:17.481 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:28:17.486 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:28:17.501 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:28:17.516 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:28:17.532 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:28:17.814 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:28:17.843 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:28:17.968 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:28:18.032 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Unexpected error
+2025-03-10 16:28:18.032 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [CustomerName] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:254)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-10 16:28:18.033 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=85, W=85, U=0, E=0)
+2025-03-10 16:28:18.034 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-03-10 16:28:18.034 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:28:18.261 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:28:18.263 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:28:18.264 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:28:18.271 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:28:18.294 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:28:18.294 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:31:20.356 INFO  <Thread-701> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:31:20.953 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:31:20.953 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:31:20.955 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:31:20.957 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:31:21.029 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:31:21.034 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:31:21.040 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:31:21.106 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:31:21.106 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:31:21.136 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:31:21.141 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:31:21.145 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:31:21.151 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:31:21.155 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:31:21.493 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:31:21.499 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:31:21.646 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:31:21.656 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:31:21.660 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:31:21.667 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:31:21.732 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error in step, asking everyone to stop because of:
+2025-03-10 16:31:21.732 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Incorrect syntax near 'WHERE'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-03-10 16:31:21.964 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:31:21.966 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:31:21.967 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:31:21.975 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:31:21.997 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:31:21.997 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:32:22.823 INFO  <Thread-741> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:32:23.693 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:32:23.693 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:32:23.768 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:32:23.768 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:32:23.768 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:32:23.773 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:32:23.788 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:32:23.845 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:32:23.847 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:32:23.931 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:32:23.948 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:32:23.962 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:32:23.978 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:32:23.985 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:32:24.270 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:32:24.274 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:32:24.424 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:32:24.459 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:32:24.472 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:32:24.504 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:32:24.535 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error in step, asking everyone to stop because of:
+2025-03-10 16:32:24.535 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Incorrect syntax near 'WHERE'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-03-10 16:32:24.767 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:32:24.769 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:32:24.770 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:32:24.777 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:32:24.808 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:32:24.808 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:34:41.121 INFO  <Thread-786> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:34:42.223 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:34:42.224 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:34:42.228 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:34:42.229 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:34:42.360 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:34:42.371 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:34:42.386 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:34:42.436 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:34:42.436 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:34:42.482 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:34:42.487 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:34:42.495 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:34:42.500 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:34:42.510 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:34:42.763 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:34:42.769 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:34:42.917 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:34:42.964 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:34:42.974 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:34:42.991 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:34:43.021 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:34:43.042 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error in step, asking everyone to stop because of:
+2025-03-10 16:34:43.043 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Incorrect syntax near 'WHERE'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-03-10 16:34:43.273 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:34:43.275 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:34:43.277 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:34:43.289 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:34:43.340 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:34:43.340 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:37:21.059 INFO  <Thread-832> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:37:22.062 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:37:22.062 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:37:22.066 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:37:22.067 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:37:22.191 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:37:22.199 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:22.213 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:22.268 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:37:22.269 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:37:22.303 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:37:22.310 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:37:22.315 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:22.322 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:22.338 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:22.717 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:37:22.736 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:37:22.871 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:37:22.933 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:37:22.937 ERROR <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Unexpected error
+2025-03-10 16:37:22.937 ERROR <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleConversionException: 
+
+Fecha Vto. String : couldn't convert string [28/11/24] to a date using format [yyyy/MM/dd HH:mm:ss.SSS] on offset location 8
+28/11/24
+
+
+	at org.pentaho.di.trans.steps.selectvalues.SelectValues.metadataValues(SelectValues.java:332)
+	at org.pentaho.di.trans.steps.selectvalues.SelectValues.processRow(SelectValues.java:381)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-10 16:37:22.938 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:37:22.938 WARN  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:37:22.938 WARN  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:37:22.939 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=220, W=220, U=0, E=0)
+2025-03-10 16:37:22.939 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=120, W=80, U=0, E=0)
+2025-03-10 16:37:22.940 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:23.362 ERROR <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:37:23.364 ERROR <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:37:23.386 ERROR <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:37:56.301 INFO  <Thread-876> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:37:57.463 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:37:57.464 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:37:57.467 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:37:57.468 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:37:57.588 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:37:57.591 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:57.603 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:57.665 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:37:57.666 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:37:57.703 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:37:57.709 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:37:57.714 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:57.718 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:57.723 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:58.022 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:37:58.039 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:37:58.178 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:37:58.230 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:37:58.231 ERROR <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Unexpected error
+2025-03-10 16:37:58.231 ERROR <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleConversionException: 
+
+Fecha Vto. String : couldn't convert string [28/11/24] to a date using format [yyyy/MM/dd HH:mm:ss] on offset location 8
+28/11/24
+
+
+	at org.pentaho.di.trans.steps.selectvalues.SelectValues.metadataValues(SelectValues.java:332)
+	at org.pentaho.di.trans.steps.selectvalues.SelectValues.processRow(SelectValues.java:381)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-10 16:37:58.233 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:37:58.233 WARN  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:37:58.233 WARN  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:37:58.234 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=118, W=80, U=0, E=0)
+2025-03-10 16:37:58.234 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=218, W=218, U=0, E=0)
+2025-03-10 16:37:58.242 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:37:58.655 ERROR <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:37:58.658 ERROR <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:37:58.678 ERROR <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:43:11.732 INFO  <Thread-933> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:43:12.552 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:43:12.552 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:43:12.555 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:43:12.555 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:43:12.673 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:43:12.675 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:12.681 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:12.751 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:43:12.752 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:43:12.780 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:43:12.785 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:43:12.790 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:12.795 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:12.802 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:13.107 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:43:13.112 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:43:13.265 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:43:13.273 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:43:13.279 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:13.283 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:13.288 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:43:13.293 INFO  <carga - String operations 4> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:43:13.302 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:43:39.954 INFO  <Thread-981> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:43:40.624 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:43:40.624 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:43:40.626 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:43:40.630 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:43:40.717 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:43:40.722 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:40.729 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:40.795 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:43:40.830 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:43:40.835 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:43:40.839 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:40.845 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:40.849 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:41.050 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:43:41.122 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:43:41.138 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:43:41.292 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:43:41.326 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:43:41.332 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:41.338 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:43:41.342 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:43:41.370 INFO  <carga - String operations 4> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:43:41.401 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:43:41.407 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error in step, asking everyone to stop because of:
+2025-03-10 16:43:41.408 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Incorrect syntax near 'WHERE'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-03-10 16:43:41.641 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:43:41.644 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:43:41.646 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:43:41.659 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:43:41.711 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:43:41.711 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:45:40.611 INFO  <Thread-1038> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:45:40.635 ERROR <init of Set IsRetail 2.0 (Thread-1057)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Please specify the value type of field [Fecha Vto.] with value [null]
+2025-03-10 16:45:40.635 ERROR <init of Set IsRetail 2.0 (Thread-1057)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error initializing step [Set IsRetail 2]
+2025-03-10 16:45:41.268 ERROR <Thread-1038> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Step [Set IsRetail 2.0] failed to initialize!
+2025-03-10 16:45:41.268 INFO  <Thread-1038> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:45:41.421 INFO  <Thread-1038> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:45:41.577 INFO  <Thread-1038> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:45:41.965 ERROR <Thread-1038> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:45:41.966 ERROR <Thread-1038> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:46:25.029 INFO  <Thread-1071> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CASHIER.ktr]  Dispatching started for transformation [ETL_CASHIER]
+2025-03-10 16:46:25.949 INFO  <ETL_CASHIER - RMH.Cashier> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CASHIER.ktr]  Finished reading query, closing connection
+2025-03-10 16:46:25.961 INFO  <ETL_CASHIER - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CASHIER.ktr]  Finished processing (I=0, O=0, R=124, W=124, U=0, E=0)
+2025-03-10 16:46:25.992 INFO  <ETL_CASHIER - NULL VALUES MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CASHIER.ktr]  Finished processing (I=0, O=0, R=124, W=124, U=0, E=0)
+2025-03-10 16:46:26.107 INFO  <ETL_CASHIER - RMH.Cashier> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CASHIER.ktr]  Finished processing (I=124, O=0, R=0, W=124, U=0, E=0)
+2025-03-10 16:46:28.127 INFO  <ETL_CASHIER - Insert/Update Main.Cashier> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CASHIER.ktr]  Finished processing (I=20, O=0, R=20, W=19, U=4, E=0)
+2025-03-10 16:46:37.653 INFO  <Thread-1082> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:46:37.666 ERROR <init of Set IsRetail 2.0 (Thread-1101)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Couldn't parse Date field [Fecha Vto.] with value [1800-01-01 00:00:00] --> java.text.ParseException: Unparseable date: "1800-01-01 00:00:00"
+2025-03-10 16:46:37.666 ERROR <init of Set IsRetail 2.0 (Thread-1101)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error initializing step [Set IsRetail 2]
+2025-03-10 16:46:38.182 ERROR <Thread-1082> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Step [Set IsRetail 2.0] failed to initialize!
+2025-03-10 16:46:38.183 INFO  <Thread-1082> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:46:38.340 INFO  <Thread-1082> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:46:38.495 INFO  <Thread-1082> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:46:38.884 ERROR <Thread-1082> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:46:38.884 ERROR <Thread-1082> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:47:04.277 INFO  <Thread-1105> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:47:04.953 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:47:05.027 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:47:05.029 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:47:05.030 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:47:05.158 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:47:05.160 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:47:05.166 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:47:05.254 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:47:05.260 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:47:05.265 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:47:05.267 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:47:05.272 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:47:05.275 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:47:05.278 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:47:05.619 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:47:05.624 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:47:05.779 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:47:05.783 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:47:05.797 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:47:05.810 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:47:05.825 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:47:05.844 INFO  <carga - Set IsRetail 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:47:05.861 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error in step, asking everyone to stop because of:
+2025-03-10 16:47:05.863 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Incorrect syntax near 'WHERE'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-03-10 16:47:05.873 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:47:06.098 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:47:06.101 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:47:06.103 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:47:06.115 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:47:06.159 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:47:06.159 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:50:54.857 INFO  <Thread-1150> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:50:55.662 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:50:55.662 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:50:55.665 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:50:55.667 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:50:55.757 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:50:55.761 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:50:55.767 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:50:55.836 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:50:55.836 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:50:55.863 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:50:55.867 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:50:55.873 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:50:55.877 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:50:55.880 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:50:56.280 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:50:56.287 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:50:56.435 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:50:56.446 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:50:56.451 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:50:56.457 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:50:56.460 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:50:56.464 INFO  <carga - Set IsRetail 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:50:56.470 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:51:25.962 INFO  <Thread-1196> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:51:25.988 ERROR <init of Set IsRetail.0 (Thread-1213)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Please specify the value type of field [Fecha Vto.] with value [null]
+2025-03-10 16:51:25.988 ERROR <init of Set IsRetail.0 (Thread-1213)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error initializing step [Set IsRetail]
+2025-03-10 16:51:26.635 ERROR <Thread-1196> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Step [Set IsRetail.0] failed to initialize!
+2025-03-10 16:51:26.637 INFO  <Thread-1196> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:51:26.794 INFO  <Thread-1196> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:51:26.951 INFO  <Thread-1196> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:51:27.112 ERROR <Thread-1196> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:51:27.113 ERROR <Thread-1196> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:52:02.410 INFO  <Thread-1221> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:52:03.111 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:52:03.112 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:52:03.116 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:52:03.116 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:52:03.240 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:52:03.243 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:03.248 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:03.317 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:52:03.319 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:52:03.347 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:52:03.350 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:52:03.357 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:03.363 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:03.366 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:03.654 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:52:03.658 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:52:03.812 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:52:03.815 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:52:03.822 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:03.828 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:03.833 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:52:03.837 INFO  <carga - Set IsRetail 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:52:03.843 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:52:47.105 INFO  <Thread-1267> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:52:47.897 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:52:47.897 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:52:47.900 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:52:47.900 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:52:48.002 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:52:48.006 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:48.009 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:48.061 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:52:48.065 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:52:48.068 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:48.073 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:48.078 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:48.079 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:52:48.079 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:52:48.462 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:52:48.468 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:52:48.615 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:52:48.623 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:52:48.626 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:48.629 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:52:48.633 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:52:48.637 INFO  <carga - Set IsRetail 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:52:48.643 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:53:10.977 INFO  <Thread-1310> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:53:12.105 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:53:12.106 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:53:12.109 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:53:12.110 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:53:12.232 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:53:12.235 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:53:12.240 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:53:12.310 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:53:12.310 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:53:12.339 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:53:12.344 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:53:12.348 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:53:12.351 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:53:12.355 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:53:12.595 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:53:12.601 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:53:12.753 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:53:12.759 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:53:12.763 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:53:12.768 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:53:12.772 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:53:12.776 INFO  <carga - Set IsRetail 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:53:12.783 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:53:12.837 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error in step, asking everyone to stop because of:
+2025-03-10 16:53:12.838 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Incorrect syntax near 'WHERE'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-03-10 16:53:13.072 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:53:13.075 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:53:13.077 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:53:13.091 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:53:13.145 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:53:13.145 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 16:56:28.489 INFO  <Thread-1363> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 16:56:29.292 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:56:29.292 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:56:29.294 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 16:56:29.300 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 16:56:29.407 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 16:56:29.418 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:56:29.431 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:56:29.481 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 16:56:29.484 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 16:56:29.484 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 16:56:29.529 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 16:56:29.535 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:56:29.539 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:56:29.547 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:56:29.823 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 16:56:29.828 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 16:56:29.980 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 16:56:30.025 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 16:56:30.041 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:56:30.046 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 16:56:30.054 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 16:56:30.072 INFO  <carga - Set IsRetail 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:56:30.101 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Error in step, asking everyone to stop because of:
+2025-03-10 16:56:30.102 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Incorrect syntax near 'WHERE'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-03-10 16:56:30.102 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 16:56:30.335 INFO  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-10 16:56:30.339 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:56:30.341 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:56:30.355 ERROR <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Errors detected!
+2025-03-10 16:56:30.405 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation detected one or more steps with errors.
+2025-03-10 16:56:30.405 WARN  <carga - Insert / update> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Transformation is killing the other steps!
+2025-03-10 17:04:13.062 INFO  <Thread-1411> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Dispatching started for transformation [carga]
+2025-03-10 17:04:13.529 INFO  <init of Table output.0 (Thread-1432)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-10 17:04:13.737 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 17:04:13.737 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 17:04:13.741 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=34, W=34, U=0, E=0)
+2025-03-10 17:04:13.741 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-03-10 17:04:13.839 INFO  <carga - Microsoft Excel input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=317, O=0, R=0, W=317, U=0, E=0)
+2025-03-10 17:04:13.842 INFO  <carga - String operations> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 17:04:13.847 INFO  <carga - Set field value to a constant> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 17:04:13.918 INFO  <carga - Table input 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-10 17:04:13.918 INFO  <carga - Table input> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-10 17:04:13.951 INFO  <carga - Stream lookup> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=323, W=317, U=0, E=0)
+2025-03-10 17:04:13.955 INFO  <carga - Stream lookup 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=351, W=317, U=0, E=0)
+2025-03-10 17:04:13.960 INFO  <carga - Split fields> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 17:04:13.965 INFO  <carga - String operations 3> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 17:04:13.971 INFO  <carga - String operations 3 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 17:04:14.287 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished reading query, closing connection
+2025-03-10 17:04:14.290 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=4729, W=4729, U=0, E=0)
+2025-03-10 17:04:14.441 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-10 17:04:14.448 INFO  <carga - Stream lookup 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=5046, W=317, U=0, E=0)
+2025-03-10 17:04:14.451 INFO  <carga - Select values> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 17:04:14.460 INFO  <carga - Set IsRetail> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=317, U=0, E=0)
+2025-03-10 17:04:14.460 INFO  <carga - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=317, W=84, U=0, E=0)
+2025-03-10 17:04:14.463 INFO  <carga - Set IsRetail 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 17:04:14.471 INFO  <carga - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=0, R=84, W=84, U=0, E=0)
+2025-03-10 17:04:14.987 INFO  <carga - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\GALAC\carga.ktr]  Finished processing (I=0, O=84, R=84, W=84, U=0, E=0)

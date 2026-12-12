@@ -1,0 +1,402 @@
+2025-04-18 14:21:26.552 INFO  <Thread-22> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD $]
+2025-04-18 14:21:27.899 INFO  <init of Output.0 (Thread-46)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:21:28.064 INFO  <ETL_COMERCIALIZADORA REMBD $ - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection.
+2025-04-18 14:21:28.066 INFO  <ETL_COMERCIALIZADORA REMBD $ - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:21:28.086 INFO  <ETL_COMERCIALIZADORA REMBD $ - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMBD $.txt'
+2025-04-18 14:21:28.109 INFO  <ETL_COMERCIALIZADORA REMBD $ - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=373, O=0, R=0, W=744, U=0, E=0)
+2025-04-18 14:21:28.115 INFO  <ETL_COMERCIALIZADORA REMBD $ - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:21:28.119 INFO  <ETL_COMERCIALIZADORA REMBD $ - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:21:28.274 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:28.278 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:21:28.282 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:28.287 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:21:28.441 INFO  <ETL_COMERCIALIZADORA REMBD $ - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=41, W=0, U=0, E=0)
+2025-04-18 14:21:28.490 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:21:28.491 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:21:28.755 INFO  <ETL_COMERCIALIZADORA REMBD $ - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:28.965 INFO  <ETL_COMERCIALIZADORA REMBD $ - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=2383, O=0, R=0, W=2383, U=0, E=0)
+2025-04-18 14:21:28.986 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:28.990 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:21:29.183 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:21:29.199 INFO  <ETL_COMERCIALIZADORA REMBD $ - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=472, W=0, U=0, E=0)
+2025-04-18 14:21:29.231 INFO  <ETL_COMERCIALIZADORA REMBD $ - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=7, W=0, U=0, E=0)
+2025-04-18 14:21:29.246 INFO  <ETL_COMERCIALIZADORA REMBD $ - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=7, W=0, U=0, E=0)
+2025-04-18 14:21:29.421 INFO  <ETL_COMERCIALIZADORA REMBD $ - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=2383, W=0, U=0, E=0)
+2025-04-18 14:21:45.677 INFO  <Thread-76> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD $]
+2025-04-18 14:21:46.203 INFO  <init of Output.0 (Thread-99)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:21:47.240 INFO  <ETL_COMERCIALIZADORA REMBD $ - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection.
+2025-04-18 14:21:47.242 INFO  <ETL_COMERCIALIZADORA REMBD $ - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:21:47.243 INFO  <ETL_COMERCIALIZADORA REMBD $ - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMBD $.txt'
+2025-04-18 14:21:47.252 INFO  <ETL_COMERCIALIZADORA REMBD $ - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=373, O=0, R=0, W=744, U=0, E=0)
+2025-04-18 14:21:47.255 INFO  <ETL_COMERCIALIZADORA REMBD $ - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:21:47.262 INFO  <ETL_COMERCIALIZADORA REMBD $ - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:21:47.344 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:47.349 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:21:47.560 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:21:47.654 INFO  <ETL_COMERCIALIZADORA REMBD $ - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:47.855 INFO  <ETL_COMERCIALIZADORA REMBD $ - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=2383, O=0, R=0, W=2383, U=0, E=0)
+2025-04-18 14:21:47.878 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:47.891 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:21:47.901 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:21:47.902 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:21:48.112 INFO  <ETL_COMERCIALIZADORA REMBD $ - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=413, W=372, U=0, E=0)
+2025-04-18 14:21:48.117 INFO  <ETL_COMERCIALIZADORA REMBD $ - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=844, W=372, U=0, E=0)
+2025-04-18 14:21:48.188 INFO  <ETL_COMERCIALIZADORA REMBD $ - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=379, W=372, U=0, E=0)
+2025-04-18 14:21:48.192 INFO  <ETL_COMERCIALIZADORA REMBD $ - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=379, W=372, U=0, E=0)
+2025-04-18 14:21:48.197 INFO  <ETL_COMERCIALIZADORA REMBD $ - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:21:48.202 INFO  <ETL_COMERCIALIZADORA REMBD $ - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:21:48.207 INFO  <ETL_COMERCIALIZADORA REMBD $ - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=10, R=9, W=9, U=0, E=0)
+2025-04-18 14:21:48.208 INFO  <ETL_COMERCIALIZADORA REMBD $ - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:21:48.231 INFO  <ETL_COMERCIALIZADORA REMBD $ - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:21:48.235 INFO  <ETL_COMERCIALIZADORA REMBD $ - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:21:48.262 INFO  <ETL_COMERCIALIZADORA REMBD $ - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=2746, W=363, U=0, E=0)
+2025-04-18 14:21:48.295 INFO  <ETL_COMERCIALIZADORA REMBD $ - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:21:48.391 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:21:48.438 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:22:42.988 INFO  <ETL_COMERCIALIZADORA REMBD $ - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=363, R=363, W=363, U=0, E=0)
+2025-04-18 14:24:00.925 INFO  <Thread-139> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Dispatching started for transformation [ETL_BELLEZA IMPORT 2022 B CA]
+2025-04-18 14:24:01.969 INFO  <init of Output.0 (Thread-162)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:24:02.758 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:24:02.759 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:24:02.761 INFO  <ETL_BELLEZA IMPORT 2022 B CA - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/BELLEZA IMPORT 2022 CA.txt'
+2025-04-18 14:24:02.788 INFO  <ETL_BELLEZA IMPORT 2022 B CA - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=1297, O=0, R=0, W=2592, U=0, E=0)
+2025-04-18 14:24:02.792 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1296, W=1296, U=0, E=0)
+2025-04-18 14:24:02.799 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1296, W=1296, U=0, E=0)
+2025-04-18 14:24:02.839 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:24:02.845 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:24:02.965 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:24:02.968 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:24:03.003 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:24:03.023 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1337, W=1296, U=0, E=0)
+2025-04-18 14:24:03.099 INFO  <ETL_BELLEZA IMPORT 2022 B CA - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:24:03.134 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:24:03.300 INFO  <ETL_BELLEZA IMPORT 2022 B CA - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=2746, O=0, R=0, W=2746, U=0, E=0)
+2025-04-18 14:24:05.553 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:24:05.558 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:24:05.720 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:24:05.732 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1768, W=1296, U=0, E=0)
+2025-04-18 14:24:05.766 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1303, W=1296, U=0, E=0)
+2025-04-18 14:24:05.770 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1303, W=1296, U=0, E=0)
+2025-04-18 14:24:05.777 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1296, W=1296, U=0, E=0)
+2025-04-18 14:24:05.782 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1296, W=1296, U=0, E=0)
+2025-04-18 14:24:05.785 INFO  <ETL_BELLEZA IMPORT 2022 B CA - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1293, W=1293, U=0, E=0)
+2025-04-18 14:24:05.786 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=4, R=3, W=3, U=0, E=0)
+2025-04-18 14:24:05.789 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1293, W=1293, U=0, E=0)
+2025-04-18 14:24:05.796 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1293, W=1293, U=0, E=0)
+2025-04-18 14:24:05.801 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=4039, W=1293, U=0, E=0)
+2025-04-18 14:24:05.806 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=0, R=1293, W=1293, U=0, E=0)
+2025-04-18 14:24:27.730 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=0, O=119, R=119, W=119, U=0, E=0)
+2025-04-18 14:24:52.117 INFO  <Thread-192> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD $]
+2025-04-18 14:24:52.629 INFO  <init of Output.0 (Thread-215)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:24:55.153 INFO  <ETL_COMERCIALIZADORA REMBD $ - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection.
+2025-04-18 14:24:55.153 INFO  <ETL_COMERCIALIZADORA REMBD $ - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMBD $.txt'
+2025-04-18 14:24:55.154 INFO  <ETL_COMERCIALIZADORA REMBD $ - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:24:55.157 INFO  <ETL_COMERCIALIZADORA REMBD $ - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=373, O=0, R=0, W=744, U=0, E=0)
+2025-04-18 14:24:55.169 INFO  <ETL_COMERCIALIZADORA REMBD $ - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:24:55.200 INFO  <ETL_COMERCIALIZADORA REMBD $ - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:24:55.236 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:24:55.239 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:24:55.240 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:24:55.242 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:24:55.401 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:24:55.402 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:24:55.437 INFO  <ETL_COMERCIALIZADORA REMBD $ - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=413, W=372, U=0, E=0)
+2025-04-18 14:24:57.160 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:24:57.177 INFO  <ETL_COMERCIALIZADORA REMBD $ - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:24:57.375 INFO  <ETL_COMERCIALIZADORA REMBD $ - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=844, W=372, U=0, E=0)
+2025-04-18 14:24:57.389 INFO  <ETL_COMERCIALIZADORA REMBD $ - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=379, W=372, U=0, E=0)
+2025-04-18 14:24:57.395 INFO  <ETL_COMERCIALIZADORA REMBD $ - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=379, W=372, U=0, E=0)
+2025-04-18 14:24:57.399 INFO  <ETL_COMERCIALIZADORA REMBD $ - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:24:57.404 INFO  <ETL_COMERCIALIZADORA REMBD $ - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=372, W=372, U=0, E=0)
+2025-04-18 14:24:57.409 INFO  <ETL_COMERCIALIZADORA REMBD $ - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:24:57.430 INFO  <ETL_COMERCIALIZADORA REMBD $ - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:24:57.430 INFO  <ETL_COMERCIALIZADORA REMBD $ - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=10, R=9, W=9, U=0, E=0)
+2025-04-18 14:24:57.462 INFO  <ETL_COMERCIALIZADORA REMBD $ - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:24:57.937 INFO  <ETL_COMERCIALIZADORA REMBD $ - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:25:05.058 INFO  <ETL_COMERCIALIZADORA REMBD $ - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished reading query, closing connection
+2025-04-18 14:25:05.218 INFO  <ETL_COMERCIALIZADORA REMBD $ - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:25:05.257 INFO  <ETL_COMERCIALIZADORA REMBD $ - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=3228, W=363, U=0, E=0)
+2025-04-18 14:25:05.290 INFO  <ETL_COMERCIALIZADORA REMBD $ - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=0, O=0, R=363, W=363, U=0, E=0)
+2025-04-18 14:26:08.357 INFO  <ETL_COMERCIALIZADORA REMBD $ - Update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMBD $.ktr]  Finished processing (I=363, O=0, R=363, W=363, U=6, E=0)
+2025-04-18 14:27:05.561 INFO  <ETL_BELLEZA IMPORT 2022 B CA - Update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_BELLEZA IMPORT 2022 CA.ktr]  Finished processing (I=1174, O=0, R=1174, W=1174, U=16, E=0)
+2025-04-18 14:33:07.974 INFO  <Thread-254> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD BS]
+2025-04-18 14:33:08.562 INFO  <init of Output.0 (Thread-277)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:33:09.931 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:33:09.931 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:33:09.931 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMNBD CA.txt'
+2025-04-18 14:33:09.935 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=315, O=0, R=0, W=628, U=0, E=0)
+2025-04-18 14:33:09.939 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:33:09.956 INFO  <ETL_COMERCIALIZADORA REMBD BS - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:33:10.029 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:10.029 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:10.034 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:33:10.034 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:33:10.198 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:33:10.200 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:33:10.203 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=355, W=314, U=0, E=0)
+2025-04-18 14:33:10.274 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:10.363 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:10.373 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:33:10.437 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:33:10.517 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:33:10.571 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=786, W=314, U=0, E=0)
+2025-04-18 14:33:10.582 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Unexpected error
+2025-04-18 14:33:10.583 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [PaidAmount] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:105)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-18 14:33:10.583 INFO  <ETL_COMERCIALIZADORA REMBD BS - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:33:10.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=15, W=15, U=0, E=0)
+2025-04-18 14:33:10.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=115, W=115, U=0, E=0)
+2025-04-18 14:33:10.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=10, W=10, U=0, E=0)
+2025-04-18 14:33:10.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=9, W=9, U=0, E=0)
+2025-04-18 14:33:10.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=10, W=10, U=0, E=0)
+2025-04-18 14:33:10.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=9, W=9, U=0, E=0)
+2025-04-18 14:33:10.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=2874, W=9, U=0, E=0)
+2025-04-18 14:33:10.596 INFO  <ETL_COMERCIALIZADORA REMBD BS - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:33:10.817 INFO  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-18 14:33:10.817 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:33:10.832 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:33:10.852 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:33:10.877 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation detected one or more steps with errors.
+2025-04-18 14:33:10.877 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation is killing the other steps!
+2025-04-18 14:33:23.283 INFO  <Thread-307> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD BS]
+2025-04-18 14:33:24.987 INFO  <init of Output.0 (Thread-331)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:33:25.084 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:33:25.085 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMNBD CA.txt'
+2025-04-18 14:33:25.085 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:33:25.089 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=315, O=0, R=0, W=628, U=0, E=0)
+2025-04-18 14:33:25.113 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:33:25.145 INFO  <ETL_COMERCIALIZADORA REMBD BS - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:33:25.167 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:25.176 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:33:25.351 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:33:25.423 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:25.585 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:33:25.768 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:25.778 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:33:25.928 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:33:25.979 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=0, U=0, E=0)
+2025-04-18 14:33:28.437 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:28.480 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:33:28.670 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=0, U=0, E=0)
+2025-04-18 14:33:28.702 INFO  <ETL_COMERCIALIZADORA REMBD BS - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=0, U=0, E=0)
+2025-04-18 14:33:28.735 INFO  <ETL_COMERCIALIZADORA REMBD BS - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=0, U=0, E=0)
+2025-04-18 14:33:28.910 INFO  <ETL_COMERCIALIZADORA REMBD BS - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=2865, W=0, U=0, E=0)
+2025-04-18 14:33:28.926 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:33:36.303 INFO  <Thread-360> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD BS]
+2025-04-18 14:33:37.185 INFO  <init of Output.0 (Thread-383)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:33:37.287 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:33:37.288 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:33:37.289 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMNBD CA.txt'
+2025-04-18 14:33:37.293 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=315, O=0, R=0, W=628, U=0, E=0)
+2025-04-18 14:33:37.299 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:33:37.303 INFO  <ETL_COMERCIALIZADORA REMBD BS - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:33:37.379 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:37.383 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:37.384 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:33:37.390 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:33:37.548 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=355, W=314, U=0, E=0)
+2025-04-18 14:33:37.554 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:33:37.634 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:37.714 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:33:37.718 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:33:37.796 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:33:37.843 INFO  <ETL_COMERCIALIZADORA REMBD BS - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=2865, W=0, U=0, E=0)
+2025-04-18 14:33:37.845 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:33:37.875 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:33:37.927 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=786, W=314, U=0, E=0)
+2025-04-18 14:33:37.939 INFO  <ETL_COMERCIALIZADORA REMBD BS - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:33:37.970 INFO  <ETL_COMERCIALIZADORA REMBD BS - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:35:37.291 INFO  <Thread-413> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD BS]
+2025-04-18 14:35:38.289 INFO  <init of Output.0 (Thread-436)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:35:38.386 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:35:38.386 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:35:38.388 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMNBD CA.txt'
+2025-04-18 14:35:38.391 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=315, O=0, R=0, W=628, U=0, E=0)
+2025-04-18 14:35:38.422 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:35:38.454 INFO  <ETL_COMERCIALIZADORA REMBD BS - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:35:38.468 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:35:38.470 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:35:38.471 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:35:38.473 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:35:38.650 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=355, W=314, U=0, E=0)
+2025-04-18 14:35:38.657 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:35:38.662 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:35:38.836 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:35:38.925 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:35:38.932 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:35:39.132 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=786, W=314, U=0, E=0)
+2025-04-18 14:35:39.135 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Unexpected error
+2025-04-18 14:35:39.135 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [PaidAmount] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:105)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=7, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=178, W=170, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=46, W=38, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=2868, W=3, U=0, E=0)
+2025-04-18 14:35:39.137 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:35:39.375 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:35:39.456 INFO  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-18 14:35:39.456 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:35:39.456 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:35:39.486 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:35:39.550 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation detected one or more steps with errors.
+2025-04-18 14:35:39.550 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation is killing the other steps!
+2025-04-18 14:36:23.615 INFO  <Thread-468> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD BS]
+2025-04-18 14:36:24.255 INFO  <init of Output.0 (Thread-491)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:36:24.429 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:36:24.430 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:36:24.430 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMNBD CA.txt'
+2025-04-18 14:36:24.435 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=315, O=0, R=0, W=628, U=0, E=0)
+2025-04-18 14:36:24.467 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:36:24.499 INFO  <ETL_COMERCIALIZADORA REMBD BS - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:36:24.525 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:36:24.525 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:36:24.527 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:36:24.531 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:36:24.721 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=355, W=314, U=0, E=0)
+2025-04-18 14:36:24.725 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:36:24.725 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:36:24.823 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:36:25.023 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:36:25.056 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:36:25.072 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:36:25.232 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:36:25.270 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=786, W=314, U=0, E=0)
+2025-04-18 14:36:25.286 INFO  <ETL_COMERCIALIZADORA REMBD BS - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:36:25.290 INFO  <ETL_COMERCIALIZADORA REMBD BS - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:36:25.294 INFO  <ETL_COMERCIALIZADORA REMBD BS - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:36:25.298 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:36:25.301 INFO  <ETL_COMERCIALIZADORA REMBD BS - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=3, R=2, W=2, U=0, E=0)
+2025-04-18 14:36:25.301 INFO  <ETL_COMERCIALIZADORA REMBD BS - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:36:25.304 INFO  <ETL_COMERCIALIZADORA REMBD BS - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:36:25.313 INFO  <ETL_COMERCIALIZADORA REMBD BS - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:36:25.326 INFO  <ETL_COMERCIALIZADORA REMBD BS - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=3177, W=312, U=0, E=0)
+2025-04-18 14:36:25.358 INFO  <ETL_COMERCIALIZADORA REMBD BS - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:36:25.589 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Because of an error, this step can't continue: 
+2025-04-18 14:36:25.589 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error inserting row into table [DebtAccount] with values: [62], [CAN], [FAC], [32], [IMPORTADORA EL PUERTO DE LA TINTA, C.A.], [1], [OFICINA], [2024/08/05 00:00:00], [2024/11/14 00:00:00], [2024/08/05 00:00:00], [null], [0.0], [783869.0], [125419.0], [909288.0], [null], [VED], [1], [null], [null], [N], [62], [N], [00-000076], [Comercializadora REMBD C.A B], [1], [32], [Comercializadora REMBD C.A B], [0], [905], [0], [1], [909288.0], [null]
+
+Error inserting/updating row
+Invalid column name 'Balance'.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:384)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Invalid column name 'Balance'.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:262)
+	... 3 more
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Invalid column name 'Balance'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 4 more
+
+2025-04-18 14:36:25.900 INFO  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-18 14:36:25.902 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:36:25.902 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:36:25.912 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:36:25.944 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation detected one or more steps with errors.
+2025-04-18 14:36:25.945 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation is killing the other steps!
+2025-04-18 14:37:08.734 INFO  <Thread-524> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD BS]
+2025-04-18 14:37:09.277 INFO  <init of Output.0 (Thread-548)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:37:09.403 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:37:09.403 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMNBD CA.txt'
+2025-04-18 14:37:09.404 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:37:09.406 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=315, O=0, R=0, W=628, U=0, E=0)
+2025-04-18 14:37:09.434 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:37:09.466 INFO  <ETL_COMERCIALIZADORA REMBD BS - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:37:09.492 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:37:09.492 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:37:09.496 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:37:09.496 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:37:09.678 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:37:09.685 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:37:09.697 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=355, W=314, U=0, E=0)
+2025-04-18 14:37:09.885 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:37:09.891 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:37:09.899 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:37:10.043 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:37:10.043 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:37:10.098 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=786, W=314, U=0, E=0)
+2025-04-18 14:37:10.100 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Unexpected error
+2025-04-18 14:37:10.101 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [PaidAmount] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:105)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-18 14:37:10.101 INFO  <ETL_COMERCIALIZADORA REMBD BS - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=45, W=38, U=0, E=0)
+2025-04-18 14:37:10.102 INFO  <ETL_COMERCIALIZADORA REMBD BS - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=157, W=149, U=0, E=0)
+2025-04-18 14:37:10.102 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=5, W=4, U=0, E=0)
+2025-04-18 14:37:10.102 INFO  <ETL_COMERCIALIZADORA REMBD BS - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=2867, W=2, U=0, E=0)
+2025-04-18 14:37:10.102 INFO  <ETL_COMERCIALIZADORA REMBD BS - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-18 14:37:10.102 INFO  <ETL_COMERCIALIZADORA REMBD BS - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-18 14:37:10.102 INFO  <ETL_COMERCIALIZADORA REMBD BS - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-18 14:37:10.104 INFO  <ETL_COMERCIALIZADORA REMBD BS - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-18 14:37:10.104 INFO  <ETL_COMERCIALIZADORA REMBD BS - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-04-18 14:37:10.395 INFO  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-18 14:37:10.397 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:37:10.398 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:37:10.422 ERROR <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Errors detected!
+2025-04-18 14:37:10.481 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation detected one or more steps with errors.
+2025-04-18 14:37:10.481 WARN  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Transformation is killing the other steps!
+2025-04-18 14:40:26.175 INFO  <Thread-586> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Dispatching started for transformation [ETL_COMERCIALIZADORA REMBD BS]
+2025-04-18 14:40:26.751 INFO  <init of Output.0 (Thread-610)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-18 14:40:26.985 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/cxc emitido por galac/COMERCIALIZADORA REMNBD CA.txt'
+2025-04-18 14:40:26.985 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection.
+2025-04-18 14:40:26.986 INFO  <ETL_COMERCIALIZADORA REMBD BS - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-18 14:40:26.988 INFO  <ETL_COMERCIALIZADORA REMBD BS - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=315, O=0, R=0, W=628, U=0, E=0)
+2025-04-18 14:40:26.992 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:40:26.995 INFO  <ETL_COMERCIALIZADORA REMBD BS - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:40:27.064 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:40:27.068 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-18 14:40:27.070 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:40:27.074 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-18 14:40:27.228 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=355, W=314, U=0, E=0)
+2025-04-18 14:40:27.233 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-18 14:40:27.242 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-18 14:40:27.322 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:40:27.392 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished reading query, closing connection
+2025-04-18 14:40:27.398 INFO  <ETL_COMERCIALIZADORA REMBD BS - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-18 14:40:27.493 INFO  <ETL_COMERCIALIZADORA REMBD BS - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=2865, O=0, R=0, W=2865, U=0, E=0)
+2025-04-18 14:40:27.557 INFO  <ETL_COMERCIALIZADORA REMBD BS - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-18 14:40:27.557 INFO  <ETL_COMERCIALIZADORA REMBD BS - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=786, W=314, U=0, E=0)
+2025-04-18 14:40:27.562 INFO  <ETL_COMERCIALIZADORA REMBD BS - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:40:27.568 INFO  <ETL_COMERCIALIZADORA REMBD BS - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=321, W=314, U=0, E=0)
+2025-04-18 14:40:27.574 INFO  <ETL_COMERCIALIZADORA REMBD BS - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:40:27.577 INFO  <ETL_COMERCIALIZADORA REMBD BS - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=314, W=314, U=0, E=0)
+2025-04-18 14:40:27.579 INFO  <ETL_COMERCIALIZADORA REMBD BS - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=3, R=2, W=2, U=0, E=0)
+2025-04-18 14:40:27.583 INFO  <ETL_COMERCIALIZADORA REMBD BS - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:40:27.590 INFO  <ETL_COMERCIALIZADORA REMBD BS - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:40:27.595 INFO  <ETL_COMERCIALIZADORA REMBD BS - Calculator> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:40:27.601 INFO  <ETL_COMERCIALIZADORA REMBD BS - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=3177, W=312, U=0, E=0)
+2025-04-18 14:40:27.607 INFO  <ETL_COMERCIALIZADORA REMBD BS - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=0, R=312, W=312, U=0, E=0)
+2025-04-18 14:40:59.796 INFO  <ETL_COMERCIALIZADORA REMBD BS - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\ETL_COMERCIALIZADORA REMNBD CA.ktr]  Finished processing (I=0, O=312, R=312, W=312, U=0, E=0)

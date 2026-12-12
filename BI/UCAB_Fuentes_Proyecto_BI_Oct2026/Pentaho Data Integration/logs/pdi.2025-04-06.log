@@ -1,0 +1,1106 @@
+2025-04-06 23:39:03.448 INFO  <Thread-25> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:39:04.679 INFO  <init of Output.0 (Thread-45)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:39:05.393 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:39:05.397 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:39:05.413 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:39:05.456 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:39:05.472 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:39:05.572 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:39:05.574 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:39:05.574 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:39:05.578 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:39:05.584 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:39:05.762 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:39:05.787 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:39:05.900 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:39:05.900 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:39:05.900 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:39:06.243 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:39:06.270 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:39:06.446 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:39:06.507 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:39:06.538 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:39:06.570 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:40:43.628 INFO  <Thread-89> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:40:44.244 INFO  <init of Output.0 (Thread-114)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:40:44.355 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:40:44.356 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:40:44.357 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:40:44.372 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:40:44.404 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:40:44.507 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:40:44.512 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:40:44.523 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:40:44.523 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:40:44.528 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:40:44.714 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:40:44.920 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:40:44.920 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:40:44.920 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:40:45.297 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:40:45.330 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:40:45.530 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:40:45.530 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Fields 'ID_CUSTOMER', 'ID_EMPRESA', 'ID_SALESREP' used in the condition are not found in input from previous steps
+
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.checkNonExistingFields(FilterRows.java:188)
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.processRow(FilterRows.java:91)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:40:45.533 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:40:45.533 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1359, W=887, U=0, E=0)
+2025-04-06 23:40:45.533 WARN  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:40:45.534 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=157, W=149, U=0, E=0)
+2025-04-06 23:40:45.535 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-04-06 23:40:45.535 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=34, U=0, E=0)
+2025-04-06 23:40:45.536 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:40:45.536 WARN  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:40:45.550 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:40:46.054 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:40:46.058 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:40:46.139 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:40:59.650 INFO  <Thread-142> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:41:00.162 INFO  <init of Output.0 (Thread-167)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:41:00.336 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:41:00.337 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:41:00.340 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:41:00.357 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:41:00.361 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:41:01.150 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:41:01.150 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:41:01.151 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:41:01.154 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:41:01.165 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:41:01.387 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:41:02.366 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:41:02.366 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:41:02.366 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:41:03.347 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:41:03.353 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:41:03.506 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:41:03.507 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Fields 'ID_CUSTOMER', 'ID_EMPRESA', 'ID_SALESREP' used in the condition are not found in input from previous steps
+
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.checkNonExistingFields(FilterRows.java:188)
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.processRow(FilterRows.java:91)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:41:03.507 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:41:03.508 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1481, W=1008, U=0, E=0)
+2025-04-06 23:41:03.508 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=9, W=2, U=0, E=0)
+2025-04-06 23:41:03.508 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-06 23:41:03.508 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=102, W=95, U=0, E=0)
+2025-04-06 23:41:03.508 WARN  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:41:03.509 WARN  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:41:03.513 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:41:03.554 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:41:04.357 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:41:04.357 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:41:04.384 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:44:46.385 INFO  <Thread-197> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:44:46.980 INFO  <init of Output.0 (Thread-222)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:44:47.415 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:44:47.417 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:44:47.421 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:44:47.432 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:44:47.463 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:44:47.557 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:44:47.837 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:44:47.840 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:44:47.845 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:44:47.998 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:44:48.001 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:44:48.042 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:44:48.081 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:44:48.158 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:44:48.393 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:44:48.414 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:44:48.547 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:44:48.585 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:44:48.586 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [VENDEDOR] couldn't be found in the input stream!
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.initFieldNumbers(TextFileOutput.java:90)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.processRow(TextFileOutput.java:454)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:44:48.587 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=112, W=104, U=0, E=0)
+2025-04-06 23:44:48.588 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=10, W=3, U=0, E=0)
+2025-04-06 23:44:48.589 INFO  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:44:48.589 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1320, W=847, U=0, E=0)
+2025-04-06 23:44:48.590 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-06 23:44:48.590 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-06 23:44:48.590 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:44:48.591 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:44:48.591 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:44:49.109 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:44:49.111 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:44:49.127 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:44:58.619 INFO  <Thread-252> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:44:59.430 INFO  <init of Output.0 (Thread-277)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:44:59.930 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:44:59.931 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:44:59.933 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:44:59.943 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:44:59.959 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:45:00.097 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:45:00.097 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:45:00.101 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:45:00.109 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:45:00.134 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:45:00.298 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:45:00.298 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:45:00.298 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:45:00.307 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:45:01.743 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:45:01.761 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:45:01.959 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:45:01.960 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Error writing line
+
+Error writing field content to file
+
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:511)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowToFile(TextFileOutput.java:386)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowTo(TextFileOutput.java:469)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.processRow(TextFileOutput.java:462)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleStepException: 
+Error writing field content to file
+
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:670)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:502)
+	... 5 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBinaryString(ValueMetaBase.java:2460)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.formatField(TextFileOutput.java:525)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:627)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-06 23:45:01.960 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=234, W=226, U=0, E=0)
+2025-04-06 23:45:01.961 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-06 23:45:01.961 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-06 23:45:01.961 INFO  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=1, R=1, W=0, U=0, E=1)
+2025-04-06 23:45:01.961 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=114, W=107, U=0, E=0)
+2025-04-06 23:45:01.962 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:45:01.962 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:45:01.962 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:45:01.973 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:45:02.043 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:45:02.478 ERROR <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:45:02.478 ERROR <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:45:02.571 ERROR <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:46:01.156 INFO  <Thread-307> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:46:02.416 INFO  <init of Output.0 (Thread-332)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:46:02.514 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:46:02.515 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:46:02.516 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:46:02.524 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:46:02.545 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:46:02.675 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:46:02.679 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:46:02.686 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:46:02.688 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:46:02.691 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:46:02.865 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:46:02.976 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:46:03.010 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:46:03.010 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:46:03.405 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:46:03.435 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:46:03.557 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:46:03.593 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:46:03.593 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Error writing line
+
+Error writing field content to file
+
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:511)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowToFile(TextFileOutput.java:386)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowTo(TextFileOutput.java:469)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.processRow(TextFileOutput.java:462)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleStepException: 
+Error writing field content to file
+
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:670)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:502)
+	... 5 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBinaryString(ValueMetaBase.java:2460)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.formatField(TextFileOutput.java:525)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:627)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-06 23:46:03.594 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=5, W=4, U=0, E=0)
+2025-04-06 23:46:03.596 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=128, W=120, U=0, E=0)
+2025-04-06 23:46:03.596 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-06 23:46:03.596 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=25, W=18, U=0, E=0)
+2025-04-06 23:46:03.596 INFO  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=1, R=1, W=0, U=0, E=1)
+2025-04-06 23:46:03.596 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:46:03.596 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:46:03.606 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:46:03.606 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:46:04.121 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:46:04.124 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:46:04.135 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:47:10.849 INFO  <Thread-361> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:47:11.515 INFO  <init of Output.0 (Thread-381)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:47:11.614 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:47:11.614 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:47:11.615 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:47:11.619 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:47:11.622 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:47:11.725 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:47:11.733 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:47:11.734 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:47:11.736 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:47:11.737 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:47:11.917 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:47:11.931 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:47:11.936 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:47:11.994 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:47:11.994 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:47:12.243 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:47:12.270 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:47:12.463 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:47:12.464 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Step [Date to String] is invalid as target.
+
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.processRow(FilterRows.java:100)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:47:12.464 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:47:12.464 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1184, W=711, U=0, E=0)
+2025-04-06 23:47:12.465 WARN  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:47:12.465 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=64, W=56, U=0, E=0)
+2025-04-06 23:47:12.465 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=10, W=3, U=0, E=0)
+2025-04-06 23:47:12.467 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-06 23:47:12.467 WARN  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:47:12.497 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:47:12.987 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:47:12.987 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:47:12.997 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:48:16.602 INFO  <Thread-419> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:48:17.290 INFO  <init of Output.0 (Thread-441)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:48:17.716 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:48:17.717 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:48:17.719 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:48:17.726 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:48:17.742 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:48:18.006 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:48:18.041 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:48:18.080 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:48:18.090 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:48:18.096 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:48:18.160 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:48:18.259 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:48:18.259 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:48:18.318 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:48:20.662 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:48:20.669 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:48:20.827 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:48:20.846 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:48:20.846 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Error writing line
+
+Error writing field content to file
+
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:511)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowToFile(TextFileOutput.java:386)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowTo(TextFileOutput.java:469)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.processRow(TextFileOutput.java:462)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleStepException: 
+Error writing field content to file
+
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:670)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:502)
+	... 5 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Moneda String] to a Number
+
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBinaryString(ValueMetaBase.java:2460)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.formatField(TextFileOutput.java:525)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:627)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Moneda String : couldn't convert String to number 
+
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Moneda String : couldn't convert String to number : non-numeric character found at position 1 for value [VED]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-06 23:48:20.846 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=197, W=189, U=0, E=0)
+2025-04-06 23:48:20.847 INFO  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=1, R=1, W=0, U=0, E=1)
+2025-04-06 23:48:20.847 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-06 23:48:20.848 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-06 23:48:20.848 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=57, W=50, U=0, E=0)
+2025-04-06 23:48:20.848 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:48:20.848 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:48:20.849 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:48:20.858 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:48:21.329 ERROR <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:48:21.329 ERROR <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:48:21.342 ERROR <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:49:05.879 INFO  <Thread-469> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:49:06.698 INFO  <init of Output.0 (Thread-491)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:49:07.447 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:49:07.448 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:49:07.449 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:49:07.453 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:49:07.458 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:49:07.565 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:49:07.692 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:49:07.696 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:49:07.759 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:49:07.766 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:49:07.771 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:49:07.927 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:49:07.933 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:49:08.349 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:49:10.078 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:49:10.093 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:49:10.236 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:49:10.299 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:49:10.326 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:49:10.333 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:49:10.333 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Error writing line
+
+Error writing field content to file
+
+Unexpected conversion error while converting value [Numero de la factura String] to an Integer
+
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:511)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowToFile(TextFileOutput.java:386)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowTo(TextFileOutput.java:469)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.processRow(TextFileOutput.java:462)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleStepException: 
+Error writing field content to file
+
+Unexpected conversion error while converting value [Numero de la factura String] to an Integer
+
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:670)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:502)
+	... 5 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Numero de la factura String] to an Integer
+
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2131)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3868)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBinaryString(ValueMetaBase.java:2473)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.formatField(TextFileOutput.java:525)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:627)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1355)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2069)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1349)
+	... 12 more
+
+2025-04-06 23:49:10.334 INFO  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=687, R=687, W=686, U=0, E=1)
+2025-04-06 23:49:10.335 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:49:10.335 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:49:10.335 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=981, W=981, U=0, E=0)
+2025-04-06 23:49:10.335 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1081, W=1081, U=0, E=0)
+2025-04-06 23:49:10.345 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:49:10.345 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:49:10.835 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:49:10.837 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:49:10.853 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:50:17.160 INFO  <Thread-527> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:50:17.729 INFO  <init of Output.0 (Thread-549)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:50:18.591 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:50:18.592 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:50:18.593 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:50:18.600 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:50:18.617 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:50:18.673 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:50:18.682 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:50:18.682 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:50:18.684 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:50:18.698 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:50:18.879 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:50:18.912 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:50:18.933 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:50:18.933 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:50:19.204 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:50:19.210 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:50:19.369 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:50:19.405 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:50:19.430 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:50:19.430 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:50:19.430 ERROR <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Error writing line
+
+Error writing field content to file
+
+Unexpected conversion error while converting value [Numero de la factura String] to an Integer
+
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:511)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowToFile(TextFileOutput.java:386)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRowTo(TextFileOutput.java:469)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.processRow(TextFileOutput.java:462)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleStepException: 
+Error writing field content to file
+
+Unexpected conversion error while converting value [Numero de la factura String] to an Integer
+
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:670)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeRow(TextFileOutput.java:502)
+	... 5 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Numero de la factura String] to an Integer
+
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2131)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3868)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBinaryString(ValueMetaBase.java:2473)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.formatField(TextFileOutput.java:525)
+	at org.pentaho.di.trans.steps.textfileoutput.TextFileOutput.writeField(TextFileOutput.java:627)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1355)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2069)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1349)
+	... 12 more
+
+2025-04-06 23:50:19.431 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1089, W=1081, U=0, E=0)
+2025-04-06 23:50:19.431 INFO  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=687, R=687, W=686, U=0, E=1)
+2025-04-06 23:50:19.431 INFO  <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=879, W=878, U=0, E=0)
+2025-04-06 23:50:19.431 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:50:19.431 WARN  <BELLEZA IMPORT 2022 DOLAR - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:50:19.432 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=979, W=979, U=0, E=0)
+2025-04-06 23:50:19.446 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:50:19.911 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:50:19.913 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:50:19.927 ERROR <BELLEZA IMPORT 2022 DOLAR - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:51:42.782 INFO  <Thread-580> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:51:43.473 INFO  <init of Output.0 (Thread-603)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:51:43.619 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:51:43.620 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:51:43.621 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:51:43.626 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:51:43.642 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:51:43.749 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:51:43.749 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:51:43.749 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:51:43.752 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:51:43.752 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:51:43.957 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:51:43.996 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:51:43.996 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:51:44.273 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:51:44.282 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:51:44.299 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:51:44.493 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:51:44.493 ERROR <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+org.pentaho.di.core.exception.KettleValueException: 
+Unable to find value metadata with name 'FechaVen', so I can't delete it.
+
+
+Unable to find value metadata with name 'FechaVen', so I can't delete it.
+
+
+	at org.pentaho.di.trans.steps.selectvalues.SelectValuesMeta.getDeleteFields(SelectValuesMeta.java:380)
+	at org.pentaho.di.trans.steps.selectvalues.SelectValues.processRow(SelectValues.java:366)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unable to find value metadata with name 'FechaVen', so I can't delete it.
+
+	at org.pentaho.di.core.row.RowMeta.removeValueMeta(RowMeta.java:800)
+	at org.pentaho.di.trans.steps.selectvalues.SelectValuesMeta.getDeleteFields(SelectValuesMeta.java:378)
+	... 3 more
+
+2025-04-06 23:51:44.494 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:51:44.495 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=118, W=111, U=0, E=0)
+2025-04-06 23:51:44.495 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1434, W=961, U=0, E=0)
+2025-04-06 23:51:44.496 WARN  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:51:44.496 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=11, W=4, U=0, E=0)
+2025-04-06 23:51:44.497 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-04-06 23:51:44.497 WARN  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:51:44.507 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:51:44.508 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:51:44.975 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:51:44.975 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:51:44.991 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:52:08.617 INFO  <Thread-630> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:52:09.251 INFO  <init of Output.0 (Thread-653)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:52:09.613 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:52:09.615 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:52:09.617 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:52:09.626 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:52:09.642 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:52:09.756 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:09.756 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:09.757 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:09.759 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:52:09.780 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:52:09.978 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:52:10.120 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:52:10.120 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:52:10.120 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:52:12.158 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:12.167 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:52:12.361 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Couldn't find field 'FechaVencimientoNormalizada' in row!
+2025-04-06 23:52:12.362 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:52:12.362 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1453, W=981, U=0, E=0)
+2025-04-06 23:52:12.363 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=90, W=82, U=0, E=0)
+2025-04-06 23:52:12.363 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-06 23:52:12.363 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=10, W=3, U=0, E=0)
+2025-04-06 23:52:12.363 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-06 23:52:12.364 WARN  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:52:12.364 WARN  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:52:12.372 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:52:12.387 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:52:12.838 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:52:12.841 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:52:12.863 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:52:40.248 INFO  <Thread-681> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:52:40.841 INFO  <init of Output.0 (Thread-704)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:52:41.598 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:52:41.599 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:52:41.602 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:52:41.606 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:52:41.611 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:52:41.819 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:41.819 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:41.823 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:52:41.825 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:52:41.973 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:41.988 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:52:42.033 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:52:42.033 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:52:42.136 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:52:44.526 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:52:44.537 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:52:44.695 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:52:44.737 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:52:44.751 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:52:44.752 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [N° CxC] not found in row [[29], [CAN], [N/D], [3936], [DISTRIBUIDORA ONLY & EXPRESS, C.A.], [1], [OFICINA], [2025/02/28 00:00:00], [19/03/2025], [01/03/2025], [03/03/2025], [0.0], [22187,56], [3550], [25737,56], [null], [VED], [1], [null], [null], [N], [29], [N], [00-004339], [Belleza Import 2022 C.A $], [1], [3936], [Belleza Import 2022 C.A $], [0], [null], [0], [2]]
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:419)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:52:44.753 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=29, W=0, U=0, E=1)
+2025-04-06 23:52:44.753 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=489, W=481, U=0, E=0)
+2025-04-06 23:52:44.754 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=159, W=158, U=0, E=0)
+2025-04-06 23:52:44.754 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:52:44.754 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:52:44.755 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=380, W=373, U=0, E=0)
+2025-04-06 23:52:44.755 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=15, W=15, U=0, E=0)
+2025-04-06 23:52:44.757 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=273, W=273, U=0, E=0)
+2025-04-06 23:52:45.234 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:52:45.234 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:52:45.265 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:53:39.748 INFO  <Thread-733> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:53:40.437 INFO  <init of Output.0 (Thread-756)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:53:40.705 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:53:40.706 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:53:40.708 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:53:40.719 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:53:40.723 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:53:40.870 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:53:40.872 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:53:40.874 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:53:40.874 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:53:40.875 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:53:41.035 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:53:41.065 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:53:41.252 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:53:41.253 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:53:41.780 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:53:41.783 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:53:41.933 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:53:41.943 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:53:41.944 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [N_CTA] not found in row [[29], [CAN], [N/D], [3936], [DISTRIBUIDORA ONLY & EXPRESS, C.A.], [1], [OFICINA], [2025/02/28 00:00:00], [19/03/2025], [01/03/2025], [03/03/2025], [0.0], [22187,56], [3550], [25737,56], [null], [VED], [1], [null], [null], [N], [29], [N], [00-004339], [Belleza Import 2022 C.A $], [1], [3936], [Belleza Import 2022 C.A $], [0], [null], [0], [2]]
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:419)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:53:41.944 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=29, W=0, U=0, E=1)
+2025-04-06 23:53:41.945 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:53:41.945 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=142, W=134, U=0, E=0)
+2025-04-06 23:53:41.946 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1505, W=1032, U=0, E=0)
+2025-04-06 23:53:41.946 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:53:41.946 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-06 23:53:41.947 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-06 23:53:41.947 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=13, W=6, U=0, E=0)
+2025-04-06 23:53:41.948 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-04-06 23:53:42.420 ERROR <BELLEZA IMPORT 2022 DOLAR - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:53:42.423 ERROR <BELLEZA IMPORT 2022 DOLAR - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:53:42.442 ERROR <BELLEZA IMPORT 2022 DOLAR - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:55:06.887 INFO  <Thread-785> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:55:07.611 INFO  <init of Output.0 (Thread-808)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:55:07.800 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:55:07.801 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:55:07.802 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:55:07.805 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:55:07.810 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:55:07.981 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:55:07.981 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:55:07.983 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:55:08.177 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:55:08.194 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:55:08.544 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:55:08.548 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:55:08.681 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:55:08.690 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:55:08.757 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:55:08.837 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:55:08.891 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:55:08.894 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:55:08.894 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [N° CxC] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:105)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:55:08.895 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=176, W=168, U=0, E=0)
+2025-04-06 23:55:08.895 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=48, W=41, U=0, E=0)
+2025-04-06 23:55:08.895 INFO  <BELLEZA IMPORT 2022 DOLAR - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=6, W=6, U=0, E=0)
+2025-04-06 23:55:08.895 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=8, W=8, U=0, E=0)
+2025-04-06 23:55:08.895 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=7, U=0, E=0)
+2025-04-06 23:55:08.895 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=8, W=8, U=0, E=0)
+2025-04-06 23:55:08.895 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=35, W=7, U=0, E=0)
+2025-04-06 23:55:08.912 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:55:09.157 INFO  <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:55:09.166 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:55:09.166 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:55:09.181 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:55:09.213 WARN  <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:55:09.213 WARN  <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:56:41.793 INFO  <Thread-838> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:56:42.492 INFO  <init of Output.0 (Thread-861)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:56:42.590 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:56:42.591 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:56:42.593 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:56:42.601 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:56:42.606 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:56:42.684 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:56:42.684 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:56:42.687 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:56:42.689 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:56:42.710 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:56:42.849 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:56:42.928 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:56:42.928 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:56:43.032 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:56:43.486 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:56:43.490 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:56:43.657 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:56:43.675 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Couldn't find field 'Fecha' in row!
+2025-04-06 23:56:43.676 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:56:43.676 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=71, W=63, U=0, E=0)
+2025-04-06 23:56:43.677 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1332, W=859, U=0, E=0)
+2025-04-06 23:56:43.677 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-06 23:56:43.677 WARN  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:56:43.678 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-06 23:56:43.678 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=10, W=3, U=0, E=0)
+2025-04-06 23:56:43.678 WARN  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:56:43.687 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:56:44.154 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:56:44.154 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:56:44.230 ERROR <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:15.461 INFO  <Thread-890> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:57:16.080 INFO  <init of Output.0 (Thread-913)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:57:16.180 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:57:16.181 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:57:16.184 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:57:16.192 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:57:16.209 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:57:16.330 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:16.330 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:16.332 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:16.335 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:57:16.338 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:57:16.561 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:57:16.598 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:57:16.607 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:57:16.624 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:57:17.132 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:17.135 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:57:17.284 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:57:17.327 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Couldn't find field 'Fecha Cancelacion 2' in row!
+2025-04-06 23:57:17.327 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:57:17.327 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1313, W=840, U=0, E=0)
+2025-04-06 23:57:17.327 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=67, W=59, U=0, E=0)
+2025-04-06 23:57:17.327 WARN  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:57:17.328 WARN  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:57:17.328 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=10, W=3, U=0, E=0)
+2025-04-06 23:57:17.328 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-06 23:57:17.328 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-06 23:57:17.343 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=0)
+2025-04-06 23:57:17.807 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:17.810 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:17.848 ERROR <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:42.457 INFO  <Thread-942> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:57:43.007 INFO  <init of Output.0 (Thread-965)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:57:43.460 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:57:43.462 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:57:43.463 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:57:43.474 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:57:43.491 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:57:43.547 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:43.547 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:43.548 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:43.551 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:57:43.573 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:57:43.761 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:57:43.812 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:57:43.812 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:57:43.812 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:57:44.936 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:44.951 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:57:45.093 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:57:45.147 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:57:45.147 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [FechaVen] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:105)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-06 23:57:45.148 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=137, W=129, U=0, E=0)
+2025-04-06 23:57:45.148 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=5, W=5, U=0, E=0)
+2025-04-06 23:57:45.148 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=20, W=13, U=0, E=0)
+2025-04-06 23:57:45.148 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-04-06 23:57:45.148 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2025-04-06 23:57:45.148 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=31, W=3, U=0, E=0)
+2025-04-06 23:57:45.148 INFO  <BELLEZA IMPORT 2022 DOLAR - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-06 23:57:45.164 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:57:45.412 INFO  <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-06 23:57:45.413 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:45.414 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:45.456 ERROR <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:45.526 WARN  <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:57:45.526 WARN  <BELLEZA IMPORT 2022 DOLAR - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:57:51.942 INFO  <Thread-991> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:57:52.885 INFO  <init of Output.0 (Thread-1000)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:57:53.063 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:57:53.065 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:57:53.066 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:57:53.072 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:57:53.088 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:57:53.142 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:53.148 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:53.153 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:57:53.322 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:53.327 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:57:53.463 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:57:53.463 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:57:53.515 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:57:53.579 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:57:53.811 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:57:53.816 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:57:54.013 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:57:54.033 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:57:54.037 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:57:54.038 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:57:54.038 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Numero de la factura String] to an Integer
+
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2131)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3868)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.lookupValues(StreamLookup.java:250)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:446)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero de la factura String : couldn't convert String to Integer
+
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1355)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2069)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero de la factura String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1349)
+	... 7 more
+
+2025-04-06 23:57:54.038 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=715, W=686, U=0, E=1)
+2025-04-06 23:57:54.038 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:57:54.038 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:57:54.039 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=892, W=892, U=0, E=0)
+2025-04-06 23:57:54.040 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1076, W=1076, U=0, E=0)
+2025-04-06 23:57:54.044 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:57:54.055 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:57:54.514 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:54.514 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:57:54.536 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:59:23.535 INFO  <Thread-1043> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Dispatching started for transformation [BELLEZA IMPORT 2022 DOLAR]
+2025-04-06 23:59:24.412 INFO  <init of Output.0 (Thread-1052)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-06 23:59:24.705 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection.
+2025-04-06 23:59:24.706 INFO  <BELLEZA IMPORT 2022 DOLAR - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-06 23:59:24.707 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-06 23:59:24.713 INFO  <BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=1177, O=0, R=0, W=2352, U=0, E=0)
+2025-04-06 23:59:24.744 INFO  <BELLEZA IMPORT 2022 DOLAR - Add constants> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:59:25.110 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:59:25.149 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-06 23:59:25.500 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:59:25.506 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=41, W=41, U=0, E=0)
+2025-04-06 23:59:25.507 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:59:25.598 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-06 23:59:25.682 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1217, W=1176, U=0, E=0)
+2025-04-06 23:59:25.726 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-06 23:59:25.756 INFO  <BELLEZA IMPORT 2022 DOLAR - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-06 23:59:25.890 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished reading query, closing connection
+2025-04-06 23:59:25.893 INFO  <BELLEZA IMPORT 2022 DOLAR - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=472, W=472, U=0, E=0)
+2025-04-06 23:59:26.053 INFO  <BELLEZA IMPORT 2022 DOLAR - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1648, W=1176, U=0, E=0)
+2025-04-06 23:59:26.079 INFO  <BELLEZA IMPORT 2022 DOLAR - Fuzzy match> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:59:26.082 INFO  <BELLEZA IMPORT 2022 DOLAR - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1183, W=1176, U=0, E=0)
+2025-04-06 23:59:26.082 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Unexpected error
+2025-04-06 23:59:26.082 ERROR <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Numero Documento Origen String] to an Integer
+
+Numero Documento Origen String : couldn't convert String to Integer
+
+Numero Documento Origen String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2131)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3868)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.lookupValues(StreamLookup.java:250)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:446)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero Documento Origen String : couldn't convert String to Integer
+
+Numero Documento Origen String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1355)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2069)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Numero Documento Origen String : couldn't convert String to number : non-numeric character found at position 6 for value [03051ANULAD]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToInteger(ValueMetaBase.java:1349)
+	... 7 more
+
+2025-04-06 23:59:26.083 INFO  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=715, W=686, U=0, E=1)
+2025-04-06 23:59:26.083 INFO  <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=878, W=878, U=0, E=0)
+2025-04-06 23:59:26.083 INFO  <BELLEZA IMPORT 2022 DOLAR - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1076, W=1076, U=0, E=0)
+2025-04-06 23:59:26.083 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-06 23:59:26.083 WARN  <BELLEZA IMPORT 2022 DOLAR - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Transformation is killing the other steps!
+2025-04-06 23:59:26.085 INFO  <BELLEZA IMPORT 2022 DOLAR - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=0, O=0, R=1176, W=1176, U=0, E=0)
+2025-04-06 23:59:26.094 INFO  <BELLEZA IMPORT 2022 DOLAR - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-06 23:59:26.557 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:59:26.560 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!
+2025-04-06 23:59:26.586 ERROR <BELLEZA IMPORT 2022 DOLAR - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr]  Errors detected!

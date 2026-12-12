@@ -1,0 +1,8 @@
+2025-03-09 22:22:44.108 INFO  <Thread-24> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-09 22:22:45.610 INFO  <init of Table output.0 (Thread-37)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-09 22:22:46.364 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-09 22:22:46.523 INFO  <ETL_CUSTOMER - Look for Existing Register> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=4730, W=0, U=0, E=0)
+2025-03-09 22:22:46.550 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=4730, O=0, R=0, W=4730, U=0, E=0)
+2025-03-09 22:22:46.633 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-09 22:22:46.640 INFO  <ETL_CUSTOMER - Select values 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=10000, W=10000, U=0, E=0)
+2025-03-09 22:22:46.784 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=10000, O=0, R=0, W=10000, U=0, E=0)

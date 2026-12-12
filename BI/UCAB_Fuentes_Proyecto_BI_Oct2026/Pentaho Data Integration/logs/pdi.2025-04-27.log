@@ -1,0 +1,992 @@
+2025-04-27 00:43:55.415 INFO  <Thread-651> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:43:56.006 INFO  <init of Table output 2.0 (Thread-659)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:43:56.658 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:43:56.658 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:43:56.658 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:43:56.658 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:43:57.218 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:43:57.223 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:43:57.400 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:43:58.798 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:43:58.953 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:43:58.955 ERROR <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error
+2025-04-27 00:43:58.956 ERROR <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleException: 
+Fields 'Item Exist' used in the condition are not found in input from previous steps
+
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.checkNonExistingFields(FilterRows.java:188)
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.processRow(FilterRows.java:91)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-27 00:43:58.957 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 00:43:58.957 WARN  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 00:43:58.958 WARN  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 00:43:58.958 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30064, W=345, U=0, E=0)
+2025-04-27 00:43:58.959 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=171, W=171, U=0, E=0)
+2025-04-27 00:43:59.166 ERROR <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:43:59.167 ERROR <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:43:59.350 ERROR <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:44:20.665 INFO  <Thread-675> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:44:21.098 INFO  <init of Table output 2.0 (Thread-683)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:44:21.790 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:44:21.791 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:44:21.791 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:44:21.791 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:44:22.452 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:44:22.473 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:44:22.667 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:44:23.231 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:44:23.386 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error
+2025-04-27 00:44:23.386 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [null] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:245)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-27 00:44:23.386 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30180, W=461, U=0, E=0)
+2025-04-27 00:44:23.387 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2025-04-27 00:44:23.387 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=223, W=223, U=0, E=0)
+2025-04-27 00:44:23.398 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:44:23.611 INFO  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 00:44:23.611 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 00:44:23.612 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 00:44:23.904 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:44:23.904 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:44:24.291 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:46:41.334 INFO  <Thread-700> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:46:41.970 INFO  <init of Table output 2.0 (Thread-708)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:46:42.613 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:46:42.613 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:46:42.613 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:46:42.614 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:46:43.222 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:46:43.256 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:46:43.373 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:46:45.117 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:46:45.271 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:46:45.274 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error
+2025-04-27 00:46:45.274 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [null] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:245)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-27 00:46:45.275 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-27 00:46:45.276 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30165, W=446, U=0, E=0)
+2025-04-27 00:46:45.276 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-27 00:46:45.506 INFO  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 00:46:45.507 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:46:45.508 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:46:45.545 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:46:45.575 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 00:46:45.575 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 00:46:56.625 INFO  <Thread-723> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:46:57.156 INFO  <init of Table output 2.0 (Thread-731)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:46:57.770 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:46:57.771 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:46:57.771 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:46:57.772 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:46:58.381 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:46:58.387 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:46:58.536 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:46:59.310 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:46:59.454 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:46:59.503 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error
+2025-04-27 00:46:59.503 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [null] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:245)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-27 00:46:59.504 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=174, W=173, U=0, E=0)
+2025-04-27 00:46:59.504 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30086, W=367, U=0, E=0)
+2025-04-27 00:46:59.504 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-27 00:46:59.736 INFO  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 00:46:59.741 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:46:59.741 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:46:59.767 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:46:59.811 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 00:46:59.811 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 00:47:08.375 INFO  <Thread-747> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:47:08.855 INFO  <init of Table output 2.0 (Thread-755)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:47:09.447 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:47:09.447 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:47:09.447 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:47:09.447 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:47:10.125 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:47:10.132 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:47:10.357 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:47:11.379 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:47:11.525 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:47:11.570 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error
+2025-04-27 00:47:11.570 ERROR <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [null] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:245)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-27 00:47:11.572 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30174, W=455, U=0, E=0)
+2025-04-27 00:47:11.572 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-27 00:47:11.572 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-27 00:47:11.799 INFO  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 00:47:11.799 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 00:47:11.799 WARN  <ETL_ITEM - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 00:47:12.089 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:47:12.090 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:47:12.183 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:47:56.717 INFO  <Thread-772> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:47:57.164 INFO  <init of Table output 2.0 (Thread-780)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:47:57.816 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:47:57.817 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:47:57.817 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:47:57.817 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:47:58.474 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:47:58.482 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:47:58.625 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:47:59.328 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:47:59.471 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:47:59.521 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error
+2025-04-27 00:47:59.522 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [null] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:245)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-27 00:47:59.522 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30259, W=540, U=0, E=0)
+2025-04-27 00:47:59.522 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=71, W=70, U=0, E=0)
+2025-04-27 00:47:59.523 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=398, W=398, U=0, E=0)
+2025-04-27 00:47:59.745 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 00:47:59.745 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:47:59.749 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:47:59.765 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:47:59.815 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 00:47:59.815 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 00:48:46.028 INFO  <Thread-796> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:48:46.598 INFO  <init of Table output 2.0 (Thread-804)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:48:47.189 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:48:47.190 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:48:47.191 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:48:47.192 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:48:47.789 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:48:47.793 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:48:47.965 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:48:50.823 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:48:50.967 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:48:51.026 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30718, W=1000, U=0, E=0)
+2025-04-27 00:48:51.032 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:48:51.037 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:48:51.103 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Error in step, asking everyone to stop because of:
+2025-04-27 00:48:51.103 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Invalid column name 'ItemID'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.update.Update.lookupValues(Update.java:101)
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:319)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Invalid column name 'ItemID'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-04-27 00:48:51.334 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 00:48:51.335 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:48:51.336 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:48:51.353 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 00:48:51.384 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 00:48:51.384 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 00:49:18.333 INFO  <Thread-820> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:49:18.757 INFO  <init of Table output 2.0 (Thread-828)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:49:19.448 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:49:19.449 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:49:19.449 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:49:19.450 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:49:20.053 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:49:20.066 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:49:20.204 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:49:21.321 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:49:21.467 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:49:21.498 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30718, W=1000, U=0, E=0)
+2025-04-27 00:49:21.513 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:49:21.545 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:50:39.777 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:52:45.346 INFO  <Thread-845> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:52:45.919 INFO  <init of Table output 2.0 (Thread-853)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:52:46.587 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:52:46.588 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:52:46.588 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:52:46.589 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:52:47.146 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:52:47.151 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:52:47.308 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:52:48.113 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:52:48.256 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 00:52:48.321 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=30718, W=1000, U=0, E=0)
+2025-04-27 00:52:48.325 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:52:48.357 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:54:06.096 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:54:33.272 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM]
+2025-04-27 00:54:33.923 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:54:41.462 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM]
+2025-04-27 00:54:42.142 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:55:03.896 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM]
+2025-04-27 00:55:04.577 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr : ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:55:17.872 INFO  <Thread-888> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 00:55:18.393 INFO  <init of Table output 2.0 (Thread-896)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 00:55:19.213 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:55:19.213 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 00:55:19.213 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:55:19.213 INFO  <ETL_ITEM - Activar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 00:55:19.290 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:55:19.819 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 00:55:19.824 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:55:19.830 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:55:19.838 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:55:19.842 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 00:55:19.969 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 00:56:38.031 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=927, R=1000, W=927, U=0, E=0)
+2025-04-27 01:00:54.057 INFO  <Thread-922> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:00:54.638 INFO  <init of Table output 2.0 (Thread-931)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:00:55.426 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:00:55.427 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:00:55.505 ERROR <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error
+2025-04-27 01:00:55.505 ERROR <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Unable to find field [ItemID] in the source rows
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:175)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-27 01:00:55.505 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-27 01:00:55.505 WARN  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 01:00:55.505 WARN  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 01:00:55.576 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:00:55.582 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:00:56.116 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=16, O=0, R=0, W=14, U=0, E=0)
+2025-04-27 01:00:56.191 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-04-27 01:00:56.193 ERROR <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 01:00:56.194 ERROR <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 01:00:56.219 ERROR <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 01:01:20.683 INFO  <Thread-945> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:01:21.283 INFO  <init of Table output 2.0 (Thread-954)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:01:21.869 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:01:21.869 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:01:22.352 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:01:22.431 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:01:22.456 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 01:01:22.501 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=927, O=0, R=0, W=927, U=0, E=0)
+2025-04-27 01:01:22.562 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1927, W=1000, U=0, E=0)
+2025-04-27 01:01:22.578 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 01:01:22.578 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1000, O=0, R=0, W=1000, U=0, E=0)
+2025-04-27 01:01:22.604 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1000, W=1000, U=0, E=0)
+2025-04-27 01:01:28.788 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=74, R=73, W=73, U=0, E=0)
+2025-04-27 01:01:28.863 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=73, W=0, U=0, E=73)
+2025-04-27 01:02:34.825 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=927, O=0, R=927, W=927, U=0, E=0)
+2025-04-27 01:09:26.752 INFO  <Thread-990> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:09:27.357 INFO  <init of Table output 2.0 (Thread-998)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:09:28.135 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:09:28.135 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:09:28.136 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:09:28.136 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:09:28.743 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:09:28.908 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=927, O=0, R=0, W=927, U=0, E=0)
+2025-04-27 01:09:28.982 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:09:28.990 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:09:28.994 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=2427, W=1500, U=0, E=0)
+2025-04-27 01:09:29.001 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:09:29.006 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:09:29.147 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1500, O=0, R=0, W=1500, U=0, E=0)
+2025-04-27 01:10:15.317 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=107, R=106, W=106, U=0, E=0)
+2025-04-27 01:10:15.369 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=467, R=573, W=467, U=0, E=106)
+2025-04-27 01:10:41.886 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=927, O=0, R=927, W=927, U=0, E=0)
+2025-04-27 01:11:35.033 INFO  <Thread-1019> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:11:35.568 INFO  <init of Table output 2.0 (Thread-1027)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:11:40.492 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:11:40.493 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:11:40.494 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:11:40.494 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:11:40.703 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:11:41.852 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:11:41.864 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:11:41.867 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:11:41.877 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:11:41.909 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:11:42.069 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1500, O=0, R=0, W=1500, U=0, E=0)
+2025-04-27 01:13:40.023 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=107, R=106, W=106, U=0, E=0)
+2025-04-27 01:13:40.069 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=1394, R=1500, W=1394, U=0, E=106)
+2025-04-27 01:19:24.385 INFO  <Thread-1049> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:19:25.044 INFO  <init of Table output 2.0 (Thread-1057)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:19:25.705 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:19:25.706 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:19:25.706 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:19:25.707 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:19:25.785 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:19:26.362 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:19:26.367 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:19:26.370 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:19:26.373 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:19:26.405 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:19:26.500 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1500, O=0, R=0, W=1500, U=0, E=0)
+2025-04-27 01:21:25.941 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=107, R=106, W=106, U=0, E=0)
+2025-04-27 01:21:26.013 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=1394, R=1500, W=1394, U=0, E=106)
+2025-04-27 01:22:31.694 INFO  <Thread-1079> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:22:32.126 INFO  <init of Table output 2.0 (Thread-1087)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:22:33.286 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:22:33.287 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:22:33.288 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:22:33.288 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:22:33.352 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:22:33.991 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:22:33.995 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:22:33.999 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:22:34.022 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:22:34.054 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:22:34.145 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1500, O=0, R=0, W=1500, U=0, E=0)
+2025-04-27 01:24:32.066 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=107, R=106, W=106, U=0, E=0)
+2025-04-27 01:24:32.123 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=1394, R=1500, W=1394, U=0, E=106)
+2025-04-27 01:34:58.623 INFO  <Thread-1116> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-04-27 01:35:00.495 ERROR <init of Execute SQL script.0 (Thread-1117)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO [Purchases].[Supplier] (
+    [Country], [HQID], [LastUpdated], [State], [ID], [SupplierName], [ContactName],
+    [Address1], [Address2], [City], [Zip], [EmailAddress], [WebPageAddress], [Code],
+    [DBTimeStamp], [AccountNumber], [TaxNumber], [CurrencyID], [PhoneNumber], [FaxNumber],
+    [CustomText1], [CustomText2], [CustomText3], [CustomText4], [CustomText5],
+    [CustomNumber1], [CustomNumber2], [CustomNumber3], [CustomNumber4], [CustomNumber5],
+    [CustomDate1], [CustomDate2], [CustomDate3], [CustomDate4], [CustomDate5],
+    [Notes], [Terms], [SyncGuid], [isRetail]
+) VALUES (
+    'DummyCountry', 0, GETDATE(), 'DummyState', 0, 'Dummy Supplier', 'Dummy Contact',
+    'Dummy Address 1', 'Dummy Address 2', 'Dummy City', '00000', 'dummy@email.com', 'http://dummy.com', 'DUMMYCODE',
+    CURRENT_TIMESTAMP, '00000000', '00000000', 0, '000-000-0000', '000-000-0000',
+    'Dummy1', 'Dummy2', 'Dummy3', 'Dummy4', 'Dummy5',
+    0, 0, 0, 0, 0,
+    GETDATE(), GETDATE(), GETDATE(), GETDATE(), GETDATE(),
+    'Dummy Notes', 'Dummy Terms', NEWID(), 1
+)
+
+Implicit conversion from data type datetime to binary is not allowed. Use the CONVERT function to run this query.
+
+2025-04-27 01:35:00.495 ERROR <init of Execute SQL script.0 (Thread-1117)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-04-27 01:35:00.496 ERROR <Thread-1116> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-04-27 01:35:00.496 INFO  <Thread-1116> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-04-27 01:35:00.498 ERROR <Thread-1116> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-04-27 01:35:00.506 ERROR <Thread-1116> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-04-27 01:37:04.392 INFO  <Thread-1120> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-04-27 01:37:05.905 ERROR <init of Execute SQL script.0 (Thread-1121)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO [Purchases].[Supplier] (
+    [Country], [HQID], [LastUpdated], [State], [ID], [SupplierName], [ContactName],
+    [Address1], [Address2], [City], [Zip], [EmailAddress], [WebPageAddress], [Code],
+    [DBTimeStamp], [AccountNumber], [TaxNumber], [CurrencyID], [PhoneNumber], [FaxNumber],
+    [CustomText1], [CustomText2], [CustomText3], [CustomText4], [CustomText5],
+    [CustomNumber1], [CustomNumber2], [CustomNumber3], [CustomNumber4], [CustomNumber5],
+    [CustomDate1], [CustomDate2], [CustomDate3], [CustomDate4], [CustomDate5],
+    [Notes], [Terms], [SyncGuid], [isRetail]
+)
+SELECT
+    'DummyCountry', 0, GETDATE(), 'DummyState', 0, 'Dummy Supplier', 'Dummy Contact',
+    'Dummy Address 1', 'Dummy Address 2', 'Dummy City', '00000', 'dummy@email.com', 'http://dummy.com', 'DUMMYCODE',
+    CURRENT_TIMESTAMP, '00000000', '00000000', 0, '000-000-0000', '000-000-0000',
+    'Dummy1', 'Dummy2', 'Dummy3', 'Dummy4', 'Dummy5',
+    0, 0, 0, 0, 0,
+    GETDATE(), GETDATE(), GETDATE(), GETDATE(), GETDATE(),
+    'Dummy Notes', 'Dummy Terms', NEWID(), 1
+WHERE NOT EXISTS (
+    SELECT 1 FROM [Purchases].[Supplier] WHERE ID = 0 AND isRetail = 1
+)
+
+Implicit conversion from data type datetime to binary is not allowed. Use the CONVERT function to run this query.
+
+2025-04-27 01:37:05.905 ERROR <init of Execute SQL script.0 (Thread-1121)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-04-27 01:37:05.906 ERROR <Thread-1120> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-04-27 01:37:05.906 INFO  <Thread-1120> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-04-27 01:37:05.907 ERROR <Thread-1120> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-04-27 01:37:05.909 ERROR <Thread-1120> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-04-27 01:39:20.934 INFO  <Thread-1124> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-04-27 01:39:22.639 ERROR <init of Execute SQL script.0 (Thread-1125)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO [Main].[Category] (
+    [HQID], [ID], [DepartmentID], [Name], [Code], [DBTimeStamp], [SyncGuid], [isRetail]
+)
+SELECT
+    0, 0, 0, 'Dummy Category', 'DUMMYCODE', CONVERT(binary(8), GETDATE()), NEWID(), 1 
+WHERE NOT EXISTS (
+    SELECT 1 FROM [Main].[Category] WHERE ID = 0 AND isRetail = 1
+)
+
+The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Category_DepartmentID_Department". The conflict occurred in database "gipsyIDB", table "Main.Department".
+
+2025-04-27 01:39:22.640 ERROR <init of Execute SQL script.0 (Thread-1125)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Error initializing step [Execute SQL script]
+2025-04-27 01:39:22.640 ERROR <Thread-1124> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-04-27 01:39:22.640 INFO  <Thread-1124> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-04-27 01:39:22.641 ERROR <Thread-1124> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-04-27 01:39:22.642 ERROR <Thread-1124> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Errors detected!
+2025-04-27 01:43:28.521 INFO  <Thread-1129> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-04-27 01:43:30.542 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-04-27 01:43:30.544 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:43:47.985 INFO  <Thread-1134> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:43:48.588 INFO  <init of Table output 2.0 (Thread-1142)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:43:49.255 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:43:49.256 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:43:49.257 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:43:49.258 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:43:49.432 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:43:49.883 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:43:49.889 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:43:49.893 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:43:49.898 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:43:49.904 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:43:50.029 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1500, O=0, R=0, W=1500, U=0, E=0)
+2025-04-27 01:45:47.306 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=1500, R=1500, W=1500, U=0, E=0)
+2025-04-27 01:47:23.900 INFO  <Thread-1165> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:47:24.467 INFO  <init of Table output 2.0 (Thread-1173)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 01:47:25.204 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:47:25.205 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:47:25.205 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:47:25.205 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:47:25.842 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:47:26.034 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1500, O=0, R=0, W=1500, U=0, E=0)
+2025-04-27 01:47:28.209 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:47:28.216 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 01:47:28.222 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=31218, W=29718, U=0, E=0)
+2025-04-27 01:47:28.364 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 01:56:29.319 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 01:56:30.337 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 01:56:30.351 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unable to commit Update connection [AZURE_IDB] :org.pentaho.di.core.exception.KettleDatabaseException: 
+Error comitting connection
+The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+
+2025-04-27 01:56:30.351 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Error committing:
+
+Error comitting connection
+The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+
+2025-04-27 01:56:30.351 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error comitting connection
+The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+
+	at org.pentaho.di.core.database.Database.commit(Database.java:845)
+	at org.pentaho.di.core.database.Database.commit(Database.java:817)
+	at org.pentaho.di.core.database.Database.disconnect(Database.java:689)
+	at org.pentaho.di.trans.steps.update.Update.dispose(Update.java:536)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4342)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.connectionCommand(SQLServerConnection.java:4522)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.supportsTransactions(SQLServerConnection.java:8455)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2262)
+	at org.pentaho.di.core.database.Database.commit(Database.java:832)
+	... 5 more
+
+2025-04-27 01:56:30.351 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1500, O=0, R=1500, W=1500, U=0, E=1)
+2025-04-27 01:56:30.351 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 01:56:30.351 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 01:56:30.353 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error committing the database connection.
+2025-04-27 01:56:30.353 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error comitting connection
+The connection is closed.
+
+	at org.pentaho.di.core.database.Database.commit(Database.java:845)
+	at org.pentaho.di.core.database.Database.commit(Database.java:817)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1420)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is closed.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.checkClosed(SQLServerDatabaseMetaData.java:176)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2261)
+	at org.pentaho.di.core.database.Database.commit(Database.java:832)
+	... 5 more
+
+2025-04-27 01:56:30.353 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error comitting connection
+The connection is closed.
+
+	at org.pentaho.di.core.database.Database.commit(Database.java:845)
+	at org.pentaho.di.core.database.Database.commit(Database.java:817)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1420)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is closed.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.checkClosed(SQLServerDatabaseMetaData.java:176)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2261)
+	at org.pentaho.di.core.database.Database.commit(Database.java:832)
+	... 5 more
+
+2025-04-27 01:56:30.353 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error rolling back the database connection.
+2025-04-27 01:56:30.353 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=11602, R=11601, W=11601, U=0, E=0)
+2025-04-27 01:56:30.353 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error performing rollback on connection
+The connection is closed.
+
+	at org.pentaho.di.core.database.Database.rollback(Database.java:926)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:904)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:625)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is closed.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.checkClosed(SQLServerDatabaseMetaData.java:176)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2261)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:912)
+	... 4 more
+
+2025-04-27 01:56:30.353 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=6787, R=18504, W=6787, U=0, E=11718)
+2025-04-27 01:56:30.610 WARN  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 01:56:30.610 WARN  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 01:56:30.873 ERROR <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 01:56:30.873 ERROR <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 01:56:32.423 ERROR <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 01:58:28.990 INFO  <Thread-1206> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 01:58:29.409 INFO  <init of Table output 2.0 (Thread-1214)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 01:58:30.085 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:58:30.086 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 01:58:30.086 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:58:30.086 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 01:58:30.990 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:58:31.141 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=7500, O=0, R=0, W=7500, U=0, E=0)
+2025-04-27 01:58:32.235 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 01:58:32.246 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 01:58:32.263 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=37218, W=29718, U=0, E=0)
+2025-04-27 01:58:32.386 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 01:58:35.447 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:00:32.892 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=4, R=3, W=3, U=0, E=0)
+2025-04-27 02:00:32.932 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=27601, W=27601, U=0, E=0)
+2025-04-27 02:00:33.062 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=10097, R=10100, W=10001, U=0, E=3)
+2025-04-27 02:00:33.162 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=1571, O=0, R=1571, W=1570, U=0, E=0)
+2025-04-27 02:00:34.875 INFO  <Thread-1237> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:00:35.321 INFO  <init of Table output 2.0 (Thread-1245)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:00:35.955 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:00:35.955 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:00:35.955 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:00:35.955 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:00:38.481 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:00:38.640 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:00:39.306 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:00:39.309 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:00:39.341 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=47315, W=29718, U=0, E=0)
+2025-04-27 02:00:39.447 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:04:05.867 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=4, R=3, W=3, U=0, E=0)
+2025-04-27 02:04:05.899 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=12717, W=12717, U=0, E=0)
+2025-04-27 02:04:05.899 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=22718, W=22718, U=0, E=0)
+2025-04-27 02:04:06.103 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=3, W=0, U=0, E=3)
+2025-04-27 02:04:06.139 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=2713, O=0, R=2713, W=2712, U=0, E=0)
+2025-04-27 02:04:39.599 INFO  <Thread-1274> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:04:40.161 INFO  <init of Table output 2.0 (Thread-1283)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:04:41.477 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:04:41.477 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:04:41.477 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:04:41.477 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:04:42.836 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:04:42.987 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:04:52.773 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:04:52.779 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:04:52.922 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:04:54.088 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=47315, W=29718, U=0, E=0)
+2025-04-27 02:04:58.152 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:05:21.703 INFO  <Thread-1317> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:05:22.204 INFO  <init of Table output 2.0 (Thread-1326)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:05:23.375 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:05:23.375 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:05:23.376 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:05:23.376 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:05:25.872 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:05:26.017 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:05:26.680 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:05:26.831 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:05:29.905 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:05:33.832 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=47315, W=29718, U=0, E=0)
+2025-04-27 02:05:37.900 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:06:02.243 INFO  <Thread-1350> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:06:02.673 INFO  <init of Table output 2.0 (Thread-1359)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:06:03.823 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:06:03.823 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:06:03.823 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:06:03.823 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:06:05.981 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:06:06.134 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  No rows coming from step [Add constants]
+2025-04-27 02:06:06.164 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:06:06.578 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:06:06.581 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:06:06.585 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=47315, W=29718, U=0, E=0)
+2025-04-27 02:06:06.600 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:06:06.727 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:06:42.976 INFO  <Thread-1380> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:06:43.474 INFO  <init of Table output 2.0 (Thread-1389)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:06:44.667 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:06:44.668 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:06:44.668 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:06:44.668 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:06:46.595 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:06:46.756 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:06:46.764 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  No rows coming from step [Add constants]
+2025-04-27 02:06:47.650 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:06:47.655 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:06:47.663 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=47315, W=29718, U=0, E=0)
+2025-04-27 02:06:47.682 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:06:47.801 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:08:38.059 INFO  <Thread-1418> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:08:38.618 INFO  <init of Table output 2.0 (Thread-1427)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:08:56.142 INFO  <Thread-1435> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:08:56.559 INFO  <init of Table output 2.0 (Thread-1444)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:09:16.832 INFO  <Thread-1452> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:09:17.245 INFO  <init of Table output 2.0 (Thread-1461)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:10:25.237 INFO  <Thread-1476> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:10:25.769 INFO  <init of Table output 2.0 (Thread-1485)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:10:57.410 INFO  <Thread-28> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:10:58.238 INFO  <init of Table output 2.0 (Thread-37)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:14:36.661 INFO  <Thread-43> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:14:37.229 INFO  <init of Table output 2.0 (Thread-52)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:15:16.472 INFO  <Thread-19> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:15:17.238 INFO  <init of Table output 2.0 (Thread-28)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:15:44.894 INFO  <Thread-35> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:15:45.332 INFO  <init of Table output 2.0 (Thread-42)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:15:46.023 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:15:46.024 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:15:46.024 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:15:46.024 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:15:47.432 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:15:47.600 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:15:47.647 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=17597, W=0, U=0, E=0)
+2025-04-27 02:15:48.438 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:15:48.589 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:15:57.093 INFO  <Thread-60> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:15:57.606 INFO  <init of Table output 2.0 (Thread-66)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:15:58.416 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:15:58.416 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:15:58.417 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:15:58.417 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:16:00.376 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:16:00.532 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:16:00.588 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=17597, W=0, U=0, E=0)
+2025-04-27 02:16:05.552 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:16:05.709 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:16:09.232 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:16:51.303 INFO  <Thread-94> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:16:51.736 INFO  <init of Table output 2.0 (Thread-103)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:16:52.316 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:16:52.316 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:16:52.316 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:16:52.316 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:16:52.511 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  No rows coming from step [Set field value to a constant]
+2025-04-27 02:16:54.634 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:16:54.802 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:16:54.806 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=17597, W=0, U=0, E=0)
+2025-04-27 02:16:55.030 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:16:55.054 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:16:55.180 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:17:17.964 INFO  <Thread-126> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:17:18.533 INFO  <init of Table output 2.0 (Thread-135)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:17:19.181 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:17:19.182 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:17:19.182 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:17:19.182 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:17:19.367 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  No rows coming from step [Set field value to a constant]
+2025-04-27 02:17:21.197 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:17:21.361 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:17:21.361 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=17597, W=0, U=0, E=0)
+2025-04-27 02:17:21.609 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:17:21.636 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:17:21.761 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:17:58.235 INFO  <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:17:58.667 INFO  <init of Table output 2.0 (Thread-166)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:17:59.352 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:17:59.353 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:17:59.354 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:17:59.354 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:17:59.519 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  No rows coming from step [Add constants]
+2025-04-27 02:18:01.916 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:18:01.920 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:18:02.066 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:18:03.255 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:18:03.406 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:18:03.470 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=17597, W=0, U=0, E=0)
+2025-04-27 02:19:10.759 INFO  <Thread-195> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:19:11.322 INFO  <init of Table output 2.0 (Thread-204)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:19:11.973 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:19:11.973 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:19:11.973 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:19:11.974 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:19:12.130 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  No rows coming from step [Set field value to a constant]
+2025-04-27 02:19:14.093 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:19:14.252 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:19:14.259 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=17597, W=0, U=0, E=0)
+2025-04-27 02:19:14.313 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:19:14.331 INFO  <ETL_ITEM - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=0, U=0, E=0)
+2025-04-27 02:19:14.464 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:19:54.721 INFO  <Thread-236> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:19:55.157 INFO  <init of Table output 2.0 (Thread-244)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:19:55.848 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:19:55.848 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:19:55.848 INFO  <ETL_ITEM - Desactivar Restricción ItemParent> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:19:55.848 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:19:58.006 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:19:58.157 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=17597, O=0, R=0, W=17597, U=0, E=0)
+2025-04-27 02:19:58.181 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:19:58.330 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 02:19:58.346 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:19:58.377 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:29:39.884 INFO  <ETL_ITEM - Stream lookup> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=47315, W=29718, U=0, E=0)
+2025-04-27 02:32:27.359 INFO  <ETL_ITEM - New Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:36:31.716 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error committing the database connection.
+2025-04-27 02:36:31.716 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error comitting connection
+The connection is closed.
+
+	at org.pentaho.di.core.database.Database.commit(Database.java:845)
+	at org.pentaho.di.core.database.Database.commit(Database.java:817)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1420)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is closed.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.checkClosed(SQLServerDatabaseMetaData.java:176)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2261)
+	at org.pentaho.di.core.database.Database.commit(Database.java:832)
+	... 5 more
+
+2025-04-27 02:36:31.717 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error comitting connection
+The connection is closed.
+
+	at org.pentaho.di.core.database.Database.commit(Database.java:845)
+	at org.pentaho.di.core.database.Database.commit(Database.java:817)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1420)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is closed.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.checkClosed(SQLServerDatabaseMetaData.java:176)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2261)
+	at org.pentaho.di.core.database.Database.commit(Database.java:832)
+	... 5 more
+
+2025-04-27 02:36:31.717 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unexpected error rolling back the database connection.
+2025-04-27 02:36:31.717 ERROR <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error performing rollback on connection
+The connection is closed.
+
+	at org.pentaho.di.core.database.Database.rollback(Database.java:926)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:904)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:625)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is closed.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.checkClosed(SQLServerDatabaseMetaData.java:176)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2261)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:912)
+	... 4 more
+
+2025-04-27 02:36:31.717 INFO  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=5269, R=12121, W=5269, U=0, E=6853)
+2025-04-27 02:36:31.718 WARN  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 02:36:31.718 WARN  <ETL_ITEM - Table output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 02:36:31.718 INFO  <ETL_ITEM - Text file output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=6755, R=6754, W=6754, U=0, E=0)
+2025-04-27 02:36:31.748 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Unable to commit Update connection [AZURE_IDB] :org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+
+2025-04-27 02:36:31.749 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Error committing:
+
+Error comitting connection
+The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+
+2025-04-27 02:36:31.749 ERROR <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error comitting connection
+The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+
+	at org.pentaho.di.core.database.Database.commit(Database.java:845)
+	at org.pentaho.di.core.database.Database.commit(Database.java:817)
+	at org.pentaho.di.core.database.Database.disconnect(Database.java:689)
+	at org.pentaho.di.trans.steps.update.Update.dispose(Update.java:536)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The connection is broken and recovery is not possible. The connection is marked by the client driver as unrecoverable. No attempt was made to restore the connection.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDriverError(SQLServerException.java:242)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4342)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.connectionCommand(SQLServerConnection.java:4522)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.supportsTransactions(SQLServerConnection.java:8455)
+	at com.microsoft.sqlserver.jdbc.SQLServerDatabaseMetaData.supportsTransactions(SQLServerDatabaseMetaData.java:2262)
+	at org.pentaho.di.core.database.Database.commit(Database.java:832)
+	... 5 more
+
+2025-04-27 02:36:31.750 INFO  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=10001, O=0, R=10001, W=10001, U=1, E=1)
+2025-04-27 02:36:31.977 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 02:36:31.978 WARN  <ETL_ITEM - Update Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Transformation is killing the other steps!
+2025-04-27 02:36:32.227 ERROR <ETL_ITEM - Text file output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 02:36:32.229 ERROR <ETL_ITEM - Text file output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 02:36:32.231 ERROR <ETL_ITEM - Text file output 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 02:36:42.061 INFO  <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:36:42.973 INFO  <init of Table output 2.0 (Thread-285)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:36:46.570 ERROR <init of Desactivar Restricción ItemParent 2.0 (Thread-289)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: ALTER TABLE Main.[Item]
+NOCHECK CONSTRAINT FK_ParentItem_Item
+
+Read timed out
+
+2025-04-27 02:36:46.570 ERROR <init of Desactivar Restricción ItemParent 2.0 (Thread-289)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Error initializing step [Desactivar Restricción ItemParent 2]
+2025-04-27 02:36:46.586 ERROR <init of Desactivar Restricción ItemParent.0 (Thread-278)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: ALTER TABLE Main.[Item]
+NOCHECK CONSTRAINT FK_ParentItem_Item
+
+Read timed out
+
+2025-04-27 02:36:46.586 ERROR <init of Desactivar Restricción ItemParent.0 (Thread-278)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Error initializing step [Desactivar Restricción ItemParent]
+2025-04-27 02:36:46.586 ERROR <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Step [Desactivar Restricción ItemParent.0] failed to initialize!
+2025-04-27 02:36:46.586 ERROR <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Step [Desactivar Restricción ItemParent 2.0] failed to initialize!
+2025-04-27 02:36:46.586 INFO  <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:36:46.586 INFO  <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:36:46.761 INFO  <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:36:47.299 INFO  <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:36:47.299 ERROR <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 02:36:47.299 ERROR <Thread-277> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Errors detected!
+2025-04-27 02:37:12.786 INFO  <Thread-291> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Dispatching started for transformation [ETL_ITEM]
+2025-04-27 02:37:13.363 INFO  <init of Table output 2.0 (Thread-299)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-27 02:37:14.041 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection.
+2025-04-27 02:37:14.041 INFO  <ETL_ITEM - Desactivar Restricción ItemParent 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-27 02:37:17.303 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:37:17.463 INFO  <ETL_ITEM - Main.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=22797, O=0, R=0, W=22797, U=0, E=0)
+2025-04-27 02:37:17.590 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished reading query, closing connection
+2025-04-27 02:37:17.604 INFO  <ETL_ITEM - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:37:17.633 INFO  <ETL_ITEM - NULL VALUE MANAGEMENT 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=0, O=0, R=29718, W=29718, U=0, E=0)
+2025-04-27 02:37:17.747 INFO  <ETL_ITEM - RMH.Item> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_ITEM.ktr]  Finished processing (I=29718, O=0, R=0, W=29718, U=0, E=0)
+2025-04-27 22:17:35.219 INFO  <Thread-20> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Dispatching started for transformation [ETL_TENDER]
+2025-04-27 22:17:37.024 INFO  <ETL_TENDER - RMH.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished reading query, closing connection
+2025-04-27 22:17:37.032 INFO  <ETL_TENDER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=0, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:17:37.037 INFO  <ETL_TENDER - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=0, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:17:37.254 INFO  <ETL_TENDER - RMH.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=46, O=0, R=0, W=46, U=0, E=0)
+2025-04-27 22:17:44.865 INFO  <ETL_TENDER - Insert/Update BDI.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=46, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:23:43.246 INFO  <Thread-34> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Dispatching started for transformation [ETL_TENDER]
+2025-04-27 22:23:44.707 INFO  <ETL_TENDER - RMH.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished reading query, closing connection
+2025-04-27 22:23:44.712 INFO  <ETL_TENDER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=0, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:23:44.716 INFO  <ETL_TENDER - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=0, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:23:44.921 INFO  <ETL_TENDER - RMH.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=46, O=0, R=0, W=46, U=0, E=0)
+2025-04-27 22:23:51.234 INFO  <ETL_TENDER - Insert/Update BDI.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=46, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:26:27.723 INFO  <Thread-47> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Dispatching started for transformation [ETL_TENDER]
+2025-04-27 22:26:29.373 INFO  <ETL_TENDER - RMH.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished reading query, closing connection
+2025-04-27 22:26:29.407 INFO  <ETL_TENDER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=0, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:26:29.444 INFO  <ETL_TENDER - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=0, O=0, R=46, W=46, U=0, E=0)
+2025-04-27 22:26:29.587 INFO  <ETL_TENDER - RMH.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=46, O=0, R=0, W=46, U=0, E=0)
+2025-04-27 22:26:40.367 INFO  <ETL_TENDER - Insert/Update BDI.Tender> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_TENDER.ktr]  Finished processing (I=46, O=46, R=46, W=46, U=0, E=0)
+2025-04-27 23:28:49.796 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION]
+2025-04-27 23:28:49.944 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-27 23:28:49.977 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=28, U=0, E=0)
+2025-04-27 23:29:19.808 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION]
+2025-04-27 23:29:19.865 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-27 23:29:19.912 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr : ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=28, U=0, E=0)
+2025-04-27 23:29:45.692 INFO  <Thread-77> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Dispatching started for transformation [ETL_PAYMEMNTOPTION]
+2025-04-27 23:29:45.741 INFO  <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-27 23:35:04.064 INFO  <Thread-94> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Dispatching started for transformation [ETL_PAYMEMNTOPTION]
+2025-04-27 23:35:04.627 INFO  <init of Table output.0 (Thread-97)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 23:35:04.783 INFO  <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-27 23:35:04.794 INFO  <ETL_PAYMEMNTOPTION - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=28, U=0, E=0)
+2025-04-27 23:35:05.157 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Unexpected batch update error committing the database connection.
+2025-04-27 23:35:05.157 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_ID_PaymentOption". The conflict occurred in database "gipsyIDB", table "Main.Store".
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_ID_PaymentOption". The conflict occurred in database "gipsyIDB", table "Main.Store".
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+
+2025-04-27 23:35:05.461 INFO  <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=1)
+2025-04-27 23:35:05.461 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:35:05.461 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:35:05.493 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:35:05.509 WARN  <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 23:35:05.509 WARN  <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Transformation is killing the other steps!
+2025-04-27 23:39:16.436 INFO  <Thread-103> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Dispatching started for transformation [ETL_PAYMEMNTOPTION]
+2025-04-27 23:39:17.048 INFO  <init of Table output.0 (Thread-106)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 23:39:17.171 ERROR <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Error processing row from Excel file [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\PaymentOptions Data.xlsx] : org.pentaho.di.core.exception.KettleException: 
+java.io.FileNotFoundException: C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\PaymentOptions Data.xlsx (The process cannot access the file because it is being used by another process)
+C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\PaymentOptions Data.xlsx (The process cannot access the file because it is being used by another process)
+
+2025-04-27 23:39:17.174 ERROR <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  org.pentaho.di.core.exception.KettleException: 
+java.io.FileNotFoundException: C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\PaymentOptions Data.xlsx (The process cannot access the file because it is being used by another process)
+C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\PaymentOptions Data.xlsx (The process cannot access the file because it is being used by another process)
+
+	at org.pentaho.di.trans.steps.excelinput.poi.PoiWorkbook.<init>(PoiWorkbook.java:89)
+	at org.pentaho.di.trans.steps.excelinput.WorkbookFactory.getWorkbook(WorkbookFactory.java:46)
+	at org.pentaho.di.trans.steps.excelinput.ExcelInput.getRowFromWorkbooks(ExcelInput.java:546)
+	at org.pentaho.di.trans.steps.excelinput.ExcelInput.processRow(ExcelInput.java:426)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.io.FileNotFoundException: C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\PaymentOptions Data.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at org.apache.poi.poifs.nio.FileBackedDataSource.newSrcFile(FileBackedDataSource.java:158)
+	at org.apache.poi.poifs.nio.FileBackedDataSource.<init>(FileBackedDataSource.java:60)
+	at org.apache.poi.poifs.filesystem.POIFSFileSystem.<init>(POIFSFileSystem.java:217)
+	at org.apache.poi.poifs.filesystem.POIFSFileSystem.<init>(POIFSFileSystem.java:170)
+	at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:300)
+	at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:273)
+	at org.pentaho.di.trans.steps.excelinput.poi.PoiWorkbook.<init>(PoiWorkbook.java:78)
+	... 5 more
+
+2025-04-27 23:39:17.174 INFO  <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-04-27 23:39:17.174 WARN  <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 23:39:17.174 WARN  <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Transformation is killing the other steps!
+2025-04-27 23:39:17.386 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:39:17.386 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:39:17.410 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:39:25.949 INFO  <Thread-112> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Dispatching started for transformation [ETL_PAYMEMNTOPTION]
+2025-04-27 23:39:26.523 INFO  <init of Table output.0 (Thread-115)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 23:39:26.682 INFO  <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-27 23:39:26.729 INFO  <ETL_PAYMEMNTOPTION - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=28, U=0, E=0)
+2025-04-27 23:39:27.050 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Unexpected batch update error committing the database connection.
+2025-04-27 23:39:27.062 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Cannot insert the value NULL into column 'Destiny', table 'gipsyIDB.CommissionReceipt.PaymentOption'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Cannot insert the value NULL into column 'Destiny', table 'gipsyIDB.CommissionReceipt.PaymentOption'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+
+2025-04-27 23:39:27.445 INFO  <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=0, U=0, E=1)
+2025-04-27 23:39:27.455 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:39:27.455 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:39:27.474 ERROR <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Errors detected!
+2025-04-27 23:39:27.493 WARN  <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Transformation detected one or more steps with errors.
+2025-04-27 23:39:27.493 WARN  <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Transformation is killing the other steps!
+2025-04-27 23:40:04.778 INFO  <Thread-124> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Dispatching started for transformation [ETL_PAYMEMNTOPTION]
+2025-04-27 23:40:05.400 INFO  <init of Table output.0 (Thread-128)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-27 23:40:05.556 INFO  <ETL_PAYMEMNTOPTION - Microsoft Excel input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=28, O=0, R=0, W=28, U=0, E=0)
+2025-04-27 23:40:05.568 INFO  <ETL_PAYMEMNTOPTION - Add constants> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=28, U=0, E=0)
+2025-04-27 23:40:05.601 INFO  <ETL_PAYMEMNTOPTION - If field value is null> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=0, R=28, W=28, U=0, E=0)
+2025-04-27 23:40:06.123 INFO  <ETL_PAYMEMNTOPTION - Table output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's RMH\ETL_PAYMEMNTOPTION.ktr]  Finished processing (I=0, O=28, R=28, W=28, U=0, E=0)

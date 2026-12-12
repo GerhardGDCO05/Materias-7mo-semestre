@@ -1,0 +1,1550 @@
+2025-04-02 02:00:07.101 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION]
+2025-04-02 02:00:07.116 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 02:00:07.117 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 02:00:07.120 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-02 02:02:54.155 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION]
+2025-04-02 02:02:54.159 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 02:02:54.159 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 02:02:54.207 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr : ETL_TRANSACTION.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-02 02:03:34.233 INFO  <Thread-211> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 02:03:35.312 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 02:03:35.313 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 02:03:35.313 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 02:03:35.579 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 02:03:36.818 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=15133, U=0, E=0)
+2025-04-02 11:51:45.818 INFO  <Thread-28> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 11:51:46.599 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 11:51:46.600 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 11:51:46.601 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 11:51:46.845 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 11:51:47.584 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 11:51:47.584 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error looking up row in database
+Invalid object name 'Sales.[Transaction]'.
+
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3103)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3082)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3078)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:89)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'Sales.[Transaction]'.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:509)
+	at org.pentaho.di.core.database.Database.getLookup(Database.java:3088)
+	... 6 more
+
+2025-04-02 11:51:47.584 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=5829, U=0, E=0)
+2025-04-02 11:51:47.869 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 11:51:47.879 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 11:51:47.879 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 11:51:47.885 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 11:51:47.885 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 11:51:47.885 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:08:27.473 INFO  <Thread-42> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:08:28.039 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:08:28.039 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:08:28.039 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:08:28.289 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:08:29.286 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:08:29.287 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+String or binary data would be truncated in table 'gipsyIDB.Sales.Transaction', column 'DBTimeStamp'. Truncated value: ''.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: String or binary data would be truncated in table 'gipsyIDB.Sales.Transaction', column 'DBTimeStamp'. Truncated value: ''.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-04-02 12:08:29.287 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=8269, U=0, E=0)
+2025-04-02 12:08:29.594 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:08:29.595 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:08:29.596 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:08:29.601 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:08:29.613 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:08:29.613 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:11:04.726 INFO  <Thread-55> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:11:05.515 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:11:05.517 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:11:05.517 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:11:05.737 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:11:06.520 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:11:06.520 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Store".
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Store".
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-04-02 12:11:06.520 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=6797, U=0, E=0)
+2025-04-02 12:11:06.845 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:11:06.848 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:11:06.848 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:11:06.848 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:11:06.861 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:11:06.861 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:12:11.121 INFO  <Thread-70> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:12:11.651 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:12:11.651 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:12:11.651 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:12:11.878 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:12:12.629 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:12:12.629 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Store".
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Store".
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-04-02 12:12:12.633 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=5952, U=0, E=0)
+2025-04-02 12:12:12.939 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:12:12.939 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:12:12.939 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:12:12.947 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:12:12.957 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:12:12.957 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:13:30.931 INFO  <Thread-83> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:13:31.612 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:13:31.614 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:13:31.615 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:13:31.889 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:13:32.781 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:13:32.781 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Store".
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Store_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Store".
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-04-02 12:13:32.782 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=6053, U=0, E=0)
+2025-04-02 12:13:33.044 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:13:33.045 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:13:33.045 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:13:33.053 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:13:33.063 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:13:33.063 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:24:45.500 INFO  <Thread-102> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:24:46.144 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:24:46.144 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:24:46.144 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:24:46.376 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:41:32.700 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=14792, U=0, E=0)
+2025-04-02 12:41:32.700 INFO  <ETL_TRANSACTION - Records with errors - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=4791, R=4790, W=4790, U=0, E=0)
+2025-04-02 12:41:33.062 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=4791, O=0, R=4791, W=0, U=0, E=4791)
+2025-04-02 12:43:55.311 INFO  <Thread-118> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:43:56.006 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:43:56.006 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:43:56.006 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:43:56.235 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:45:46.107 INFO  <ETL_TRANSACTION - Records with errors - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=549, R=548, W=548, U=0, E=0)
+2025-04-02 12:45:46.136 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=10550, U=0, E=0)
+2025-04-02 12:45:46.449 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=549, O=0, R=549, W=0, U=0, E=549)
+2025-04-02 12:45:49.530 INFO  <Thread-134> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:45:50.097 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:45:50.098 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:45:50.099 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:45:50.321 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:45:51.189 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:45:51.190 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Cashier_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Cashier".
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Cashier_id_Transaction". The conflict occurred in database "gipsyIDB", table "Main.Cashier".
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-04-02 12:45:51.190 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=8298, U=0, E=0)
+2025-04-02 12:45:51.487 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:45:51.487 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:45:51.488 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:45:51.494 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:45:51.504 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:45:51.504 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:46:32.073 INFO  <Thread-147> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:46:32.699 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:46:32.699 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:46:32.699 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:46:32.920 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:46:39.751 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:46:39.752 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+The conversion of a nvarchar data type to a datetime data type resulted in an out-of-range value.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: The conversion of a nvarchar data type to a datetime data type resulted in an out-of-range value.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-04-02 12:46:39.757 INFO  <ETL_TRANSACTION - Records with errors - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=31, R=30, W=30, U=0, E=0)
+2025-04-02 12:46:39.766 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=10032, U=0, E=0)
+2025-04-02 12:46:39.901 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=31, O=30, R=31, W=30, U=0, E=1)
+2025-04-02 12:46:39.901 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:46:39.902 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:46:39.908 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:46:39.916 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:46:39.916 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:51:31.211 INFO  <Thread-171> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:51:31.993 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:51:31.995 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:51:31.995 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:51:32.026 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:51:32.077 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:51:32.262 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:51:32.887 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:51:32.887 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [String(17)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] String(17)<binary-string>] to a BigNumber
+
+[Total] String(17)<binary-string> : couldn't convert string value '        5,139.96 ' to a big number.
+Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String(17)<binary-string>] to a BigNumber
+
+[Total] String(17)<binary-string> : couldn't convert string value '        5,139.96 ' to a big number.
+Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String(17)<binary-string> : couldn't convert string value '        5,139.96 ' to a big number.
+Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1412)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2159)
+	... 6 more
+Caused by: java.lang.NumberFormatException: Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:608)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:497)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:903)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1410)
+	... 7 more
+
+2025-04-02 12:51:32.887 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=2685, U=0, E=0)
+2025-04-02 12:51:33.222 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:51:33.222 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:51:33.222 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:51:33.222 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:51:33.239 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:51:33.241 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:51:57.651 INFO  <Thread-188> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:51:58.387 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:51:58.389 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:51:58.389 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:51:58.421 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:51:58.456 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:51:58.625 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:51:59.250 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:51:59.250 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [Number(17)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3594)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2139)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-02 12:51:59.250 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=2731, U=0, E=0)
+2025-04-02 12:51:59.706 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:51:59.706 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:51:59.706 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:51:59.706 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:51:59.722 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:51:59.722 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:52:08.846 INFO  <Thread-205> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:52:10.002 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:52:10.005 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:52:10.005 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:52:10.022 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:52:10.042 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:52:10.241 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:52:10.871 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:52:10.871 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [Number(17)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3594)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2139)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-02 12:52:10.871 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=3292, U=0, E=0)
+2025-04-02 12:52:11.109 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:52:11.109 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:52:11.109 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:52:11.125 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:52:11.141 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:52:11.141 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:52:39.175 INFO  <Thread-222> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:52:39.898 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:52:39.898 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:52:39.898 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:52:39.916 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:52:39.921 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:52:40.143 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:52:40.776 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:52:40.778 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [Number(17)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3594)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2139)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-02 12:52:40.778 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=3088, U=0, E=0)
+2025-04-02 12:52:41.420 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:52:41.420 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:52:41.420 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:52:41.420 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:52:41.436 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:52:41.436 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:53:44.858 INFO  <Thread-239> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:53:45.548 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:53:45.549 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:53:45.550 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:53:45.565 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:53:45.571 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:53:45.790 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:53:46.422 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:53:46.423 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [Number(17)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] Number(17)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3594)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2139)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number : non-numeric character found at position 1 for value [        5,139.96 ]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-02 12:53:46.423 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=3263, U=0, E=0)
+2025-04-02 12:53:46.749 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:53:46.751 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:53:46.752 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:53:46.759 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:53:46.769 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:53:46.770 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:54:35.497 INFO  <Thread-258> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:54:36.124 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:54:36.125 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:54:36.126 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:54:36.145 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:54:36.171 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:54:36.342 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:54:36.983 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:54:36.983 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [String(30)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] String(30)<binary-string>] to a BigNumber
+
+[Total] String(30)<binary-string> : couldn't convert string value '        5,139.96 ' to a big number.
+Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String(30)<binary-string>] to a BigNumber
+
+[Total] String(30)<binary-string> : couldn't convert string value '        5,139.96 ' to a big number.
+Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String(30)<binary-string> : couldn't convert string value '        5,139.96 ' to a big number.
+Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1412)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2159)
+	... 6 more
+Caused by: java.lang.NumberFormatException: Character   is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:608)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:497)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:903)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1410)
+	... 7 more
+
+2025-04-02 12:54:36.984 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=4132, U=0, E=0)
+2025-04-02 12:54:37.404 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:54:37.405 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:54:37.405 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:54:37.410 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:54:37.419 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:54:37.419 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:54:53.475 INFO  <Thread-275> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:54:54.221 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:54:54.222 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:54:54.223 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:54:54.238 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:54:54.250 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:54:54.443 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:54:55.058 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:54:55.059 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [String(30)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] String(30)<binary-string>] to a BigNumber
+
+[Total] String(30)<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String(30)<binary-string>] to a BigNumber
+
+[Total] String(30)<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String(30)<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1412)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2159)
+	... 6 more
+Caused by: java.lang.NumberFormatException: Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:608)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:497)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:903)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1410)
+	... 7 more
+
+2025-04-02 12:54:55.059 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=3539, U=0, E=0)
+2025-04-02 12:54:55.460 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:54:55.462 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:54:55.463 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:54:55.477 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:54:55.485 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:54:55.485 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:56:30.281 INFO  <Thread-293> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:56:31.798 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:56:31.799 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:56:31.799 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:56:31.817 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:56:31.834 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:56:32.032 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:56:32.646 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:56:32.646 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [String(30)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] String(30)<binary-string>] to a BigNumber
+
+[Total] String(30)<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String(30)<binary-string>] to a BigNumber
+
+[Total] String(30)<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String(30)<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1412)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2159)
+	... 6 more
+Caused by: java.lang.NumberFormatException: Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:608)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:497)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:903)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1410)
+	... 7 more
+
+2025-04-02 12:56:32.647 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=3748, U=0, E=0)
+2025-04-02 12:56:32.928 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:56:32.930 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:56:32.931 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:56:32.942 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:56:32.953 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:56:32.953 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:57:21.549 INFO  <Thread-310> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:57:22.512 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:57:22.514 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:57:22.514 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:57:22.530 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:57:22.549 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:57:22.737 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:57:23.343 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:57:23.343 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [Number(30)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] Number(30)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 9 for value [5,139.96 ]
+
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] Number(30)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 9 for value [5,139.96 ]
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 9 for value [5,139.96 ]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3594)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2139)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 9 for value [5,139.96 ]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number : non-numeric character found at position 9 for value [5,139.96 ]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-02 12:57:23.344 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=3026, U=0, E=0)
+2025-04-02 12:57:23.604 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:57:23.605 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:57:23.606 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:57:23.614 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:57:23.624 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:57:23.624 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:58:10.390 INFO  <Thread-327> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:58:11.356 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:58:11.357 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:58:11.357 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:58:11.373 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:58:11.386 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:58:11.582 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:58:12.405 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:58:12.405 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [Number(19, 4)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] Number(19, 4)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] Number(19, 4)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3594)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2139)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-02 12:58:12.447 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=10002, U=0, E=0)
+2025-04-02 12:58:12.787 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:58:12.789 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:58:12.790 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:58:12.800 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:58:12.809 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:58:12.809 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:58:36.669 INFO  <Thread-345> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:58:37.373 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:58:37.374 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:58:37.375 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:58:37.390 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:58:37.397 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:58:37.524 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  No rows coming from step [Select values 2]
+2025-04-02 12:58:37.527 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=0)
+2025-04-02 12:58:48.942 INFO  <Thread-362> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:58:50.397 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:58:50.398 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:58:50.398 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:58:50.415 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 12:58:50.428 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:58:50.627 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 12:58:51.347 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 12:58:51.347 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [Number(19, 4)<binary-string>]
+
+Unexpected conversion error while converting value [[Total] Number(19, 4)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] Number(19, 4)<binary-string>] to a BigNumber
+
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Total] String] to a Number
+
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:2043)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3866)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertBinaryStringToNativeType(ValueMetaBase.java:1621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3594)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2139)
+	... 6 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number 
+
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1044)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getNumber(ValueMetaBase.java:1983)
+	... 11 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+[Total] String : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToNumber(ValueMetaBase.java:1037)
+	... 12 more
+
+2025-04-02 12:58:51.347 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=6360, U=0, E=0)
+2025-04-02 12:58:52.040 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:58:52.041 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:58:52.041 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:58:52.047 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:58:52.060 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:58:52.060 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:59:21.973 INFO  <Thread-379> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 12:59:22.776 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 12:59:22.777 ERROR <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-02 12:59:22.777 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 12:59:22.777 ERROR <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleConversionException: 
+
+Unexpected conversion error while converting value [[Total] String<binary-string>] to a Number
+
+[Total] String<binary-string> : couldn't convert String to number 
+
+[Total] String<binary-string> : couldn't convert String to number : non-numeric character found at position 2 for value [5,139.96 ]
+
+
+
+
+	at org.pentaho.di.trans.steps.selectvalues.SelectValues.metadataValues(SelectValues.java:332)
+	at org.pentaho.di.trans.steps.selectvalues.SelectValues.processRow(SelectValues.java:381)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-02 12:59:22.777 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 12:59:22.778 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1202, O=0, R=0, W=1200, U=0, E=0)
+2025-04-02 12:59:22.778 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 12:59:22.778 WARN  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 12:59:22.778 WARN  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 12:59:23.054 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:59:23.055 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 12:59:23.061 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:01:30.663 INFO  <Thread-400> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:01:31.341 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:01:31.341 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:01:31.342 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:01:31.342 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:01:31.365 ERROR <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-02 13:01:31.365 ERROR <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+Javascript error: 
+ReferenceError: "Total" is not defined. (script#3)
+
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.addValues(ScriptValuesMod.java:476)
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.processRow(ScriptValuesMod.java:548)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.mozilla.javascript.EcmaError: ReferenceError: "Total" is not defined. (script#3)
+	at org.mozilla.javascript.ScriptRuntime.constructError(ScriptRuntime.java:3785)
+	at org.mozilla.javascript.ScriptRuntime.constructError(ScriptRuntime.java:3763)
+	at org.mozilla.javascript.ScriptRuntime.notFoundError(ScriptRuntime.java:3848)
+	at org.mozilla.javascript.ScriptRuntime.name(ScriptRuntime.java:1781)
+	at org.mozilla.javascript.gen.script_1._c_script_0(script:3)
+	at org.mozilla.javascript.gen.script_1.call(script)
+	at org.mozilla.javascript.ContextFactory.doTopCall(ContextFactory.java:426)
+	at org.mozilla.javascript.ScriptRuntime.doTopCall(ScriptRuntime.java:3178)
+	at org.mozilla.javascript.gen.script_1.call(script)
+	at org.mozilla.javascript.gen.script_1.exec(script)
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.addValues(ScriptValuesMod.java:388)
+	... 3 more
+
+2025-04-02 13:01:31.366 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:01:31.366 WARN  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:01:31.366 WARN  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:01:31.403 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=10003, O=0, R=0, W=10002, U=0, E=0)
+2025-04-02 13:01:31.663 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:01:31.664 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:01:31.669 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:02:36.372 INFO  <Thread-427> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:02:37.031 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:02:37.032 ERROR <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Couldn't find field '[Time]' in row!
+2025-04-02 13:02:37.032 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:02:37.033 WARN  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:02:37.033 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=468, O=0, R=0, W=466, U=0, E=0)
+2025-04-02 13:02:37.033 WARN  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:02:37.033 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:02:37.033 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-04-02 13:02:37.034 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=310, W=310, U=0, E=0)
+2025-04-02 13:02:37.429 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:02:37.429 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:02:37.436 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:03:07.853 INFO  <Thread-449> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:03:08.627 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:03:08.628 ERROR <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Couldn't find field '[Total]' in row!
+2025-04-02 13:03:08.628 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:03:08.628 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:03:08.628 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=502, O=0, R=0, W=500, U=0, E=0)
+2025-04-02 13:03:08.628 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-04-02 13:03:08.629 WARN  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:03:08.629 WARN  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:03:08.629 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=218, W=218, U=0, E=0)
+2025-04-02 13:03:08.966 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:03:08.967 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:03:08.979 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:03:49.886 INFO  <Thread-471> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:03:50.494 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:03:50.495 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:03:50.495 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:03:50.495 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:03:50.513 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 13:03:50.560 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:03:50.600 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:03:50.649 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  No rows coming from step [Select values 2]
+2025-04-02 13:03:50.653 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=0)
+2025-04-02 13:04:21.195 INFO  <Thread-494> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:04:21.846 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:04:21.847 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:04:21.847 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:04:21.847 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:04:21.865 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 13:04:21.890 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:21.918 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:21.925 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:22.000 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  No rows coming from step [Select values 2]
+2025-04-02 13:04:22.003 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=0)
+2025-04-02 13:04:26.781 INFO  <Thread-515> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:04:27.556 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:04:27.558 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:04:27.559 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:04:27.560 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:04:27.575 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 13:04:27.594 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:27.612 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:27.625 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:27.825 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:28.355 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-02 13:04:28.355 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [[Total]] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:254)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-02 13:04:28.356 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=42, U=0, E=0)
+2025-04-02 13:04:28.917 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:04:28.917 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:04:28.917 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:04:28.924 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:04:28.934 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:04:28.935 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:04:43.541 INFO  <Thread-537> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:04:44.139 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:04:44.140 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:04:44.140 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:04:44.140 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:04:44.162 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 13:04:44.169 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:44.177 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:44.184 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:44.384 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:04:45.040 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Error in step, asking everyone to stop because of:
+2025-04-02 13:04:45.040 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+BigNumber(19, 4) : Unable to compare with value [String<binary-string>]
+
+Unexpected conversion error while converting value [Total String<binary-string>] to a BigNumber
+
+Total String<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3844)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:138)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [Total String<binary-string>] to a BigNumber
+
+Total String<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2217)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertData(ValueMetaBase.java:3872)
+	at org.pentaho.di.core.row.value.ValueMetaBase.compare(ValueMetaBase.java:3841)
+	... 4 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Total String<binary-string> : couldn't convert string value '5,139.96 ' to a big number.
+Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1412)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getBigNumber(ValueMetaBase.java:2159)
+	... 6 more
+Caused by: java.lang.NumberFormatException: Character , is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:608)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:497)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:903)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertStringToBigNumber(ValueMetaBase.java:1410)
+	... 7 more
+
+2025-04-02 13:04:45.041 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=3909, U=0, E=0)
+2025-04-02 13:04:45.370 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:04:45.370 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:04:45.371 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:04:45.379 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:04:45.390 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:04:45.390 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:06:05.545 INFO  <Thread-560> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:06:07.195 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:06:07.197 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:06:07.198 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:06:07.198 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:06:07.216 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-02 13:06:07.232 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:06:07.236 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:06:07.245 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:06:07.431 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-02 13:06:07.957 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-02 13:06:07.958 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [cleanTotal] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:254)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-02 13:06:07.958 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=31, U=0, E=0)
+2025-04-02 13:06:08.279 INFO  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:06:08.280 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:06:08.281 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:06:08.292 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:06:08.302 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:06:08.302 WARN  <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:06:55.204 INFO  <Thread-583> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:06:55.846 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:06:55.848 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:06:55.849 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:06:55.849 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:06:55.854 ERROR <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-02 13:06:55.854 ERROR <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleValueException: 
+Javascript error: 
+
+Javascript error: 
+
+No data output data type was specified for new field [cleanTotal]
+
+
+
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.addValues(ScriptValuesMod.java:476)
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.processRow(ScriptValuesMod.java:548)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Javascript error: 
+
+No data output data type was specified for new field [cleanTotal]
+
+
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.getValueFromJScript(ScriptValuesMod.java:491)
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.addValues(ScriptValuesMod.java:417)
+	... 3 more
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+No data output data type was specified for new field [cleanTotal]
+
+	at org.pentaho.di.core.util.JavaScriptUtils.convertFromJs(JavaScriptUtils.java:74)
+	at org.pentaho.di.trans.steps.scriptvalues_mod.ScriptValuesMod.getValueFromJScript(ScriptValuesMod.java:489)
+	... 4 more
+
+2025-04-02 13:06:55.855 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=4189, W=4188, U=0, E=0)
+2025-04-02 13:06:55.855 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=4773, O=0, R=0, W=4771, U=0, E=0)
+2025-04-02 13:06:55.855 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:06:55.855 WARN  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:06:55.855 WARN  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:06:56.194 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:06:56.196 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:06:56.205 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:08:35.293 INFO  <Thread-606> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-02 13:08:36.033 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-02 13:08:36.034 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Optimization level set to 9.
+2025-04-02 13:08:36.035 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-02 13:08:36.036 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 13:08:36.039 ERROR <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-02 13:08:36.039 ERROR <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  java.lang.RuntimeException: Total BigNumber<binary-string> : There was a data type error: the data type of java.math.BigDecimal object [5139.96] does not correspond to value meta [BigNumber<binary-string>]
+	at org.pentaho.di.core.row.value.ValueMetaBase.writeData(ValueMetaBase.java:2781)
+	at org.pentaho.di.core.row.RowMeta.writeData(RowMeta.java:682)
+	at org.pentaho.di.trans.steps.joinrows.JoinRows.cacheInputRow(JoinRows.java:384)
+	at org.pentaho.di.trans.steps.joinrows.JoinRows.processRow(JoinRows.java:261)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-02 13:08:36.039 INFO  <ETL_TRANSACTION - Modified JavaScript value> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=402, W=401, U=0, E=0)
+2025-04-02 13:08:36.039 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=3317, W=3317, U=0, E=0)
+2025-04-02 13:08:36.039 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=226, W=225, U=0, E=0)
+2025-04-02 13:08:36.039 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=4384, O=0, R=0, W=4382, U=0, E=0)
+2025-04-02 13:08:36.039 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 13:08:36.040 WARN  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 13:08:36.040 WARN  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-02 13:08:36.041 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-02 13:08:36.323 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:08:36.324 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 13:08:36.336 ERROR <ETL_TRANSACTION - Insert / update Sales.[Transaction]> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-02 15:03:09.057 INFO  <ModalContext> [/Transformation 1.ktr]  Dispatching started for transformation [/Transformation 1]
+2025-04-02 15:03:09.110 INFO  </Transformation 1 - CSV file input> [/Transformation 1.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-02 15:03:09.620 INFO  </Transformation 1 - dummy> [/Transformation 1.ktr]  Finished processing (I=0, O=0, R=821, W=820, U=0, E=0)
+2025-04-02 15:03:09.620 INFO  </Transformation 1 - CSV file input> [/Transformation 1.ktr]  Finished processing (I=1003, O=0, R=0, W=1001, U=0, E=0)
+2025-04-02 18:36:00.069 INFO  <Thread-24> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-04-02 18:36:01.702 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-04-02 18:36:01.703 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.csv'
+2025-04-02 18:36:01.704 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 18:36:01.709 INFO  <ETL_CUSTOMER - CustomDate1 Format> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-02 18:36:01.746 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-04-02 18:36:01.751 INFO  <ETL_CUSTOMER - Rename PhoneNumbre to PhoneNumber> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 18:36:02.012 ERROR <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Unexpected error
+2025-04-02 18:36:02.013 ERROR <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+The type of the field [[ID] (Integer)] is different of the replace value field [[AccountNumber] (String)]
+
+	at org.pentaho.di.trans.steps.setvaluefield.SetValueField.processRow(SetValueField.java:114)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-02 18:36:02.015 INFO  <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-02 18:36:02.016 WARN  <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 18:36:02.016 INFO  <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1378, W=22, U=0, E=0)
+2025-04-02 18:36:02.016 WARN  <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Transformation is killing the other steps!
+2025-04-02 18:36:02.188 ERROR <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-04-02 18:36:02.191 ERROR <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-04-02 18:36:02.206 ERROR <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-04-02 18:36:45.137 INFO  <Thread-44> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-04-02 18:36:46.133 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-04-02 18:36:46.140 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.csv'
+2025-04-02 18:36:46.142 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 18:36:46.146 INFO  <ETL_CUSTOMER - CustomDate1 Format> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-02 18:36:46.183 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-04-02 18:36:46.199 INFO  <ETL_CUSTOMER - Rename PhoneNumbre to PhoneNumber> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 18:36:46.749 INFO  <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1378, W=1377, U=0, E=0)
+2025-04-02 18:36:46.779 INFO  <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 18:39:24.885 INFO  <Thread-70> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-04-02 18:39:25.895 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-04-02 18:39:25.900 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.csv'
+2025-04-02 18:39:25.900 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 18:39:25.906 INFO  <ETL_CUSTOMER - CustomDate1 Format> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-02 18:39:25.934 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-04-02 18:39:25.953 INFO  <ETL_CUSTOMER - Rename PhoneNumbre to PhoneNumber> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 18:39:25.973 INFO  <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 18:39:26.549 INFO  <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1378, W=1377, U=0, E=0)
+2025-04-02 18:39:38.770 INFO  <ETL_CUSTOMER - Insert / update Main.Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=50, O=0, R=50, W=49, U=50, E=0)
+2025-04-02 21:11:09.836 INFO  <Thread-91> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-04-02 21:11:10.730 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-04-02 21:11:10.730 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.csv'
+2025-04-02 21:11:10.730 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 21:11:10.734 INFO  <ETL_CUSTOMER - CustomDate1 Format> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-02 21:11:10.735 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-04-02 21:11:10.740 INFO  <ETL_CUSTOMER - Rename PhoneNumbre to PhoneNumber> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 21:11:10.745 INFO  <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 21:11:11.183 INFO  <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1378, W=1377, U=0, E=0)
+2025-04-02 21:17:22.702 INFO  <ETL_CUSTOMER - Records with errors - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=3, R=2, W=2, U=0, E=0)
+2025-04-02 21:17:23.095 INFO  <ETL_CUSTOMER - Insert / update Main.Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1375, O=476, R=1377, W=1375, U=899, E=2)
+2025-04-02 21:30:59.334 INFO  <Thread-113> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-04-02 21:31:00.179 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-04-02 21:31:00.182 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.csv'
+2025-04-02 21:31:00.182 INFO  <ETL_CUSTOMER - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 21:31:00.186 INFO  <ETL_CUSTOMER - CustomDate1 Format> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-02 21:31:00.186 INFO  <ETL_CUSTOMER - CSV Input - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-04-02 21:31:00.207 INFO  <ETL_CUSTOMER - Rename PhoneNumbre to PhoneNumber> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 21:31:00.240 INFO  <ETL_CUSTOMER - Set ID with AutoID, Set AccountNumber with AccountRif> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-04-02 21:31:00.701 INFO  <ETL_CUSTOMER - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1378, W=1377, U=0, E=0)
+2025-04-02 21:37:09.836 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR]
+2025-04-02 21:37:09.853 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - Text file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Opening file: file:///C:/Users/joine/OneDrive%20-%20Gipsy/RECIBO/ETL's/BELLEZA%20IMPORT%202022.txt
+2025-04-02 21:37:10.360 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - dummy> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=0, O=0, R=870, W=869, U=0, E=0)
+2025-04-02 21:37:10.362 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - Text file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=1003, O=0, R=0, W=1001, U=1, E=0)
+2025-04-02 21:37:10.546 INFO  <ETL_CUSTOMER - Records with errors - Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=3, R=2, W=2, U=0, E=0)
+2025-04-02 21:37:10.726 INFO  <ETL_CUSTOMER - Insert / update Main.Customer> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1375, O=4, R=1377, W=1375, U=1371, E=2)
+2025-04-02 21:37:52.764 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR]
+2025-04-02 21:37:52.770 ERROR <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Unexpected error
+2025-04-02 21:37:52.770 ERROR <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  org.pentaho.di.core.exception.KettleFileException: 
+
+An error occurred while creating field mapping
+Could not read from "file:///C:/pentaho/"C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/BELLEZA IMPORT 2022.txt"" because it is not a file.
+
+Could not read from "file:///C:/pentaho/"C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/BELLEZA IMPORT 2022.txt"" because it is not a file.
+
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.readFieldNamesFromFile(CsvInput.java:481)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.createFieldMapping(CsvInput.java:445)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.openNextFile(CsvInput.java:334)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.processRow(CsvInput.java:137)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.commons.vfs2.FileNotFoundException: Could not read from "file:///C:/pentaho/"C:/Users/joine/OneDrive - Gipsy/RECIBO/ETL's/BELLEZA IMPORT 2022.txt"" because it is not a file.
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getInputStream(AbstractFileObject.java:1202)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getInputStream(AbstractFileObject.java:1185)
+	at org.apache.commons.vfs2.provider.DefaultFileContent.buildInputStream(DefaultFileContent.java:503)
+	at org.apache.commons.vfs2.provider.DefaultFileContent.getInputStream(DefaultFileContent.java:345)
+	at org.pentaho.di.core.vfs.KettleVFS.getInputStream(KettleVFS.java:340)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.readFieldNamesFromFile(CsvInput.java:461)
+	... 5 more
+Caused by: java.io.FileNotFoundException: C:\pentaho\"C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt" (The filename, directory name, or volume label syntax is incorrect)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:213)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:152)
+	at org.apache.commons.vfs2.provider.local.LocalFile.doGetInputStream(LocalFile.java:107)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getInputStream(AbstractFileObject.java:1198)
+	... 10 more
+
+2025-04-02 21:37:52.770 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-04-02 21:37:52.770 WARN  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 21:37:52.770 WARN  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Transformation is killing the other steps!
+2025-04-02 21:47:37.997 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR]
+2025-04-02 21:47:38.500 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - dummy> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=0, O=0, R=888, W=887, U=0, E=0)
+2025-04-02 21:47:38.501 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=1002, O=0, R=0, W=1001, U=0, E=0)
+2025-04-02 21:47:50.647 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR]
+2025-04-02 21:47:51.163 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=1002, O=0, R=0, W=1001, U=0, E=0)
+2025-04-02 21:47:51.179 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - dummy> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=0, O=0, R=808, W=808, U=0, E=0)
+2025-04-02 22:37:06.628 INFO  <Thread-167> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Dispatching started for transformation [CORPORACION GIPSY BOLIVARES]
+2025-04-02 22:37:07.257 INFO  <init of Output.0 (Thread-196)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-02 22:37:07.816 INFO  <CORPORACION GIPSY BOLIVARES - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished reading query, closing connection.
+2025-04-02 22:37:07.818 INFO  <CORPORACION GIPSY BOLIVARES - Dummy Row> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 22:37:07.819 INFO  <CORPORACION GIPSY BOLIVARES - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished reading query, closing connection
+2025-04-02 22:37:07.824 INFO  <CORPORACION GIPSY BOLIVARES - Trim String 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=41, W=82, U=0, E=0)
+2025-04-02 22:37:07.999 INFO  <CORPORACION GIPSY BOLIVARES - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished reading query, closing connection
+2025-04-02 22:37:08.000 INFO  <CORPORACION GIPSY BOLIVARES - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished reading query, closing connection
+2025-04-02 22:37:08.004 INFO  <CORPORACION GIPSY BOLIVARES - Trim String 3> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=7, W=14, U=0, E=0)
+2025-04-02 22:37:08.144 INFO  <CORPORACION GIPSY BOLIVARES - Main.SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2025-04-02 22:37:08.310 INFO  <CORPORACION GIPSY BOLIVARES - CommissionReceipt.DebtAccount> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=1, O=0, R=0, W=1, U=0, E=0)
+2025-04-02 22:37:08.310 INFO  <CORPORACION GIPSY BOLIVARES - Microsoft Excel input  - CORPORACION GIPSY BOLIVARES> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-04-02 22:37:08.310 INFO  <CORPORACION GIPSY BOLIVARES - Main.Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=7, O=0, R=0, W=7, U=0, E=0)
+2025-04-02 22:37:08.313 INFO  <CORPORACION GIPSY BOLIVARES - Delete empty spaces 2> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=37, W=74, U=0, E=0)
+2025-04-02 22:37:08.330 INFO  <CORPORACION GIPSY BOLIVARES - Fuzzy match EMPRESA-Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=44, W=37, U=0, E=0)
+2025-04-02 22:37:08.337 INFO  <CORPORACION GIPSY BOLIVARES - Fuzzy match VENDEDOR-SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=78, W=37, U=0, E=0)
+2025-04-02 22:37:08.342 INFO  <CORPORACION GIPSY BOLIVARES - Split Codigo / Nombre del Cliente> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-04-02 22:37:08.345 INFO  <CORPORACION GIPSY BOLIVARES - Delete empty spaces> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-04-02 22:37:08.349 INFO  <CORPORACION GIPSY BOLIVARES - To Upper> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-04-02 22:37:08.475 INFO  <CORPORACION GIPSY BOLIVARES - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished reading query, closing connection
+2025-04-02 22:37:08.479 INFO  <CORPORACION GIPSY BOLIVARES - Trim String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=472, W=944, U=0, E=0)
+2025-04-02 22:37:08.687 INFO  <CORPORACION GIPSY BOLIVARES - Fuzzy match CLIENTE- Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=509, W=37, U=0, E=0)
+2025-04-02 22:37:08.694 INFO  <CORPORACION GIPSY BOLIVARES - Lookup Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=509, W=37, U=0, E=0)
+2025-04-02 22:37:08.699 INFO  <CORPORACION GIPSY BOLIVARES - LookUp SalesRep> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=78, W=37, U=0, E=0)
+2025-04-02 22:37:08.704 INFO  <CORPORACION GIPSY BOLIVARES - Lookup Store> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=44, W=37, U=0, E=0)
+2025-04-02 22:37:08.705 INFO  <CORPORACION GIPSY BOLIVARES - Modified year from yy to yyyy> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Optimization level set to 9.
+2025-04-02 22:37:08.708 INFO  <CORPORACION GIPSY BOLIVARES - Set IsRetail and Currency> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-04-02 22:37:08.710 INFO  <CORPORACION GIPSY BOLIVARES - Filter rows (Valid Rows only, did'nt fail de lookup)> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-04-02 22:37:08.713 INFO  <CORPORACION GIPSY BOLIVARES - Rows with erros> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=11, R=10, W=10, U=0, E=0)
+2025-04-02 22:37:08.714 INFO  <CORPORACION GIPSY BOLIVARES - Date to String> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=27, W=27, U=0, E=0)
+2025-04-02 22:37:08.845 INFO  <CORPORACION GIPSY BOLIVARES - Modified year from yy to yyyy> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=27, W=27, U=0, E=0)
+2025-04-02 22:37:08.852 INFO  <CORPORACION GIPSY BOLIVARES - String to Date> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=27, W=27, U=0, E=0)
+2025-04-02 22:37:08.856 INFO  <CORPORACION GIPSY BOLIVARES - Date Format > [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=27, W=27, U=0, E=0)
+2025-04-02 22:37:08.860 INFO  <CORPORACION GIPSY BOLIVARES - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=28, W=27, U=0, E=0)
+2025-04-02 22:37:08.863 INFO  <CORPORACION GIPSY BOLIVARES - Registros para update> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=0, R=27, W=27, U=0, E=0)
+2025-04-02 22:37:08.955 INFO  <CORPORACION GIPSY BOLIVARES - Main.Customer> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=472, O=0, R=0, W=472, U=0, E=0)
+2025-04-02 22:37:09.369 INFO  <CORPORACION GIPSY BOLIVARES - Output> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\CORPORACIÓN GIPSY BOLIVARES.ktr]  Finished processing (I=0, O=27, R=27, W=27, U=0, E=0)
+2025-04-02 22:54:23.161 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR]
+2025-04-02 22:54:23.171 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-02 22:54:23.172 ERROR <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Unexpected error
+2025-04-02 22:54:23.173 ERROR <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Please set a value for the missing field(s) type.
+
+	at org.pentaho.di.trans.step.BaseStep.putRow(BaseStep.java:1263)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.processRow(CsvInput.java:163)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-02 22:54:23.174 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=1)
+2025-04-02 22:54:23.176 WARN  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Transformation detected one or more steps with errors.
+2025-04-02 22:54:23.176 WARN  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Transformation is killing the other steps!
+2025-04-02 23:05:05.247 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR]
+2025-04-02 23:05:05.256 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLEZA IMPORT 2022.txt'
+2025-04-02 23:05:05.775 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - dummy> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=0, O=0, R=230, W=229, U=0, E=0)
+2025-04-02 23:05:05.777 INFO  <C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR - CSV file input> [C:\Users\joine\OneDrive - Gipsy\RECIBO\ETL's\BELLA IMPORT 2022 DOLAR - Copy.ktr : BELLEZA IMPORT 2022 DOLAR.ktr]  Finished processing (I=1003, O=0, R=0, W=1001, U=0, E=0)

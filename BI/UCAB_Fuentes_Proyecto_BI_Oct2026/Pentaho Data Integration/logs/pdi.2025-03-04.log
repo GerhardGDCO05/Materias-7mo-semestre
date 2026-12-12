@@ -1,0 +1,476 @@
+2025-03-04 01:22:13.557 INFO  <Thread-793> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:22:14.181 INFO  <init of Table output.0 (Thread-801)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:22:47.455 INFO  <Thread-806> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:22:48.100 INFO  <init of Table output.0 (Thread-814)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:29:40.581 INFO  <Thread-829> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:29:41.524 INFO  <init of Table output.0 (Thread-837)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:32:36.234 INFO  <Thread-840> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:32:37.172 INFO  <init of Table output.0 (Thread-848)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:32:43.472 INFO  <Thread-851> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:32:43.955 INFO  <init of Table output.0 (Thread-857)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:32:44.235 ERROR <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-03-04 01:32:44.235 ERROR <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.mergerows.MergeRows.processRow(MergeRows.java:96)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-04 01:32:44.235 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-04 01:32:44.235 WARN  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:32:44.235 WARN  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:32:44.249 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:32:44.309 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:32:44.586 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=31, O=0, R=0, W=29, U=0, E=0)
+2025-03-04 01:32:51.082 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-04 01:32:51.083 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:32:51.084 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:32:51.089 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:33:45.040 INFO  <Thread-872> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:33:45.797 INFO  <init of Table output.0 (Thread-880)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:33:46.564 ERROR <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-03-04 01:33:46.564 ERROR <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.mergerows.MergeRows.processRow(MergeRows.java:96)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-04 01:33:46.564 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-04 01:33:46.564 WARN  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:33:46.564 WARN  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:33:46.589 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:33:46.785 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:33:48.187 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=13, O=0, R=0, W=11, U=0, E=0)
+2025-03-04 01:34:35.284 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-04 01:34:35.285 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:34:35.285 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:34:35.291 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:35:22.517 INFO  <Thread-894> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:35:23.503 INFO  <init of Table output.0 (Thread-902)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:35:23.723 ERROR <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-03-04 01:35:23.723 ERROR <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Step [Unique rows] is invalid as target.
+
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.processRow(FilterRows.java:100)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-04 01:35:23.723 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-04 01:35:23.723 WARN  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:35:23.723 WARN  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:35:23.725 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=4, W=1, U=0, E=0)
+2025-03-04 01:35:23.727 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:35:23.876 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:35:24.226 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=31, O=0, R=0, W=29, U=0, E=0)
+2025-03-04 01:35:57.408 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15, O=0, R=0, W=13, U=0, E=0)
+2025-03-04 01:35:57.408 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:35:57.408 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:37:20.241 INFO  <Thread-919> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:37:21.120 INFO  <init of Table output.0 (Thread-924)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:37:21.543 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:37:21.717 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:37:31.792 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:37:31.808 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:37:31.881 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:37:47.896 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:37:47.909 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:37:47.912 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:37:47.998 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:37:48.072 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100234, W=100048, U=0, E=0)
+2025-03-04 01:37:48.090 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=100048, O=0, R=0, W=100048, U=0, E=0)
+2025-03-04 01:37:48.093 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100048, W=99862, U=0, E=0)
+2025-03-04 01:41:34.794 INFO  <Thread-950> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:41:35.617 INFO  <init of Table output.0 (Thread-957)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:41:36.004 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:41:36.175 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:41:39.007 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-03-04 01:41:39.007 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Customer].
+Errors encountered (first 10):
+
+
+Error updating batch
+Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-03-04 01:41:39.008 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:41:39.008 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:41:39.016 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=21188, W=21188, U=0, E=0)
+2025-03-04 01:41:39.021 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=31376, W=31189, U=0, E=0)
+2025-03-04 01:41:39.035 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=11001, W=11001, U=0, E=0)
+2025-03-04 01:41:39.448 INFO  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=999, R=1000, W=0, U=0, E=1)
+2025-03-04 01:41:39.448 WARN  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:41:39.448 WARN  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:41:39.540 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=20, O=0, R=20, W=19, U=0, E=0)
+2025-03-04 01:41:42.943 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=37144, O=0, R=0, W=37142, U=0, E=0)
+2025-03-04 01:41:42.944 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:41:42.944 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:41:42.951 ERROR <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:45:37.786 INFO  <Thread-979> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:45:38.927 INFO  <init of Table output.0 (Thread-988)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:45:39.895 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:45:40.378 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:46:03.798 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:46:03.798 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:46:03.983 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:46:04.028 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Linenr 50000
+2025-03-04 01:46:17.281 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:46:17.283 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:46:17.287 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:46:17.480 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100234, W=100048, U=0, E=0)
+2025-03-04 01:46:17.495 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:46:17.526 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100048, W=100048, U=0, E=0)
+2025-03-04 01:46:17.558 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=99862, U=0, E=0)
+2025-03-04 01:46:17.558 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:46:17.680 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=100048, O=0, R=0, W=100048, U=0, E=0)
+2025-03-04 01:46:20.048 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:46:25.282 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-03-04 01:46:25.283 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Customer].
+Errors encountered (first 10):
+
+
+Error updating batch
+Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-03-04 01:46:25.307 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=11001, U=0, E=0)
+2025-03-04 01:46:25.591 INFO  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=999, R=1000, W=0, U=0, E=1)
+2025-03-04 01:46:25.592 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:46:25.592 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:46:25.599 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:46:25.612 WARN  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:46:25.612 WARN  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:47:23.217 INFO  <Thread-1004> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:47:24.416 INFO  <init of Table output.0 (Thread-1013)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:47:24.819 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:47:25.020 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:47:36.694 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:47:36.700 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:47:36.837 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:47:36.918 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Linenr 50000
+2025-03-04 01:47:53.208 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:47:53.346 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:47:53.348 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:47:53.431 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:47:53.500 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100234, W=100048, U=0, E=0)
+2025-03-04 01:47:53.503 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100048, W=100048, U=0, E=0)
+2025-03-04 01:47:53.516 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:47:53.530 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=99862, U=0, E=0)
+2025-03-04 01:47:53.553 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=100048, O=0, R=0, W=100048, U=0, E=0)
+2025-03-04 01:47:53.861 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:47:55.539 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-03-04 01:47:55.540 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Customer].
+Errors encountered (first 10):
+
+
+Error updating batch
+Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Cannot insert the value NULL into column 'ID', table 'gipsyIDB.Main.Customer'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-03-04 01:47:55.577 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=11001, U=0, E=0)
+2025-03-04 01:47:55.891 INFO  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=999, R=1000, W=0, U=0, E=1)
+2025-03-04 01:47:55.892 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:47:55.892 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:47:55.898 ERROR <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:47:55.911 WARN  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:47:55.911 WARN  <ETL_CUSTOMER - Table output> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:50:07.609 INFO  <Thread-1034> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:50:07.612 ERROR <init of Select values.0 (Thread-1040)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  At least one of select, remove or meta screens should contain data.
+2025-03-04 01:50:07.612 ERROR <init of Select values.0 (Thread-1040)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Error initializing step [Select values]
+2025-03-04 01:50:09.324 INFO  <init of Table output.0 (Thread-1044)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:50:09.531 ERROR <Thread-1034> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Step [Select values.0] failed to initialize!
+2025-03-04 01:50:09.531 INFO  <Thread-1034> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:50:09.949 INFO  <Thread-1034> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:50:11.277 ERROR <Thread-1034> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:50:11.278 ERROR <Thread-1034> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:50:26.979 INFO  <Thread-1051> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:50:27.565 INFO  <init of Table output.0 (Thread-1060)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-04 01:50:28.370 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:50:28.710 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:50:47.528 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=37336, W=37336, U=0, E=0)
+2025-03-04 01:50:47.528 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:50:47.528 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=37909, W=37722, U=0, E=0)
+2025-03-04 01:50:47.528 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=37622, W=37622, U=0, E=0)
+2025-03-04 01:50:47.550 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=37235, W=0, U=0, E=0)
+2025-03-04 01:50:47.605 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:50:48.118 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=139, O=0, R=139, W=138, U=0, E=0)
+2025-03-04 01:50:52.306 INFO  <Thread-1077> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:50:52.751 INFO  <init of Table output.0 (Thread-1086)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-03-04 01:50:53.678 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:50:53.979 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:51:18.928 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:51:19.286 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:51:19.298 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:51:19.540 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Linenr 50000
+2025-03-04 01:51:26.004 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:51:26.005 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=62865, W=62678, U=0, E=0)
+2025-03-04 01:51:26.005 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=62583, W=62583, U=0, E=0)
+2025-03-04 01:51:26.005 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=62297, W=62297, U=0, E=0)
+2025-03-04 01:51:26.005 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:51:26.047 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=62197, W=0, U=0, E=0)
+2025-03-04 01:51:26.506 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:51:29.713 INFO  <Thread-1104> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:51:30.634 INFO  <init of 0.0 (Thread-1113)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-03-04 01:51:31.620 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:51:31.886 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:51:55.373 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:51:55.374 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:51:55.463 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:51:55.562 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Linenr 50000
+2025-03-04 01:52:12.353 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:52:12.354 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:52:12.357 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:52:12.435 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:52:12.511 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100234, W=100048, U=0, E=0)
+2025-03-04 01:52:12.514 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100048, W=100048, U=0, E=0)
+2025-03-04 01:52:12.520 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=99862, U=0, E=0)
+2025-03-04 01:52:12.521 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:52:12.644 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=100048, O=0, R=0, W=100048, U=0, E=0)
+2025-03-04 01:52:12.848 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:52:13.789 ERROR <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-03-04 01:52:13.789 ERROR <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Customer].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-03-04 01:52:13.825 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=10101, U=0, E=0)
+2025-03-04 01:52:14.303 INFO  <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=99, R=100, W=0, U=0, E=1)
+2025-03-04 01:52:14.304 ERROR <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:52:14.304 ERROR <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:52:14.311 ERROR <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:52:14.327 WARN  <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:52:14.327 WARN  <ETL_CUSTOMER - 0> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:52:26.899 INFO  <Thread-1128> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:52:27.383 INFO  <init of inser.0 (Thread-1137)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-03-04 01:52:27.774 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:52:27.970 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:52:37.351 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:52:37.355 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:52:37.372 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:52:37.460 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Linenr 50000
+2025-03-04 01:52:56.889 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:52:56.900 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:52:56.901 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:52:56.977 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:52:57.067 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100234, W=100048, U=0, E=0)
+2025-03-04 01:52:57.085 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100048, W=100048, U=0, E=0)
+2025-03-04 01:52:57.091 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=99862, U=0, E=0)
+2025-03-04 01:52:57.099 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:52:57.194 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=100048, O=0, R=0, W=100048, U=0, E=0)
+2025-03-04 01:52:57.498 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:52:57.498 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-03-04 01:52:57.499 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error inserting row into table [Customer] with values: [V13526971], [1], [ ], [N], [corporacion gipsy], [ ], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [0.0], [0.0], [0.0], [0.0], [0.0], [ ], [ ], [ ], [ ], [ ], [Y], [0], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [2024/12/26 09:13:12.000000000], [N], [0.0], [0], [Miranda], [0], [1], [N], [N], [MIGUEL EDUARDO], [KIENZLER RENGIFO], [La Pastora], [Caracas], [ ], [0.0], [0.0], [432.34], [2021/08/04 16:26:31.000000000], [2024/12/26 09:13:12.000000000], [45], [116305.7394], [15.0], [0], [N], [ ], [ ], [mkienzler@grupogipsy.com], [      M�], [ ], [ ], [0], [2], [0414-0283513], [ ], [0], [0], [0.0], [32109EC1-4CA4-4B95-81DB-3802D4025768], [new]
+
+Error inserting/updating row
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:384)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:262)
+	... 3 more
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 4 more
+
+2025-03-04 01:52:57.515 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=10002, U=0, E=0)
+2025-03-04 01:52:57.807 INFO  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-04 01:52:57.807 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:52:57.808 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:52:57.814 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:52:57.826 WARN  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:52:57.826 WARN  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 01:56:05.583 INFO  <Thread-1161> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 01:56:06.961 INFO  <init of inser.0 (Thread-1170)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-03-04 01:56:07.416 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:56:07.686 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=0, W=186, U=0, E=0)
+2025-03-04 01:56:32.193 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:56:32.247 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:56:32.332 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 50000
+2025-03-04 01:56:32.445 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Linenr 50000
+2025-03-04 01:56:52.280 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:56:52.309 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:56:52.312 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 01:56:52.392 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  linenr 100000
+2025-03-04 01:56:52.466 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100234, W=100048, U=0, E=0)
+2025-03-04 01:56:52.470 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=100048, W=100048, U=0, E=0)
+2025-03-04 01:56:52.472 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:56:52.531 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=100048, O=0, R=0, W=100048, U=0, E=0)
+2025-03-04 01:56:52.922 INFO  <ETL_CUSTOMER - Insert/Update Main.Customer 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=186, O=0, R=186, W=186, U=0, E=0)
+2025-03-04 01:56:52.922 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-03-04 01:56:52.922 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error inserting row into table [Customer] with values: [V13526971], [1], [ ], [N], [corporacion gipsy], [ ], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [0.0], [0.0], [0.0], [0.0], [0.0], [ ], [ ], [ ], [ ], [ ], [Y], [0], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [2024/12/26 09:13:12.000000000], [N], [0.0], [0], [Miranda], [0], [1], [N], [N], [MIGUEL EDUARDO], [KIENZLER RENGIFO], [La Pastora], [Caracas], [ ], [0.0], [0.0], [432.34], [2021/08/04 16:26:31.000000000], [2024/12/26 09:13:12.000000000], [45], [116305.7394], [15.0], [0], [N], [ ], [ ], [mkienzler@grupogipsy.com], [      M�], [ ], [ ], [0], [2], [0414-0283513], [ ], [0], [0], [0.0], [32109EC1-4CA4-4B95-81DB-3802D4025768], [new]
+
+Error inserting/updating row
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:384)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:262)
+	... 3 more
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 4 more
+
+2025-03-04 01:56:52.931 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=10002, W=10002, U=0, E=0)
+2025-03-04 01:56:52.931 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=99862, W=20003, U=0, E=0)
+2025-03-04 01:56:53.517 INFO  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-04 01:56:53.518 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:56:53.518 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:56:53.526 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 01:56:53.539 WARN  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 01:56:53.539 WARN  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-03-04 02:02:44.543 INFO  <Thread-1193> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-04 02:02:45.417 INFO  <init of inser.0 (Thread-1202)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-03-04 02:02:45.690 INFO  <ETL_CUSTOMER - Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 02:02:45.886 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-03-04 02:02:46.058 INFO  <ETL_CUSTOMER - RMH.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=300, O=0, R=0, W=300, U=0, E=0)
+2025-03-04 02:02:46.065 INFO  <ETL_CUSTOMER - Merge rows (diff)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=300, W=300, U=0, E=0)
+2025-03-04 02:02:46.069 INFO  <ETL_CUSTOMER - Filter rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=300, W=300, U=0, E=0)
+2025-03-04 02:02:46.097 INFO  <ETL_CUSTOMER - Sort rows> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=300, W=300, U=0, E=0)
+2025-03-04 02:02:46.127 INFO  <ETL_CUSTOMER - NULL VALUE MANAGEMENT> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=300, W=300, U=0, E=0)
+2025-03-04 02:02:46.460 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-03-04 02:02:46.461 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error inserting row into table [Customer] with values: [V13526971], [1], [ ], [N], [corporacion gipsy], [ ], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [0.0], [0.0], [0.0], [0.0], [0.0], [ ], [ ], [ ], [ ], [ ], [Y], [0], [1800/01/01 00:00:00.000000000], [1800/01/01 00:00:00.000000000], [2024/12/26 09:13:12.000000000], [N], [0.0], [0], [Miranda], [0], [1], [N], [N], [MIGUEL EDUARDO], [KIENZLER RENGIFO], [La Pastora], [Caracas], [ ], [0.0], [0.0], [432.34], [2021/08/04 16:26:31.000000000], [2024/12/26 09:13:12.000000000], [45], [116305.7394], [15.0], [0], [N], [ ], [ ], [mkienzler@grupogipsy.com], [      M�], [ ], [ ], [0], [2], [0414-0283513], [ ], [0], [0], [0.0], [32109EC1-4CA4-4B95-81DB-3802D4025768], [new]
+
+Error inserting/updating row
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:384)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:262)
+	... 3 more
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Violation of PRIMARY KEY constraint 'PK_Customer_ID'. Cannot insert duplicate key in object 'Main.Customer'. The duplicate key value is (1).
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 4 more
+
+2025-03-04 02:02:46.724 INFO  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=1, R=2, W=1, U=0, E=1)
+2025-03-04 02:02:46.725 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 02:02:46.725 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 02:02:46.731 ERROR <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-03-04 02:02:46.744 WARN  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-03-04 02:02:46.744 WARN  <ETL_CUSTOMER - inser> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!

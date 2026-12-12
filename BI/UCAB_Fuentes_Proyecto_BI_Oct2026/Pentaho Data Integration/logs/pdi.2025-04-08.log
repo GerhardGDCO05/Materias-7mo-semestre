@@ -1,0 +1,245 @@
+2025-04-08 21:25:53.617 INFO  <Thread-20> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-08 21:25:54.921 INFO  <init of Output.0 (Thread-32)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-08 21:25:55.120 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-08 21:25:55.120 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-08 21:25:55.122 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-08 21:25:55.243 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-08 21:25:55.251 INFO  <ETL_TRANSACTION - Replace in string> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:25:55.282 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:25:55.304 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:25:55.402 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:25:55.482 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-04-08 21:25:56.588 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=15133, U=0, E=0)
+2025-04-08 21:25:56.605 INFO  <ETL_TRANSACTION - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:25:58.188 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-04-08 21:25:58.189 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Transaction].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-08 21:25:58.238 INFO  <ETL_TRANSACTION - Registros para update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=11001, W=11001, U=0, E=0)
+2025-04-08 21:25:58.643 INFO  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=999, R=1000, W=0, U=0, E=1)
+2025-04-08 21:25:58.648 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:25:58.649 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:25:58.657 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:25:58.677 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-08 21:25:58.677 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-08 21:38:07.137 INFO  <Thread-53> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-08 21:38:08.021 INFO  <init of Output.0 (Thread-65)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-08 21:38:08.204 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-08 21:38:08.204 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-08 21:38:08.205 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-08 21:38:08.288 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-08 21:38:08.309 INFO  <ETL_TRANSACTION - Replace in string> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:08.325 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:08.342 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-04-08 21:38:08.357 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:08.483 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:09.578 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=15133, U=0, E=0)
+2025-04-08 21:38:09.609 INFO  <ETL_TRANSACTION - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:10.955 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-04-08 21:38:10.955 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Transaction].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-08 21:38:10.971 INFO  <ETL_TRANSACTION - Registros para update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=11001, W=11001, U=0, E=0)
+2025-04-08 21:38:11.553 INFO  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=999, R=1000, W=0, U=0, E=1)
+2025-04-08 21:38:11.569 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:38:11.571 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:38:11.577 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:38:11.577 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-08 21:38:11.577 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-08 21:38:24.523 INFO  <Thread-81> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-08 21:38:25.387 INFO  <init of Output.0 (Thread-93)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-08 21:38:26.589 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-08 21:38:26.589 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-08 21:38:26.589 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-08 21:38:26.608 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-08 21:38:26.627 INFO  <ETL_TRANSACTION - Replace in string> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:26.657 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:26.688 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:26.735 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-04-08 21:38:26.814 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:27.908 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=15133, U=0, E=0)
+2025-04-08 21:38:27.924 INFO  <ETL_TRANSACTION - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:38:33.367 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-04-08 21:38:33.367 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Transaction].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (1, 0).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-08 21:38:33.383 INFO  <ETL_TRANSACTION - Registros para update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=10131, W=10131, U=0, E=0)
+2025-04-08 21:38:33.832 INFO  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=129, R=130, W=120, U=0, E=1)
+2025-04-08 21:38:33.834 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:38:33.835 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:38:33.845 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:38:33.852 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-08 21:38:33.852 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-08 21:43:32.187 INFO  <Thread-109> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-08 21:43:33.189 INFO  <init of Output.0 (Thread-121)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-08 21:43:33.633 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-08 21:43:33.633 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-08 21:43:33.634 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-08 21:43:33.660 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-08 21:43:33.672 INFO  <ETL_TRANSACTION - Replace in string> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:43:33.701 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:43:33.734 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:43:33.788 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-04-08 21:43:33.868 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:43:34.124 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=120, O=0, R=0, W=120, U=0, E=0)
+2025-04-08 21:43:34.392 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-08 21:43:34.392 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [TransactionNumber] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:245)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-08 21:43:34.393 INFO  <ETL_TRANSACTION - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=122, W=2, U=0, E=0)
+2025-04-08 21:43:34.393 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=92, U=0, E=0)
+2025-04-08 21:43:34.424 INFO  <ETL_TRANSACTION - Registros para update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=2, W=2, U=0, E=0)
+2025-04-08 21:43:34.917 INFO  <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-08 21:43:34.917 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:43:34.917 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:43:34.917 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:43:34.945 WARN  <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-08 21:43:34.945 WARN  <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-08 21:45:45.350 INFO  <Thread-137> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-08 21:45:46.690 INFO  <init of Output.0 (Thread-149)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-08 21:45:47.656 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-08 21:45:47.656 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-08 21:45:47.659 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-08 21:45:47.678 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-08 21:45:47.688 INFO  <ETL_TRANSACTION - Replace in string> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:45:47.718 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:45:47.751 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:45:47.895 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:45:48.319 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-04-08 21:45:48.499 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Unexpected error
+2025-04-08 21:45:48.500 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [TransactionNumber] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:245)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-08 21:45:48.500 INFO  <ETL_TRANSACTION - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=486, W=365, U=0, E=0)
+2025-04-08 21:45:48.500 INFO  <ETL_TRANSACTION - Registros para update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=147, W=146, U=0, E=0)
+2025-04-08 21:45:48.500 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=2964, U=0, E=0)
+2025-04-08 21:45:48.613 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=120, O=0, R=0, W=120, U=0, E=0)
+2025-04-08 21:45:49.082 INFO  <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-08 21:45:49.082 WARN  <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-08 21:45:49.082 WARN  <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-08 21:45:49.234 INFO  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=1, R=1, W=0, U=0, E=0)
+2025-04-08 21:45:49.389 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:45:49.389 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:45:49.389 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:47:38.020 INFO  <Thread-165> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Dispatching started for transformation [ETL_TRANSACTION]
+2025-04-08 21:47:38.829 INFO  <init of Output.0 (Thread-177)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-08 21:47:39.091 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Transaction.csv'
+2025-04-08 21:47:39.091 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-08 21:47:39.092 INFO  <ETL_TRANSACTION - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-08 21:47:39.112 INFO  <ETL_TRANSACTION - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=15134, O=0, R=0, W=15133, U=0, E=0)
+2025-04-08 21:47:39.132 INFO  <ETL_TRANSACTION - Replace in string> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:47:39.162 INFO  <ETL_TRANSACTION - Select values 2 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:47:39.182 INFO  <ETL_TRANSACTION - Select values> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:47:39.240 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished reading query, closing connection
+2025-04-08 21:47:39.337 INFO  <ETL_TRANSACTION - Select values 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15133, W=15133, U=0, E=0)
+2025-04-08 21:47:39.671 INFO  <ETL_TRANSACTION - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=121, O=0, R=0, W=121, U=0, E=0)
+2025-04-08 21:47:40.474 INFO  <ETL_TRANSACTION - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15134, W=15133, U=0, E=0)
+2025-04-08 21:47:40.506 INFO  <ETL_TRANSACTION - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=15254, W=15133, U=0, E=0)
+2025-04-08 21:47:41.638 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Because of an error, this step can't continue: 
+2025-04-08 21:47:41.638 ERROR <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [Transaction].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (389, 0).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (389, 0).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_Transaction'. Cannot insert duplicate key in object 'Sales.Transaction'. The duplicate key value is (389, 0).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-08 21:47:41.685 INFO  <ETL_TRANSACTION - Registros para update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=0, R=10500, W=10500, U=0, E=0)
+2025-04-08 21:47:42.139 INFO  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=0, O=39, R=40, W=30, U=0, E=1)
+2025-04-08 21:47:42.139 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation detected one or more steps with errors.
+2025-04-08 21:47:42.139 WARN  <ETL_TRANSACTION - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Transformation is killing the other steps!
+2025-04-08 21:47:42.313 INFO  <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Finished processing (I=10, O=0, R=10, W=9, U=0, E=0)
+2025-04-08 21:47:42.453 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:47:42.455 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!
+2025-04-08 21:47:42.455 ERROR <ETL_TRANSACTION - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER - Copy.ktr]  Errors detected!

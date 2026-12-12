@@ -1,0 +1,649 @@
+2025-03-27 18:59:22.001 INFO  <Thread-71> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 18:59:24.667 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 18:59:24.669 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 18:59:24.676 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 18:59:24.951 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 18:59:24.951 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 18:59:24.969 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 18:59:24.976 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Error in step, asking everyone to stop because of:
+2025-03-27 18:59:24.978 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-03-27 18:59:24.980 INFO  <ETL_DimStore - Select values> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=1400, W=1400, U=0, E=0)
+2025-03-27 18:59:25.051 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 18:59:25.304 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 18:59:25.305 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 18:59:25.305 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation is killing the other steps!
+2025-03-27 18:59:25.376 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3, O=0, R=3, W=2, U=0, E=0)
+2025-03-27 18:59:25.469 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=1467, O=0, R=0, W=1465, U=0, E=0)
+2025-03-27 18:59:25.480 INFO  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=1, R=2, W=1, U=0, E=0)
+2025-03-27 18:59:25.533 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=2, R=2, W=1, U=0, E=0)
+2025-03-27 18:59:25.535 ERROR <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 18:59:25.536 ERROR <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 18:59:25.545 ERROR <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:05:55.936 INFO  <Thread-101> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:05:57.519 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:05:57.523 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:05:57.551 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:05:57.554 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:05:57.764 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:05:57.786 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:05:57.787 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:05:57.787 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:05:57.877 INFO  <ETL_DimStore - Join rows (cartesian product)> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=74, U=0, E=0)
+2025-03-27 19:05:57.955 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Error in step, asking everyone to stop because of:
+2025-03-27 19:05:57.955 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-03-27 19:05:57.957 INFO  <ETL_DimStore - Select values> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3068, W=3068, U=0, E=0)
+2025-03-27 19:05:57.957 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:05:58.209 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3167, O=0, R=0, W=3165, U=0, E=0)
+2025-03-27 19:05:58.289 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 19:05:58.290 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 19:05:58.290 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation is killing the other steps!
+2025-03-27 19:05:58.294 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3, O=1, R=3, W=2, U=0, E=0)
+2025-03-27 19:05:58.294 INFO  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=0, R=4, W=3, U=0, E=0)
+2025-03-27 19:05:58.294 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=0, R=4, W=3, U=0, E=0)
+2025-03-27 19:05:58.517 ERROR <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:05:58.517 ERROR <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:05:58.525 ERROR <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:07:01.316 INFO  <Thread-128> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:07:02.771 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:02.771 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:02.772 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:02.777 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:02.993 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:07:02.996 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:07:02.996 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:07:03.077 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:07:03.079 INFO  <ETL_DimStore - Join rows (cartesian product)> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:07:03.153 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Error in step, asking everyone to stop because of:
+2025-03-27 19:07:03.154 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-03-27 19:07:03.155 INFO  <ETL_DimStore - Select values> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=920, W=920, U=0, E=0)
+2025-03-27 19:07:03.174 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:03.477 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 19:07:03.477 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3, O=0, R=3, W=2, U=0, E=0)
+2025-03-27 19:07:03.477 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 19:07:03.477 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation is killing the other steps!
+2025-03-27 19:07:03.491 INFO  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=0, R=4, W=3, U=0, E=0)
+2025-03-27 19:07:03.564 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=0, R=4, W=3, U=0, E=0)
+2025-03-27 19:07:04.653 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=983, O=0, R=0, W=981, U=0, E=0)
+2025-03-27 19:07:04.653 ERROR <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:07:04.654 ERROR <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:07:04.659 ERROR <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:07:43.020 INFO  <Thread-156> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:07:44.303 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:44.304 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:44.304 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:44.310 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:44.537 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:07:44.545 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:07:44.549 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:07:44.549 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:07:44.632 INFO  <ETL_DimStore - Join rows (cartesian product)> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:07:44.635 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Error in step, asking everyone to stop because of:
+2025-03-27 19:07:44.637 ERROR <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Cannot insert the value NULL into column 'MotionType', table 'gipsyIDB.DWcashflow.DimConcept'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-03-27 19:07:44.639 INFO  <ETL_DimStore - Select values> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=887, W=887, U=0, E=0)
+2025-03-27 19:07:44.646 INFO  <ETL_DimStore - Select values 2> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:07:44.699 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:07:44.957 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 19:07:44.957 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 19:07:44.957 WARN  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Transformation is killing the other steps!
+2025-03-27 19:07:45.017 INFO  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=0, R=4, W=3, U=0, E=0)
+2025-03-27 19:07:45.209 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=1, R=4, W=3, U=0, E=0)
+2025-03-27 19:07:45.288 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=0, R=4, W=3, U=0, E=0)
+2025-03-27 19:07:46.190 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=983, O=0, R=0, W=981, U=0, E=0)
+2025-03-27 19:07:46.192 ERROR <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:07:46.192 ERROR <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:07:46.198 ERROR <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:08:24.575 INFO  <Thread-185> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:08:25.912 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:08:25.913 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:08:25.915 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:08:25.915 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:08:26.095 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:08:26.095 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:08:26.160 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:08:26.160 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:08:26.219 INFO  <ETL_DimStore - Join rows (cartesian product)> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:08:26.221 INFO  <ETL_DimStore - Select values 2> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:08:27.965 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:08:27.993 INFO  <ETL_DimStore - Select values> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 19:08:28.118 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 19:08:28.881 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=11, R=15, W=15, U=0, E=0)
+2025-03-27 19:08:33.464 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=37, R=37, W=37, U=0, E=0)
+2025-03-27 19:08:36.183 ERROR <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Error in step, asking everyone to stop because of:
+2025-03-27 19:08:36.183 ERROR <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Error inserting/updating row
+Cannot insert the value NULL into column 'Observation', table 'gipsyIDB.DWcashflow.DimObservation'; column does not allow nulls. INSERT fails.
+
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1335)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1259)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1247)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1235)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.lookupValues(InsertUpdate.java:114)
+	at org.pentaho.di.trans.steps.insertupdate.InsertUpdate.processRow(InsertUpdate.java:299)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.sqlserver.jdbc.SQLServerException: Cannot insert the value NULL into column 'Observation', table 'gipsyIDB.DWcashflow.DimObservation'; column does not allow nulls. INSERT fails.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:270)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1735)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:675)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:594)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4391)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:276)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:537)
+	at org.pentaho.di.core.database.Database.insertRow(Database.java:1302)
+	... 7 more
+
+2025-03-27 19:08:36.513 INFO  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=85, O=22, R=85, W=84, U=0, E=1)
+2025-03-27 19:08:36.513 WARN  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 19:08:36.513 WARN  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Transformation is killing the other steps!
+2025-03-27 19:08:36.516 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=101, O=0, R=101, W=100, U=0, E=0)
+2025-03-27 19:08:36.767 ERROR <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:08:36.769 ERROR <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:08:36.779 ERROR <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:10:24.550 INFO  <Thread-217> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:10:25.574 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:10:25.580 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:10:25.580 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:10:25.589 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:10:25.781 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:10:25.823 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:10:25.823 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:10:25.896 INFO  <ETL_DimStore - Join rows (cartesian product)> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:10:25.904 INFO  <ETL_DimStore - Select values 2> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:10:26.100 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:10:26.118 INFO  <ETL_DimStore - Select values> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 19:10:26.148 INFO  <ETL_DimStore - Filter rows> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3473, U=0, E=0)
+2025-03-27 19:10:26.290 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:10:26.366 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 19:10:27.408 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=15, W=15, U=0, E=0)
+2025-03-27 19:10:30.771 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:10:48.526 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=229, W=229, U=0, E=0)
+2025-03-27 19:16:32.835 INFO  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3458, O=81, R=3458, W=3457, U=0, E=0)
+2025-03-27 19:16:37.848 INFO  <Thread-265> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:16:38.458 INFO  <init of Output.0 (Thread-282)> [C:\Users\joine\ETL_DimStore.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 19:16:39.109 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:39.110 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:39.114 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:39.115 INFO  <ETL_DimStore - CommissionReceipt.DebtAccount> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:39.123 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:39.269 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:16:39.269 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:16:39.339 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:16:39.339 INFO  <ETL_DimStore - CommissionReceipt.DebtAccount> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=82, O=0, R=0, W=82, U=0, E=0)
+2025-03-27 19:16:39.339 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:16:39.425 INFO  <ETL_DimStore - Join on MotionID> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:16:39.435 INFO  <ETL_DimStore - Delete Field MotionIDinConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:16:40.162 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:40.168 INFO  <ETL_DimStore - Select Observation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 19:16:40.197 INFO  <ETL_DimStore - Observation IS NOT NULL> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3473, U=0, E=0)
+2025-03-27 19:16:40.411 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 19:16:41.077 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=15, W=15, U=0, E=0)
+2025-03-27 19:16:43.368 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:16:53.431 INFO  <ETL_DimStore - Existing Accounts> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=220, W=138, U=0, E=0)
+2025-03-27 19:16:53.447 INFO  <ETL_DimStore - Registros para update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=138, W=138, U=0, E=0)
+2025-03-27 19:16:53.766 INFO  <ETL_DimStore - Insert / update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=139, O=0, R=139, W=138, U=0, E=0)
+2025-03-27 19:16:53.766 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=133, O=0, R=133, W=132, U=0, E=0)
+2025-03-27 19:16:54.074 INFO  <ETL_DimStore - Update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=133, O=0, R=133, W=132, U=0, E=0)
+2025-03-27 19:16:56.564 INFO  <Thread-306> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:16:57.185 INFO  <init of Output.0 (Thread-321)> [C:\Users\joine\ETL_DimStore.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 19:16:57.431 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:57.437 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:57.437 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:57.438 INFO  <ETL_DimStore - CommissionReceipt.DebtAccount> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:57.649 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:16:57.649 INFO  <ETL_DimStore - CommissionReceipt.DebtAccount> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=82, O=0, R=0, W=82, U=0, E=0)
+2025-03-27 19:16:57.649 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:16:57.655 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:16:57.721 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:57.755 INFO  <ETL_DimStore - Join on MotionID> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:16:57.758 INFO  <ETL_DimStore - Delete Field MotionIDinConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:16:57.825 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:16:57.832 INFO  <ETL_DimStore - Select Observation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 19:16:57.847 INFO  <ETL_DimStore - Observation IS NOT NULL> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3473, U=0, E=0)
+2025-03-27 19:16:57.853 INFO  <ETL_DimStore - Existing Accounts> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3555, W=3473, U=0, E=0)
+2025-03-27 19:16:57.878 INFO  <ETL_DimStore - Registros para update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3473, W=3473, U=0, E=0)
+2025-03-27 19:16:57.924 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:16:58.024 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 19:16:58.186 ERROR <ETL_DimStore - Output> [C:\Users\joine\ETL_DimStore.ktr]  Unexpected batch update error committing the database connection.
+2025-03-27 19:16:58.187 ERROR <ETL_DimStore - Output> [C:\Users\joine\ETL_DimStore.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Cannot insert explicit value for identity column in table 'DimObservation' when IDENTITY_INSERT is set to OFF.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Cannot insert explicit value for identity column in table 'DimObservation' when IDENTITY_INSERT is set to OFF.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+
+2025-03-27 19:16:58.515 INFO  <ETL_DimStore - Output> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=7, W=0, U=0, E=1)
+2025-03-27 19:16:58.515 INFO  <ETL_DimStore - Update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=7, O=0, R=7, W=6, U=0, E=0)
+2025-03-27 19:16:58.515 WARN  <ETL_DimStore - Output> [C:\Users\joine\ETL_DimStore.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 19:16:58.515 WARN  <ETL_DimStore - Output> [C:\Users\joine\ETL_DimStore.ktr]  Transformation is killing the other steps!
+2025-03-27 19:16:58.670 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=9, O=0, R=9, W=8, U=0, E=0)
+2025-03-27 19:16:58.670 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=4, O=0, R=4, W=3, U=0, E=0)
+2025-03-27 19:16:58.834 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=6, O=0, R=6, W=5, U=0, E=0)
+2025-03-27 19:16:58.867 ERROR <ETL_DimStore - Update> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:16:58.868 ERROR <ETL_DimStore - Update> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:16:58.876 ERROR <ETL_DimStore - Update> [C:\Users\joine\ETL_DimStore.ktr]  Errors detected!
+2025-03-27 19:17:30.063 INFO  <Thread-346> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:17:30.585 INFO  <init of Output.0 (Thread-361)> [C:\Users\joine\ETL_DimStore.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 19:17:31.396 INFO  <ETL_DimStore - CommissionReceipt.DebtAccount> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:17:31.397 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:17:31.400 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:17:31.407 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:17:31.408 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:17:31.644 INFO  <ETL_DimStore - CommissionReceipt.DebtAccount> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=82, O=0, R=0, W=82, U=0, E=0)
+2025-03-27 19:17:31.648 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:17:31.654 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:17:31.654 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:17:31.654 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:17:31.706 INFO  <ETL_DimStore - Join on MotionID> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:17:31.710 INFO  <ETL_DimStore - Delete Field MotionIDinConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:17:32.816 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:17:32.821 INFO  <ETL_DimStore - Select Observation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 19:17:32.827 INFO  <ETL_DimStore - Observation IS NOT NULL> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3473, U=0, E=0)
+2025-03-27 19:17:32.833 INFO  <ETL_DimStore - Existing Accounts> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3555, W=3473, U=0, E=0)
+2025-03-27 19:17:32.862 INFO  <ETL_DimStore - Registros para update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3473, W=3473, U=0, E=0)
+2025-03-27 19:17:32.968 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 19:17:33.461 INFO  <ETL_DimStore - Output> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=7, R=7, W=7, U=0, E=0)
+2025-03-27 19:17:33.539 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=15, W=15, U=0, E=0)
+2025-03-27 19:17:35.603 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:17:55.082 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=229, W=229, U=0, E=0)
+2025-03-27 19:18:14.604 INFO  <ETL_DimStore - Update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=398, O=0, R=398, W=397, U=0, E=0)
+2025-03-27 19:18:17.699 INFO  <Thread-387> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:18:18.401 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-402)> [C:\Users\joine\ETL_DimStore.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 19:18:18.873 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:18.877 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:18.880 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:18.895 INFO  <ETL_DimStore - DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:19.095 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:18:19.095 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:18:19.095 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:18:19.095 INFO  <ETL_DimStore - DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=89, O=0, R=0, W=89, U=0, E=0)
+2025-03-27 19:18:19.213 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:19.381 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:18:19.385 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:19.389 INFO  <ETL_DimStore - Select Observation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 19:18:19.394 INFO  <ETL_DimStore - Observation IS NOT NULL> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3473, U=0, E=0)
+2025-03-27 19:18:19.398 INFO  <ETL_DimStore - Existing Accounts> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3562, W=3473, U=0, E=0)
+2025-03-27 19:18:19.403 INFO  <ETL_DimStore - Registros para update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3473, W=3473, U=0, E=0)
+2025-03-27 19:18:19.518 INFO  <ETL_DimStore - Join on MotionID> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:18:19.519 INFO  <ETL_DimStore - Delete Field MotionIDinConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:18:19.610 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 19:18:20.994 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=15, W=15, U=0, E=0)
+2025-03-27 19:18:23.376 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:18:45.745 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=229, W=229, U=0, E=0)
+2025-03-27 19:18:49.528 INFO  <ETL_DimStore - Update DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=281, O=0, R=281, W=280, U=0, E=0)
+2025-03-27 19:18:51.373 INFO  <Thread-430> [C:\Users\joine\ETL_DimStore.ktr]  Dispatching started for transformation [ETL_DimStore]
+2025-03-27 19:18:51.861 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-445)> [C:\Users\joine\ETL_DimStore.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 19:18:52.446 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:52.448 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:52.448 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:52.462 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:52.463 INFO  <ETL_DimStore - DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:52.654 INFO  <ETL_DimStore - cashflow.Concept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 19:18:52.654 INFO  <ETL_DimStore - cashflow.Beneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 19:18:52.654 INFO  <ETL_DimStore - cashflow.Motion> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-03-27 19:18:52.751 INFO  <ETL_DimStore - Join on MotionID> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=39, W=37, U=0, E=0)
+2025-03-27 19:18:52.754 INFO  <ETL_DimStore - Delete Field MotionIDinConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:18:52.790 INFO  <ETL_DimStore - DWcashflow.DimObservation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=89, O=0, R=0, W=89, U=0, E=0)
+2025-03-27 19:18:52.799 INFO  <ETL_DimStore - cashflow.Store> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=0, W=15, U=0, E=0)
+2025-03-27 19:18:53.075 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished reading query, closing connection
+2025-03-27 19:18:53.080 INFO  <ETL_DimStore - Select Observation> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 19:18:53.083 INFO  <ETL_DimStore - Observation IS NOT NULL> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3617, W=3473, U=0, E=0)
+2025-03-27 19:18:53.090 INFO  <ETL_DimStore - Existing Accounts> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3562, W=3473, U=0, E=0)
+2025-03-27 19:18:53.095 INFO  <ETL_DimStore - Registros para update> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=0, O=0, R=3473, W=0, U=0, E=0)
+2025-03-27 19:18:53.232 INFO  <ETL_DimStore - cashflow."Operation"> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 19:18:54.325 INFO  <ETL_DimStore - Insert / update DWcashflow.DimStore> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=15, O=0, R=15, W=15, U=0, E=0)
+2025-03-27 19:18:57.045 INFO  <ETL_DimStore - Insert / update DWcashflow.DimConcept> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=37, O=0, R=37, W=37, U=0, E=0)
+2025-03-27 19:19:27.207 INFO  <ETL_DimStore - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\ETL_DimStore.ktr]  Finished processing (I=229, O=0, R=229, W=229, U=0, E=0)
+2025-03-27 23:37:08.488 INFO  <Thread-26> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:37:09.636 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-32)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:37:10.547 ERROR <ETL_CargaDimensiones - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:37:10.547 ERROR <ETL_CargaDimensiones - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:156)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:37:10.549 INFO  <ETL_CargaDimensiones - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-27 23:37:10.549 WARN  <ETL_CargaDimensiones - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:37:10.549 WARN  <ETL_CargaDimensiones - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:37:10.638 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:37:10.640 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:37:10.877 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:37:11.804 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:37:11.809 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:37:11.811 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:37:11.909 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:40:22.286 INFO  <Thread-66> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:40:22.903 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-73)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:40:23.707 ERROR <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:40:23.707 ERROR <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:40:23.708 ERROR <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:156)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:40:23.708 ERROR <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:156)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:40:23.708 INFO  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-27 23:40:23.709 INFO  <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-27 23:40:23.709 WARN  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:40:23.709 WARN  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:40:23.804 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:40:23.807 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:40:23.808 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:40:23.808 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:40:23.916 WARN  <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:40:23.917 WARN  <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:40:23.996 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:40:23.996 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:40:24.030 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:40:24.464 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:40:24.466 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:40:24.467 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:40:24.497 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:40:59.651 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones]
+2025-03-27 23:41:00.908 INFO  <C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:00.908 INFO  <C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones - dummy> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=925, W=924, U=0, E=0)
+2025-03-27 23:41:02.759 INFO  <C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr : ETL_CargaDimensiones.ktr]  Finished processing (I=1003, O=0, R=0, W=1001, U=0, E=0)
+2025-03-27 23:41:11.657 INFO  <Thread-97> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:41:12.245 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-104)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:41:12.489 ERROR <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:41:12.489 ERROR <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:41:12.490 ERROR <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:156)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:41:12.491 ERROR <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  java.lang.NullPointerException: Cannot invoke "org.pentaho.di.core.RowSet.isDone()" because "rowSet" is null
+	at org.pentaho.di.trans.step.BaseStep.handleGetRowFrom(BaseStep.java:2247)
+	at org.pentaho.di.trans.step.BaseStep$DefaultRowHandler.getRowFrom(BaseStep.java:4406)
+	at org.pentaho.di.trans.step.BaseStep.getRowFrom(BaseStep.java:2213)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:156)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:41:12.491 INFO  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-27 23:41:12.492 INFO  <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-27 23:41:12.492 WARN  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:41:12.492 WARN  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:41:12.577 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:12.581 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:12.582 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:12.582 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:12.699 WARN  <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:41:12.700 WARN  <ETL_CargaDimensiones - Look Up SK Observation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:41:12.777 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:41:12.777 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:41:12.778 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:41:13.291 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-03-27 23:41:13.292 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:41:13.293 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:41:13.306 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:41:26.634 INFO  <Thread-121> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:41:27.268 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-127)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:41:27.538 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:27.539 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:27.540 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:27.777 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 23:41:27.777 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=89, O=0, R=0, W=89, U=0, E=0)
+2025-03-27 23:41:27.778 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation 2> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=89, O=0, R=0, W=89, U=0, E=0)
+2025-03-27 23:41:29.086 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:41:29.094 INFO  <ETL_CargaDimensiones - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 23:41:29.127 INFO  <ETL_CargaDimensiones - Look Up SK Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3706, W=3617, U=0, E=0)
+2025-03-27 23:41:29.256 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 23:54:25.809 INFO  <Thread-158> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:54:26.599 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-163)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:54:27.925 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:54:27.935 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:54:27.936 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:54:27.936 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Unable to find field [null] in the source rows
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:175)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:54:27.937 INFO  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 23:54:27.937 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:54:27.938 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:54:27.938 INFO  <ETL_CargaDimensiones - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=137, W=137, U=0, E=0)
+2025-03-27 23:54:28.005 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:54:28.030 INFO  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=37, W=0, U=0, E=0)
+2025-03-27 23:54:28.181 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 23:54:28.182 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 23:54:28.182 ERROR <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Because of an error, this step can't continue: 
+Error looking up row in database
+Incorrect syntax near 'WHERE'.
+
+2025-03-27 23:54:28.426 INFO  <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 23:54:28.427 WARN  <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:54:28.427 WARN  <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:54:28.628 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=236, O=0, R=0, W=234, U=0, E=0)
+2025-03-27 23:54:28.630 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:54:28.632 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:54:28.903 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:54:59.769 INFO  <Thread-182> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:55:00.690 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-187)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:55:01.534 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:55:01.570 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:55:01.570 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:55:01.570 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Unable to find field [null] in the source rows
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:175)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:55:01.572 INFO  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 23:55:01.572 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:55:01.572 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:55:01.573 INFO  <ETL_CargaDimensiones - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=42, W=42, U=0, E=0)
+2025-03-27 23:55:01.644 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:55:01.646 INFO  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=37, W=0, U=0, E=0)
+2025-03-27 23:55:01.777 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 23:55:01.780 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 23:55:02.028 INFO  <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=0)
+2025-03-27 23:55:03.697 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=117, O=0, R=0, W=115, U=0, E=0)
+2025-03-27 23:55:03.699 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:55:03.702 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:55:03.725 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:57:03.936 INFO  <Thread-206> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:57:04.615 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-211)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:57:05.680 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:57:05.680 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:57:05.681 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Unable to find field [null] in the source rows
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:175)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:57:05.681 INFO  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 23:57:05.682 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:57:05.682 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:57:05.682 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:57:05.683 INFO  <ETL_CargaDimensiones - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-03-27 23:57:05.690 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:57:05.789 INFO  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=37, W=0, U=0, E=0)
+2025-03-27 23:57:05.873 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=158, O=0, R=0, W=156, U=0, E=0)
+2025-03-27 23:57:05.873 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 23:57:06.125 INFO  <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=0)
+2025-03-27 23:57:07.489 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=50, O=0, R=0, W=48, U=0, E=0)
+2025-03-27 23:57:07.492 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:57:07.494 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:57:07.521 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:58:07.803 INFO  <Thread-231> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:58:08.336 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-236)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:58:09.182 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:58:09.194 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-03-27 23:58:09.194 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:58:09.194 ERROR <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Unable to find field [null] in the source rows
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.readLookupValues(StreamLookup.java:175)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:382)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-27 23:58:09.195 INFO  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-27 23:58:09.195 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-03-27 23:58:09.195 WARN  <ETL_CargaDimensiones - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-03-27 23:58:09.197 INFO  <ETL_CargaDimensiones - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=142, W=142, U=0, E=0)
+2025-03-27 23:58:09.257 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:58:09.285 INFO  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=37, W=0, U=0, E=0)
+2025-03-27 23:58:09.430 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 23:58:09.669 INFO  <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=0)
+2025-03-27 23:58:09.669 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 23:58:10.558 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=236, O=0, R=0, W=234, U=0, E=0)
+2025-03-27 23:58:10.560 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:58:10.561 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:58:10.572 ERROR <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-03-27 23:58:25.535 INFO  <Thread-253> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:58:26.453 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-257)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:58:27.430 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:58:27.449 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:58:27.718 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 23:58:27.831 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 23:58:28.920 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:58:28.948 INFO  <ETL_CargaDimensiones - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 23:58:29.143 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)
+2025-03-27 23:59:14.639 INFO  <ETL_CargaDimensiones - Database lookup> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=364, O=0, R=364, W=363, U=0, E=0)
+2025-03-27 23:59:16.639 INFO  <Thread-274> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-03-27 23:59:17.172 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-280)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-27 23:59:17.512 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:59:17.512 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:59:17.515 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:59:17.701 INFO  <ETL_CargaDimensiones - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=229, O=0, R=0, W=229, U=0, E=0)
+2025-03-27 23:59:17.707 INFO  <ETL_CargaDimensiones - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=37, O=0, R=0, W=37, U=0, E=0)
+2025-03-27 23:59:17.707 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=89, O=0, R=0, W=89, U=0, E=0)
+2025-03-27 23:59:17.819 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-03-27 23:59:17.836 INFO  <ETL_CargaDimensiones - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3617, W=3617, U=0, E=0)
+2025-03-27 23:59:17.849 INFO  <ETL_CargaDimensiones - Look Up SK Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3706, W=3617, U=0, E=0)
+2025-03-27 23:59:17.880 INFO  <ETL_CargaDimensiones - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3654, W=3617, U=0, E=0)
+2025-03-27 23:59:18.012 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=3617, O=0, R=0, W=3617, U=0, E=0)

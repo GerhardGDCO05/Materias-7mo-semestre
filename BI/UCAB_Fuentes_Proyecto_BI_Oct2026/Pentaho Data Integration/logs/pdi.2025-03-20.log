@@ -1,0 +1,358 @@
+2025-03-20 12:35:32.268 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 12:35:32.317 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 12:35:32.818 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=1003, O=0, R=0, W=1001, U=0, E=0)
+2025-03-20 12:35:32.819 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=798, W=797, U=0, E=0)
+2025-03-20 12:36:49.845 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 12:36:49.848 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 12:36:49.863 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-03-20 12:36:49.893 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1377, W=1377, U=0, E=0)
+2025-03-20 19:13:40.621 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 19:13:40.747 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 19:13:41.240 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=1003, O=0, R=0, W=1001, U=0, E=0)
+2025-03-20 19:13:41.240 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=887, W=886, U=0, E=0)
+2025-03-20 19:51:33.004 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 19:51:33.087 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=40, U=0, E=0)
+2025-03-20 19:51:33.111 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=40, W=40, U=0, E=0)
+2025-03-20 22:56:07.605 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 22:56:07.648 ERROR <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Unexpected error
+2025-03-20 22:56:07.649 ERROR <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  org.pentaho.di.core.exception.KettleFileException: 
+
+An error occurred while creating field mapping
+Could not read from "file:///C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/metadata customer.txt" because it is not a file.
+
+Could not read from "file:///C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/metadata customer.txt" because it is not a file.
+
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.readFieldNamesFromFile(CsvInput.java:481)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.createFieldMapping(CsvInput.java:445)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.openNextFile(CsvInput.java:334)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.processRow(CsvInput.java:137)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.commons.vfs2.FileNotFoundException: Could not read from "file:///C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/metadata customer.txt" because it is not a file.
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getInputStream(AbstractFileObject.java:1202)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getInputStream(AbstractFileObject.java:1185)
+	at org.apache.commons.vfs2.provider.DefaultFileContent.buildInputStream(DefaultFileContent.java:503)
+	at org.apache.commons.vfs2.provider.DefaultFileContent.getInputStream(DefaultFileContent.java:345)
+	at org.pentaho.di.core.vfs.KettleVFS.getInputStream(KettleVFS.java:340)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.readFieldNamesFromFile(CsvInput.java:461)
+	... 5 more
+Caused by: java.io.FileNotFoundException: C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadata customer.txt (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:213)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:152)
+	at org.apache.commons.vfs2.provider.local.LocalFile.doGetInputStream(LocalFile.java:107)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getInputStream(AbstractFileObject.java:1198)
+	... 10 more
+
+2025-03-20 22:56:07.651 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-03-20 22:56:07.651 WARN  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Transformation detected one or more steps with errors.
+2025-03-20 22:56:07.651 WARN  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Transformation is killing the other steps!
+2025-03-20 23:04:15.063 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 23:04:15.074 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:04:15.076 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:04:15.106 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=39, U=0, E=0)
+2025-03-20 23:06:10.600 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 23:06:10.603 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:06:10.604 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:06:10.623 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=39, U=0, E=0)
+2025-03-20 23:07:37.599 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 23:07:37.602 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:07:37.603 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:07:37.631 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=39, U=0, E=0)
+2025-03-20 23:09:14.692 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 23:09:14.696 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:09:14.697 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:09:14.736 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=39, U=0, E=0)
+2025-03-20 23:10:56.156 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 23:10:56.160 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:10:56.160 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:10:56.191 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=39, U=0, E=0)
+2025-03-20 23:14:31.868 INFO  <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:14:31.887 ERROR <init of ETL metadata injection.0 (Thread-73)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Bad encoding!
+2025-03-20 23:14:31.888 ERROR <init of ETL metadata injection.0 (Thread-73)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  org.pentaho.di.core.exception.KettleException: 
+Unable to load transformation null from file.
+
+The transformation path is missing, and will not run successfully.
+
+
+	at org.pentaho.di.trans.steps.metainject.MetaInjectMeta.loadTransformationMeta(MetaInjectMeta.java:558)
+	at org.pentaho.di.trans.steps.metainject.MetaInject.loadTransformationMeta(MetaInject.java:846)
+	at org.pentaho.di.trans.steps.metainject.MetaInject.init(MetaInject.java:673)
+	at org.pentaho.di.trans.step.StepInitThread.run(StepInitThread.java:69)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleXMLException: 
+The transformation path is missing, and will not run successfully.
+
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2779)
+	at org.pentaho.di.trans.steps.metainject.MetaInjectMeta.loadTransformationMeta(MetaInjectMeta.java:553)
+	... 4 more
+
+2025-03-20 23:14:31.888 ERROR <init of ETL metadata injection.0 (Thread-73)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Error initializing step [ETL metadata injection]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountTypeID;Integer] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountTypeID;Integer] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Address2;String] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AssessFinanceCharges;Boolean] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Company;String] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Country;String] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate1;Date] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate2;Date] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate3;Date] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate4;Date] with value [null]
+2025-03-20 23:14:31.890 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate5;Date] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber1;Number] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber2;Number] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber3;Number] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber4;Number] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber5;Number] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText1;String] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText2;String] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText3;String] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText4;String] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText5;String] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [GlobalCustomer;Boolean] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [HQID;Integer] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastStartingDate;Date] with value [null]
+2025-03-20 23:14:31.891 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastClosingDate;Date] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastUpdated;Date] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LimitPurchase;Boolean] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastClosingBalance;Number] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [PrimaryShipToID;Integer] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [State;String] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LayawayCustomer;Boolean] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Employee;Boolean] with value [null]
+2025-03-20 23:14:31.892 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastName;String] with value [null]
+2025-03-20 23:14:31.893 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [City;String] with value [null]
+2025-03-20 23:14:31.893 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Zip;String] with value [null]
+2025-03-20 23:14:31.893 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountBalance;Number] with value [null]
+2025-03-20 23:14:31.893 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CreditLimit;Number] with value [null]
+2025-03-20 23:14:31.893 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [TotalSales;Number] with value [null]
+2025-03-20 23:14:31.893 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountOpened;Date] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountTypeID;Integer] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Address2;String] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AssessFinanceCharges;Boolean] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Company;String] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Country;String] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate1;Date] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate2;Date] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate3;Date] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate4;Date] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate5;Date] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber1;Number] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber2;Number] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber3;Number] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber4;Number] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber5;Number] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText1;String] with value [null]
+2025-03-20 23:14:31.894 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText2;String] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText3;String] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText4;String] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText5;String] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [GlobalCustomer;Boolean] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [HQID;Integer] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastStartingDate;Date] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastClosingDate;Date] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastUpdated;Date] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LimitPurchase;Boolean] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastClosingBalance;Number] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [PrimaryShipToID;Integer] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [State;String] with value [null]
+2025-03-20 23:14:31.895 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LayawayCustomer;Boolean] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Employee;Boolean] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastName;String] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [City;String] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Zip;String] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountBalance;Number] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CreditLimit;Number] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [TotalSales;Number] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountOpened;Date] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Address2;String] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AssessFinanceCharges;Boolean] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Company;String] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Country;String] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate1;Date] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate2;Date] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate3;Date] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate4;Date] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomDate5;Date] with value [null]
+2025-03-20 23:14:31.896 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber1;Number] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber2;Number] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber3;Number] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber4;Number] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomNumber5;Number] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText1;String] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText2;String] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText3;String] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText4;String] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CustomText5;String] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [GlobalCustomer;Boolean] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [HQID;Integer] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastStartingDate;Date] with value [null]
+2025-03-20 23:14:31.897 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastClosingDate;Date] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastUpdated;Date] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LimitPurchase;Boolean] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastClosingBalance;Number] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [PrimaryShipToID;Integer] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [State;String] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LayawayCustomer;Boolean] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Employee;Boolean] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [LastName;String] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [City;String] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [Zip;String] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountBalance;Number] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [CreditLimit;Number] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [TotalSales;Number] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Please specify the value type of field [AccountOpened;Date] with value [null]
+2025-03-20 23:14:31.898 ERROR <init of Set IsRetail.0 (Thread-74)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Error initializing step [Set IsRetail]
+2025-03-20 23:14:44.542 ERROR <init of Table output.0 (Thread-78)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  An error occurred intialising this step: 
+Error occurred while trying to connect to the database
+
+Connection failed. Verify all connection parameters and confirm that the appropriate driver is installed.
+Cannot open server 'gipsy-sql-srv' requested by the login. Client with IP address '190.97.227.135' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect. ClientConnectionId:50ff5390-225c-40c3-9993-a90243d9b473
+
+
+2025-03-20 23:14:44.542 ERROR <init of Table output.0 (Thread-78)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Error initializing step [Table output]
+2025-03-20 23:14:44.543 ERROR <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Step [ETL metadata injection.0] failed to initialize!
+2025-03-20 23:14:44.543 ERROR <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Step [Set IsRetail.0] failed to initialize!
+2025-03-20 23:14:44.543 ERROR <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Step [Table output.0] failed to initialize!
+2025-03-20 23:14:44.543 ERROR <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Unexpected error rolling back the database connection.
+2025-03-20 23:14:44.543 ERROR <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Unable to get database metadata from this database connection
+
+Error connecting to database [${AZURE_IDB_NAME}]
+
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3121)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:912)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:904)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:625)
+	at org.pentaho.di.trans.Trans.prepareExecution(Trans.java:1272)
+	at org.pentaho.di.ui.spoon.trans.TransGraph$30.run(TransGraph.java:4282)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error connecting to database [${AZURE_IDB_NAME}]
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3115)
+	... 6 more
+
+2025-03-20 23:14:44.544 ERROR <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:14:44.545 ERROR <Thread-71> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:14:57.521 INFO  <Thread-82> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:15:09.223 ERROR <init of Table output.0 (Thread-87)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  An error occurred intialising this step: 
+Error occurred while trying to connect to the database
+
+Connection failed. Verify all connection parameters and confirm that the appropriate driver is installed.
+Cannot open server 'gipsy-sql-srv' requested by the login. Client with IP address '190.97.227.135' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect. ClientConnectionId:f00a672d-bdaf-46e0-a896-309d86a66305
+
+
+2025-03-20 23:15:09.223 ERROR <init of Table output.0 (Thread-87)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Error initializing step [Table output]
+2025-03-20 23:15:09.224 ERROR <Thread-82> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Step [Table output.0] failed to initialize!
+2025-03-20 23:15:09.224 ERROR <Thread-82> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Unexpected error rolling back the database connection.
+2025-03-20 23:15:09.224 ERROR <Thread-82> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Unable to get database metadata from this database connection
+
+Error connecting to database [${AZURE_IDB_NAME}]
+
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3121)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:912)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:904)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:625)
+	at org.pentaho.di.trans.Trans.prepareExecution(Trans.java:1272)
+	at org.pentaho.di.ui.spoon.trans.TransGraph$30.run(TransGraph.java:4282)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error connecting to database [${AZURE_IDB_NAME}]
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3115)
+	... 6 more
+
+2025-03-20 23:15:09.224 ERROR <Thread-82> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:15:09.225 ERROR <Thread-82> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:15:10.583 INFO  <Thread-93> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:15:22.226 ERROR <init of Table output.0 (Thread-98)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  An error occurred intialising this step: 
+Error occurred while trying to connect to the database
+
+Connection failed. Verify all connection parameters and confirm that the appropriate driver is installed.
+Cannot open server 'gipsy-sql-srv' requested by the login. Client with IP address '190.97.227.135' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect. ClientConnectionId:1cec5038-2d25-4de4-9c41-60e40e9598bf
+
+
+2025-03-20 23:15:22.226 ERROR <init of Table output.0 (Thread-98)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Error initializing step [Table output]
+2025-03-20 23:15:22.226 ERROR <Thread-93> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Step [Table output.0] failed to initialize!
+2025-03-20 23:15:22.226 ERROR <Thread-93> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Unexpected error rolling back the database connection.
+2025-03-20 23:15:22.226 ERROR <Thread-93> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Unable to get database metadata from this database connection
+
+Error connecting to database [${AZURE_IDB_NAME}]
+
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3121)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:912)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:904)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:625)
+	at org.pentaho.di.trans.Trans.prepareExecution(Trans.java:1272)
+	at org.pentaho.di.ui.spoon.trans.TransGraph$30.run(TransGraph.java:4282)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error connecting to database [${AZURE_IDB_NAME}]
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3115)
+	... 6 more
+
+2025-03-20 23:15:22.227 ERROR <Thread-93> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:15:22.227 ERROR <Thread-93> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:15:26.173 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 23:15:26.178 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 23:15:26.681 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=1003, O=0, R=0, W=1001, U=0, E=0)
+2025-03-20 23:15:26.681 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=725, W=724, U=0, E=0)
+2025-03-20 23:15:32.713 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER]
+2025-03-20 23:15:32.716 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:15:32.717 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:15:32.737 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr : ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=39, U=0, E=0)
+2025-03-20 23:16:03.611 INFO  <Thread-113> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:16:03.616 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:16:03.617 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 23:16:03.617 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:16:03.632 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-03-20 23:16:03.650 INFO  <ETL_CUSTOMER - Row denormaliser> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=39, U=0, E=0)
+2025-03-20 23:16:47.731 INFO  <Thread-122> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:16:47.735 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:16:47.735 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 23:16:47.736 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=40, O=0, R=0, W=39, U=0, E=0)
+2025-03-20 23:16:47.748 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-03-20 23:16:47.762 INFO  <ETL_CUSTOMER - Row denormaliser> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=39, W=1, U=0, E=0)
+2025-03-20 23:17:58.262 INFO  <Thread-132> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:17:58.266 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 23:17:58.271 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:17:58.271 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-03-20 23:17:58.280 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-03-20 23:17:58.302 INFO  <ETL_CUSTOMER - Row denormaliser> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-03-20 23:18:32.249 INFO  <Thread-141> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:18:32.254 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 23:18:32.255 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:18:32.255 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-03-20 23:18:32.261 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-03-20 23:19:36.970 INFO  <Thread-150> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:19:36.981 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 23:19:36.981 ERROR <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Unexpected error
+2025-03-20 23:19:36.981 ERROR <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  org.pentaho.di.core.exception.KettleException: 
+The filename field 'null' could not be found.
+
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.getFilenamesFromPreviousSteps(CsvInput.java:281)
+	at org.pentaho.di.trans.steps.csvinput.CsvInput.processRow(CsvInput.java:96)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-03-20 23:19:36.982 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-03-20 23:19:36.982 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=266, O=0, R=0, W=264, U=0, E=0)
+2025-03-20 23:19:36.982 WARN  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Transformation detected one or more steps with errors.
+2025-03-20 23:19:36.982 WARN  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Transformation is killing the other steps!
+2025-03-20 23:19:36.983 INFO  <ETL_CUSTOMER - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-03-20 23:19:37.046 ERROR <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:19:37.047 ERROR <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:19:37.053 ERROR <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Errors detected!
+2025-03-20 23:19:48.890 INFO  <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Dispatching started for transformation [ETL_CUSTOMER]
+2025-03-20 23:19:48.897 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataCustomer.txt'
+2025-03-20 23:19:48.897 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\Customer.csv'
+2025-03-20 23:19:48.897 INFO  <ETL_CUSTOMER - CSV file input 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-03-20 23:19:48.901 INFO  <ETL_CUSTOMER - CSV file input> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=1378, O=0, R=0, W=1377, U=0, E=0)
+2025-03-20 23:19:49.220 INFO  <ETL_CUSTOMER - Join rows (cartesian product)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_CUSTOMER.ktr]  Finished processing (I=0, O=0, R=1378, W=1377, U=0, E=0)

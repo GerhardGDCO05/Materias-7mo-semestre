@@ -1,0 +1,402 @@
+2025-02-26 10:43:47.580 INFO  <Thread-31> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 10:43:48.316 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 10:43:48.317 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 10:43:58.320 INFO  <Transformation Heartbeat Thread for: ETL_REGISTROS_GENERALES> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Shutting down heartbeat signal for ETL_REGISTROS_GENERALES
+2025-02-26 10:44:24.938 INFO  <Thread-37> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 10:44:25.697 ERROR <init of Execute SQL script.0 (Thread-38)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  An error occurred, processing will be stopped: 
+Couldn't execute SQL: INSERT INTO BDI.Cashier (
+    HQID, LastUpdated, Number, StoreID, ID, Name, Password, FloorLimit, ReturnLimit, CashDrawerNumber, SecurityLevel, 
+    Privileges, EmailAddress, FailedLogonAttempts, DBTimeStamp, MaxOverShortAmount, MaxOverShortPercent, OverShortLimitType, 
+    AutoID, Telephone, PasswordChangedDate, PasswordResetFlag, Inactive, POSTaskpad, SyncGuid)
+SELECT
+    0, '1800-01-01 00:00:00', 'GENERIC', 0, 0, 'CAJERO GENÉRICO', '', 0, 0, 0, 0, 
+    0, '', 0, 0x00, 0, 0, 0, 0, '', '1800-01-01 00:00:00', 0, 0, 0, '00000000-0000-0000-0000-000000000000'
+WHERE NOT EXISTS (SELECT 1 FROM BDI.Cashier WHERE HQID = 0 AND StoreID = 0 AND ID = 0)
+
+Invalid object name 'BDI.Cashier'.
+
+2025-02-26 10:44:25.698 ERROR <init of Execute SQL script.0 (Thread-38)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Error initializing step [Execute SQL script]
+2025-02-26 10:44:25.698 ERROR <Thread-37> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Step [Execute SQL script.0] failed to initialize!
+2025-02-26 10:44:25.698 INFO  <Thread-37> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 10:44:25.699 ERROR <Thread-37> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Errors detected!
+2025-02-26 10:44:25.700 ERROR <Thread-37> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Errors detected!
+2025-02-26 11:01:28.609 INFO  <Thread-43> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:01:29.444 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 11:01:29.444 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:10:10.608 WARN  <Thread-51> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:10:10.610 ERROR <Thread-51> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:10:10.610 ERROR <Thread-51> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:11:28.742 WARN  <Thread-57> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:11:28.742 ERROR <Thread-57> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:11:28.742 ERROR <Thread-57> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:15:43.850 WARN  <Thread-58> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:15:43.850 ERROR <Thread-58> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:15:43.850 ERROR <Thread-58> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:16:02.504 WARN  <Thread-59> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:16:02.504 ERROR <Thread-59> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:16:02.504 ERROR <Thread-59> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:16:54.892 WARN  <Thread-60> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:16:54.892 ERROR <Thread-60> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:16:54.892 ERROR <Thread-60> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:17:36.511 WARN  <Thread-63> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:17:36.511 ERROR <Thread-63> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:17:36.511 ERROR <Thread-63> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:17:50.150 WARN  <Thread-65> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:17:50.150 ERROR <Thread-65> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:17:50.151 ERROR <Thread-65> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:18:04.074 WARN  <Thread-66> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:18:04.074 ERROR <Thread-66> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:18:04.074 ERROR <Thread-66> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:18:19.990 WARN  <Thread-67> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:18:19.991 ERROR <Thread-67> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:18:19.991 ERROR <Thread-67> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:18:54.825 WARN  <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:18:54.825 ERROR <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  A serious error occurred during job execution: 
+Couldn't find starting point in this job.
+
+2025-02-26 11:18:54.825 ERROR <Thread-68> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleJobException: 
+Couldn't find starting point in this job.
+
+	at org.pentaho.di.job.Job.execute(Job.java:503)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:19:44.260 WARN  <Thread-70> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:19:44.263 INFO  <Thread-70> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:19:44.277 INFO  <Thread-70> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:19:44.278 INFO  <Thread-70> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:19:45.054 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 11:19:45.054 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:19:45.056 INFO  <Thread-70> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:19:45.056 WARN  <Thread-70> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:20:23.084 WARN  <Thread-73> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:20:23.085 INFO  <Thread-73> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:20:23.086 ERROR <Thread-73> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. The transformation path "C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr" is invalid, and will not run successfully.
+2025-02-26 11:20:23.086 ERROR <Thread-73> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+The transformation path "C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\ETL_REGISTROS_GENERALES_AZURE.ktr" is invalid, and will not run successfully.
+
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2793)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:20:23.086 INFO  <Thread-73> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:20:23.087 WARN  <Thread-73> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:21:34.361 WARN  <Thread-75> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:21:34.361 INFO  <Thread-75> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:21:34.369 INFO  <Thread-75> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:21:34.370 INFO  <Thread-75> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:21:35.170 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 11:21:35.171 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:21:35.172 INFO  <Thread-75> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:21:35.172 WARN  <Thread-75> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:22:16.880 WARN  <Thread-79> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:22:16.880 INFO  <Thread-79> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:22:16.887 INFO  <Thread-79> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:22:16.888 INFO  <Thread-79> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:22:17.554 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 11:22:17.554 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:22:17.555 INFO  <Thread-79> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:22:17.555 WARN  <Thread-79> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:22:54.529 WARN  <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:22:54.529 INFO  <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:22:54.530 ERROR <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. The transformation path C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr/ETL_REGISTROS_GENERALES_AZURE.ktr is invalid, and will not run successfully.
+2025-02-26 11:22:54.530 ERROR <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+The transformation path C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr/ETL_REGISTROS_GENERALES_AZURE.ktr is invalid, and will not run successfully.
+
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2793)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:22:54.530 INFO  <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:22:54.530 WARN  <Thread-83> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:24:44.953 WARN  <Thread-84> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:24:44.954 INFO  <Thread-84> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:24:44.955 ERROR <Thread-84> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. The transformation path C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr/ETL_REGISTROS_GENERALES_AZURE.ktr is invalid, and will not run successfully.
+2025-02-26 11:24:44.955 ERROR <Thread-84> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+The transformation path C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr/ETL_REGISTROS_GENERALES_AZURE.ktr is invalid, and will not run successfully.
+
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2793)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2025-02-26 11:24:44.955 INFO  <Thread-84> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:24:44.955 WARN  <Thread-84> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:25:17.174 WARN  <Thread-85> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:25:17.175 INFO  <Thread-85> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:25:17.183 INFO  <Thread-85> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:25:17.184 INFO  <Thread-85> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:25:17.951 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 11:25:17.951 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:25:17.952 INFO  <Thread-85> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:25:17.952 WARN  <Thread-85> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:25:53.449 WARN  <Thread-89> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:25:53.450 INFO  <Thread-89> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:25:53.457 INFO  <Thread-89> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:25:53.458 INFO  <Thread-89> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:25:54.132 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 11:25:54.133 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:25:54.134 INFO  <Thread-89> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:25:54.134 WARN  <Thread-89> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:26:19.645 WARN  <Thread-92> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:26:19.646 INFO  <Thread-92> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:26:19.653 INFO  <Thread-92> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:26:19.654 INFO  <Thread-92> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:26:20.322 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished reading query, closing connection.
+2025-02-26 11:26:20.322 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb  C:/Users/joine/OneDrive/Documentos/PROYECTO GIPSY CORP/BDI/ETL's RMH-BDI/ETL_REGISTROS_GENERALES_AZURE.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:26:20.323 INFO  <Thread-92> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:26:20.323 WARN  <Thread-92> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's RMH-BDI\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:30:19.334 WARN  <Thread-99> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:30:19.335 INFO  <Thread-99> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:30:19.340 INFO  <Thread-99> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:30:19.341 INFO  <Thread-99> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb  C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:30:20.192 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb  C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished reading query, closing connection.
+2025-02-26 11:30:20.192 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb  C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\ETL_REGISTROS_GENERALES.ktr]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:30:20.193 INFO  <Thread-99> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:30:20.193 WARN  <Thread-99> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:32:48.483 WARN  <Thread-104> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:32:48.484 INFO  <Thread-104> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:32:48.860 ERROR <Thread-104> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. Error opening/validating the XML file 'https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EjftmbifVN9MiG1gHq7AleEBHnZNryeCZalbAT2VEDf3IwETL_REGISTROS_GENERALES.ktr'!
+Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EjftmbifVN9MiG1gHq7AleEBHnZNryeCZalbAT2VEDf3IwETL_REGISTROS_GENERALES.ktr".
+2025-02-26 11:32:48.861 ERROR <Thread-104> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+Error opening/validating the XML file 'https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EjftmbifVN9MiG1gHq7AleEBHnZNryeCZalbAT2VEDf3IwETL_REGISTROS_GENERALES.ktr'!
+Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EjftmbifVN9MiG1gHq7AleEBHnZNryeCZalbAT2VEDf3IwETL_REGISTROS_GENERALES.ktr".
+
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2800)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EjftmbifVN9MiG1gHq7AleEBHnZNryeCZalbAT2VEDf3IwETL_REGISTROS_GENERALES.ktr".
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getType(AbstractFileObject.java:1384)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.exists(AbstractFileObject.java:967)
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2792)
+	... 7 more
+Caused by: org.apache.commons.vfs2.FileSystemException: HEAD method failed for "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EjftmbifVN9MiG1gHq7AleEBHnZNryeCZalbAT2VEDf3IwETL_REGISTROS_GENERALES.ktr" with HTTP status 403.
+	at org.apache.commons.vfs2.provider.http4.Http4FileObject.doGetType(Http4FileObject.java:110)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getType(AbstractFileObject.java:1378)
+	... 9 more
+
+2025-02-26 11:32:48.861 INFO  <Thread-104> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:32:48.862 WARN  <Thread-104> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:33:46.544 WARN  <Thread-105> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:33:46.544 INFO  <Thread-105> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:33:57.049 ERROR <Thread-105> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. Unable to read file [https://gipsymx-my.sharepoint.com/:u:/g/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw?e=n3BJqH].
+
+Error reading information from input stream
+DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+2025-02-26 11:33:57.050 ERROR <Thread-105> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+Unable to read file [https://gipsymx-my.sharepoint.com/:u:/g/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw?e=n3BJqH].
+
+Error reading information from input stream
+DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+
+
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:587)
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:545)
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2795)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+Caused by: org.pentaho.di.core.exception.KettleXMLException: 
+Error reading information from input stream
+DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:660)
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:574)
+	... 9 more
+Caused by: org.xml.sax.SAXParseException; lineNumber: 2; columnNumber: 10; DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+	at org.apache.xerces.parsers.DOMParser.parse(Unknown Source)
+	at org.apache.xerces.jaxp.DocumentBuilderImpl.parse(Unknown Source)
+	at java.xml/javax.xml.parsers.DocumentBuilder.parse(DocumentBuilder.java:122)
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:637)
+	... 10 more
+
+2025-02-26 11:33:57.050 INFO  <Thread-105> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:33:57.050 WARN  <Thread-105> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:35:16.619 WARN  <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:35:16.620 INFO  <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:35:27.502 ERROR <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. Unable to read file [https://gipsymx-my.sharepoint.com/:u:/g/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw?e=zCQXII].
+
+Error reading information from input stream
+DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+2025-02-26 11:35:27.503 ERROR <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+Unable to read file [https://gipsymx-my.sharepoint.com/:u:/g/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw?e=zCQXII].
+
+Error reading information from input stream
+DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+
+
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:587)
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:545)
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2795)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+Caused by: org.pentaho.di.core.exception.KettleXMLException: 
+Error reading information from input stream
+DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:660)
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:574)
+	... 9 more
+Caused by: org.xml.sax.SAXParseException; lineNumber: 2; columnNumber: 10; DOCTYPE is disallowed when the feature "http://apache.org/xml/features/disallow-doctype-decl" set to true.
+	at org.apache.xerces.parsers.DOMParser.parse(Unknown Source)
+	at org.apache.xerces.jaxp.DocumentBuilderImpl.parse(Unknown Source)
+	at java.xml/javax.xml.parsers.DocumentBuilder.parse(DocumentBuilder.java:122)
+	at org.pentaho.di.core.xml.XMLHandler.loadXMLFile(XMLHandler.java:637)
+	... 10 more
+
+2025-02-26 11:35:27.503 INFO  <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:35:27.503 WARN  <Thread-106> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:36:59.995 WARN  <Thread-107> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:36:59.995 INFO  <Thread-107> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:37:00.439 ERROR <Thread-107> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. Error opening/validating the XML file 'https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw'!
+Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw".
+2025-02-26 11:37:00.439 ERROR <Thread-107> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+Error opening/validating the XML file 'https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw'!
+Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw".
+
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2800)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw".
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getType(AbstractFileObject.java:1384)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.exists(AbstractFileObject.java:967)
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2792)
+	... 7 more
+Caused by: org.apache.commons.vfs2.FileSystemException: HEAD method failed for "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw" with HTTP status 403.
+	at org.apache.commons.vfs2.provider.http4.Http4FileObject.doGetType(Http4FileObject.java:110)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getType(AbstractFileObject.java:1378)
+	... 9 more
+
+2025-02-26 11:37:00.440 INFO  <Thread-107> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:37:00.440 WARN  <Thread-107> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:40:42.218 WARN  <Thread-108> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:40:42.219 INFO  <Thread-108> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:40:42.638 ERROR <Thread-108> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Unable to run job JOB NUEVO. The Transformation has an error. Error opening/validating the XML file 'https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/ETL_REGISTROS_GENERALES.ktr'!
+Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/ETL_REGISTROS_GENERALES.ktr".
+2025-02-26 11:40:42.639 ERROR <Thread-108> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  org.pentaho.di.core.exception.KettleXMLException: 
+Error opening/validating the XML file 'https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/ETL_REGISTROS_GENERALES.ktr'!
+Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/ETL_REGISTROS_GENERALES.ktr".
+
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2800)
+	at org.pentaho.di.base.MetaFileLoaderImpl.getMetaForEntry(MetaFileLoaderImpl.java:165)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.getTransMeta(JobEntryTrans.java:1289)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:714)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+Caused by: org.apache.commons.vfs2.FileSystemException: Could not determine the type of file "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/ETL_REGISTROS_GENERALES.ktr".
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getType(AbstractFileObject.java:1384)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.exists(AbstractFileObject.java:967)
+	at org.pentaho.di.trans.TransMeta.<init>(TransMeta.java:2792)
+	... 7 more
+Caused by: org.apache.commons.vfs2.FileSystemException: HEAD method failed for "https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?SourceUrl=/personal/desarrollo_grupogipsy_com/ETL_REGISTROS_GENERALES.ktr" with HTTP status 403.
+	at org.apache.commons.vfs2.provider.http4.Http4FileObject.doGetType(Http4FileObject.java:110)
+	at org.apache.commons.vfs2.provider.AbstractFileObject.getType(AbstractFileObject.java:1378)
+	... 9 more
+
+2025-02-26 11:40:42.639 INFO  <Thread-108> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[false])
+2025-02-26 11:40:42.639 WARN  <Thread-108> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Job execution finished
+2025-02-26 11:51:36.030 WARN  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Start of job execution
+2025-02-26 11:51:36.031 INFO  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Starting entry [Transformation]
+2025-02-26 11:51:37.051 INFO  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Using run configuration [Pentaho local]
+2025-02-26 11:51:37.052 INFO  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb  https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?share=EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw]  Dispatching started for transformation [ETL_REGISTROS_GENERALES]
+2025-02-26 11:51:38.083 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb  https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?share=EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw]  Finished reading query, closing connection.
+2025-02-26 11:51:38.084 INFO  <ETL_REGISTROS_GENERALES - Execute SQL script> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb  https://gipsymx-my.sharepoint.com/personal/desarrollo_grupogipsy_com/_layouts/15/download.aspx?share=EUBbw-FDmkROtBW2Zn6_bZUBu9yHp4ozkuIiQyjRO6kolw]  Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2025-02-26 11:51:38.086 INFO  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Finished job entry [Transformation] (result=[true])
+2025-02-26 11:51:38.086 WARN  <Thread-111> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\BDI\ETL's BDT-BDI - Copy\JOB NUEVO.kjb]  Job execution finished

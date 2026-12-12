@@ -1,0 +1,568 @@
+2025-04-25 17:39:32.792 INFO  <Thread-27> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 17:39:33.674 INFO  <init of Output.0 (Thread-45)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 17:39:33.824 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-25 17:39:33.824 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 17:39:33.824 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 17:39:34.217 INFO  <ETL_TRANSACTIONEntry - customers> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 17:39:34.431 INFO  <ETL_TRANSACTIONEntry - customers> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=478, O=0, R=0, W=478, U=0, E=0)
+2025-04-25 17:39:34.651 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 17:39:34.812 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=16562, W=0, U=0, E=0)
+2025-04-25 17:39:34.839 INFO  <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=478, W=0, U=0, E=0)
+2025-04-25 17:39:34.853 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=16562, O=0, R=0, W=16562, U=0, E=0)
+2025-04-25 17:39:35.666 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 17:39:36.477 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 17:39:37.306 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 17:39:39.772 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 17:39:40.625 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 17:39:41.427 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 17:39:43.876 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 17:39:44.679 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 17:39:45.513 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 17:39:47.951 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 17:39:48.783 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 17:39:49.498 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 17:39:49.597 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 17:39:50.335 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 17:39:51.145 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 17:40:05.323 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=218672, U=0, E=0)
+2025-04-25 17:45:20.122 INFO  <Thread-80> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 17:45:20.674 INFO  <init of Output.0 (Thread-97)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 17:45:20.892 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 17:45:20.892 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-25 17:45:20.892 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 17:45:21.355 INFO  <ETL_TRANSACTIONEntry - customers> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 17:45:21.509 INFO  <ETL_TRANSACTIONEntry - customers> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=478, O=0, R=0, W=478, U=0, E=0)
+2025-04-25 17:45:21.785 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 17:45:21.995 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=16562, O=0, R=0, W=16562, U=0, E=0)
+2025-04-25 17:45:22.678 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 17:45:23.500 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 17:45:24.311 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 17:45:26.759 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 17:45:27.579 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 17:45:28.383 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 17:45:30.857 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 17:45:31.688 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 17:45:32.504 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 17:45:34.940 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 17:45:35.858 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 17:45:36.557 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 17:45:36.654 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 17:45:37.402 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 17:45:38.184 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 17:45:39.103 ERROR <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Unexpected error
+2025-04-25 17:45:39.104 ERROR <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Error converting data while looking up value
+
+Unexpected conversion error while converting value [[Tipo_Ope] String(32)<binary-string>] to an Integer
+Unable to verify if [[Tipo_Ope] String(32)<binary-string>] is null or not because of an error:java.lang.ClassCastException: class java.lang.String cannot be cast to class [B (java.lang.String and [B are in module java.base of loader 'bootstrap')
+
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.lookupValues(StreamLookup.java:267)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:446)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleValueException: 
+Unexpected conversion error while converting value [[Tipo_Ope] String(32)<binary-string>] to an Integer
+Unable to verify if [[Tipo_Ope] String(32)<binary-string>] is null or not because of an error:java.lang.ClassCastException: class java.lang.String cannot be cast to class [B (java.lang.String and [B are in module java.base of loader 'bootstrap')
+
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2131)
+	at org.pentaho.di.core.row.value.ValueMetaBase.convertDataCompatible(ValueMetaBase.java:3903)
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.lookupValues(StreamLookup.java:265)
+	... 3 more
+Caused by: java.lang.RuntimeException: Unable to verify if [[Tipo_Ope] String(32)<binary-string>] is null or not because of an error:java.lang.ClassCastException: class java.lang.String cannot be cast to class [B (java.lang.String and [B are in module java.base of loader 'bootstrap')
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3621)
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3579)
+	at org.pentaho.di.core.row.value.ValueMetaBase.getInteger(ValueMetaBase.java:2051)
+	... 5 more
+Caused by: java.lang.ClassCastException: class java.lang.String cannot be cast to class [B (java.lang.String and [B are in module java.base of loader 'bootstrap')
+	at org.pentaho.di.core.row.value.ValueMetaBase.isNull(ValueMetaBase.java:3591)
+	... 7 more
+
+2025-04-25 17:45:39.105 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=16563, W=0, U=0, E=1)
+2025-04-25 17:45:39.105 INFO  <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=478, W=0, U=0, E=0)
+2025-04-25 17:45:39.105 WARN  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 17:45:39.105 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=44, U=0, E=0)
+2025-04-25 17:45:39.105 WARN  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 17:45:39.607 ERROR <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 17:45:39.609 ERROR <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 17:45:39.618 ERROR <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:04:51.583 INFO  <Thread-134> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 18:04:59.916 INFO  <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 18:05:12.932 ERROR <init of Update.0 (Thread-176)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  An error occurred, processing will be stopped: 
+Error occurred while trying to connect to the database
+
+Connection failed. Verify all connection parameters and confirm that the appropriate driver is installed.
+Cannot open server 'gipsy-sql-srv' requested by the login. Client with IP address '200.25.47.112' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect. ClientConnectionId:584923dd-4253-463d-9c83-8adad052a4d8
+
+
+2025-04-25 18:05:12.932 ERROR <init of Update.0 (Thread-176)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Error initializing step [Update]
+2025-04-25 18:05:12.933 ERROR <init of Sales.Transaction.0 (Thread-178)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  An error occurred, processing will be stopped: 
+Error occurred while trying to connect to the database
+
+Connection failed. Verify all connection parameters and confirm that the appropriate driver is installed.
+Cannot open server 'gipsy-sql-srv' requested by the login. Client with IP address '200.25.47.112' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect. ClientConnectionId:7e9ad357-886e-4ef0-9087-5c799a5e3f08
+
+
+2025-04-25 18:05:12.933 ERROR <init of Sales.Transaction.0 (Thread-178)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Error initializing step [Sales.Transaction]
+2025-04-25 18:05:12.936 ERROR <init of customers.0 (Thread-165)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  An error occurred, processing will be stopped: 
+Error occurred while trying to connect to the database
+
+Connection failed. Verify all connection parameters and confirm that the appropriate driver is installed.
+Cannot open server 'gipsy-sql-srv' requested by the login. Client with IP address '200.25.47.112' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect. ClientConnectionId:0d2608e0-0156-43e0-aaa7-373c55f68fbe
+
+
+2025-04-25 18:05:12.936 ERROR <init of customers.0 (Thread-165)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Error initializing step [customers]
+2025-04-25 18:05:12.992 ERROR <init of Output.0 (Thread-177)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  An error occurred intialising this step: 
+Error occurred while trying to connect to the database
+
+Connection failed. Verify all connection parameters and confirm that the appropriate driver is installed.
+Cannot open server 'gipsy-sql-srv' requested by the login. Client with IP address '200.25.47.112' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect. ClientConnectionId:5d0405c2-4462-4aef-9641-6c86d87e8b51
+
+
+2025-04-25 18:05:12.993 ERROR <init of Output.0 (Thread-177)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Error initializing step [Output]
+2025-04-25 18:05:12.993 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Step [customers.0] failed to initialize!
+2025-04-25 18:05:12.993 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Step [Update.0] failed to initialize!
+2025-04-25 18:05:12.993 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Step [Output.0] failed to initialize!
+2025-04-25 18:05:12.993 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Step [Sales.Transaction.0] failed to initialize!
+2025-04-25 18:05:12.993 INFO  <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 18:05:12.993 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Unexpected error rolling back the database connection.
+2025-04-25 18:05:12.994 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Unable to get database metadata from this database connection
+
+Error connecting to database [${AZURE_IDB_NAME}]
+
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3121)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:912)
+	at org.pentaho.di.core.database.Database.rollback(Database.java:904)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:625)
+	at org.pentaho.di.trans.Trans.prepareExecution(Trans.java:1272)
+	at org.pentaho.di.ui.spoon.trans.TransGraph$30.run(TransGraph.java:4282)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseException: 
+Error connecting to database [${AZURE_IDB_NAME}]
+
+	at org.pentaho.di.core.database.Database.getDatabaseMetaData(Database.java:3115)
+	... 6 more
+
+2025-04-25 18:05:12.994 INFO  <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 18:05:12.994 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:05:12.995 ERROR <Thread-160> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:05:26.303 INFO  <Thread-186> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 18:05:27.286 INFO  <init of Output.0 (Thread-203)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 18:05:27.478 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 18:05:27.478 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-25 18:05:27.479 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 18:05:28.432 INFO  <ETL_TRANSACTIONEntry - customers> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 18:05:28.825 INFO  <ETL_TRANSACTIONEntry - customers> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=478, O=0, R=0, W=478, U=0, E=0)
+2025-04-25 18:05:29.009 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 18:05:29.134 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 18:05:29.384 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=16562, O=0, R=0, W=16562, U=0, E=0)
+2025-04-25 18:05:29.914 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:05:30.695 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:05:33.084 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 18:05:33.882 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:05:34.670 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:05:37.041 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 18:05:37.823 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:05:38.599 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:05:41.011 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 18:05:41.809 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:05:42.498 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 18:05:42.594 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:05:43.307 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:05:44.076 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:05:44.960 ERROR <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Unexpected error
+2025-04-25 18:05:44.960 ERROR <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [[CustomerID]] not found in row [[0], [0], [0], [Not Comments], [0], [AAAAAAAA], [0], [0], [0], [0], [0], [00000000-0000-0000-0000-000000000000], [N], [ 000000000018.00], [ 000000000024.04], [902], [3], [3], [14174], [ 000000000024.04], [ 000000000000100.], [99], [1], [3], [ 000000000000.00], [2023-01-01 00:00:00], [ 00000000000000000000000000000049.00], [3]]
+
+	at org.pentaho.di.trans.steps.streamlookup.StreamLookup.processRow(StreamLookup.java:419)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-25 18:05:44.960 INFO  <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=479, W=0, U=0, E=1)
+2025-04-25 18:05:44.960 WARN  <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 18:05:44.960 WARN  <ETL_TRANSACTIONEntry - Existing Accounts 2> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 18:05:44.961 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=47, U=0, E=0)
+2025-04-25 18:05:44.961 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=16566, W=4, U=0, E=0)
+2025-04-25 18:05:45.460 ERROR <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:05:45.460 ERROR <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:05:45.466 ERROR <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:08:31.686 INFO  <Thread-237> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 18:08:33.012 INFO  <init of Output.0 (Thread-252)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 18:08:33.211 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 18:08:33.211 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-25 18:08:33.211 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 18:08:34.811 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 18:08:34.889 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 18:08:35.183 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=16562, O=0, R=0, W=16562, U=0, E=0)
+2025-04-25 18:08:35.693 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:08:36.479 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:08:38.855 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 18:08:39.652 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:08:40.436 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:08:42.794 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 18:08:43.574 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:08:44.349 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:08:46.699 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 18:08:47.476 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:08:48.162 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 18:08:48.258 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:08:48.956 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:08:49.719 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:08:52.563 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:08:55.398 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:08:58.230 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:09:01.077 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:09:03.200 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=218672, U=0, E=0)
+2025-04-25 18:09:03.231 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=235234, W=218672, U=0, E=0)
+2025-04-25 18:14:21.369 INFO  <Thread-294> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 18:14:22.399 INFO  <init of Output.0 (Thread-312)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 18:14:22.611 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 18:14:22.612 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransaction.csv'
+2025-04-25 18:14:22.612 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 18:14:24.169 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 18:14:24.279 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 18:14:24.541 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=16562, O=0, R=0, W=16562, U=0, E=0)
+2025-04-25 18:14:25.079 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:14:25.864 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:14:28.236 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 18:14:29.021 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:14:29.810 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:14:32.198 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 18:14:32.986 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:14:33.768 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:14:36.155 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 18:14:36.952 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:14:37.637 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 18:14:37.733 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:14:38.461 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:14:39.220 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:14:42.071 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:14:43.036 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 50000
+2025-04-25 18:14:44.945 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:14:45.903 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 100000
+2025-04-25 18:14:47.813 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:14:48.788 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 150000
+2025-04-25 18:14:50.697 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:14:51.646 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 200000
+2025-04-25 18:14:52.869 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=235234, W=218672, U=0, E=0)
+2025-04-25 18:14:52.871 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=218672, U=0, E=0)
+2025-04-25 18:14:52.942 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Unexpected error
+2025-04-25 18:14:52.942 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [SalesTax] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:281)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-25 18:14:52.943 INFO  <ETL_TRANSACTIONEntry - Unique rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=326, W=324, U=0, E=0)
+2025-04-25 18:14:52.943 INFO  <ETL_TRANSACTIONEntry - Filter rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-25 18:14:52.943 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=4391, U=0, E=0)
+2025-04-25 18:14:52.943 INFO  <ETL_TRANSACTIONEntry - Registros Nuevos> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-25 18:14:53.554 INFO  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-25 18:14:53.556 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:14:53.560 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:14:53.565 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:14:53.588 WARN  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 18:14:53.588 WARN  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 18:25:12.982 INFO  <ModalContext> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry]
+2025-04-25 18:25:12.993 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransactionEntry.csv'
+2025-04-25 18:25:12.993 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 18:25:13.024 INFO  <C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry - dummy> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr : ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)
+2025-04-25 18:25:23.383 INFO  <Thread-344> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 18:25:24.707 INFO  <init of Output.0 (Thread-362)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 18:25:24.913 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 18:25:24.913 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransactionEntry.csv'
+2025-04-25 18:25:24.914 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 18:25:26.504 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 18:25:26.580 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 18:25:26.882 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=16562, O=0, R=0, W=16562, U=0, E=0)
+2025-04-25 18:25:27.398 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:25:28.204 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:25:30.628 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 18:25:31.437 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:25:32.231 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:25:34.660 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 18:25:35.454 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:25:36.246 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:25:38.646 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 18:25:39.444 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:25:40.143 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 18:25:40.241 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:25:40.950 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:25:41.708 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 18:25:44.552 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 18:25:45.485 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 50000
+2025-04-25 18:25:47.393 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 18:25:48.351 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 100000
+2025-04-25 18:25:50.234 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 18:25:51.180 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 150000
+2025-04-25 18:25:53.068 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 18:25:54.011 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 200000
+2025-04-25 18:25:55.247 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=235234, W=218672, U=0, E=0)
+2025-04-25 18:25:55.247 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=218672, U=0, E=0)
+2025-04-25 18:25:55.331 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Unexpected error
+2025-04-25 18:25:55.332 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Field [ShipToID] is required and couldn't be found!
+
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:281)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-25 18:25:55.332 INFO  <ETL_TRANSACTIONEntry - Unique rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=439, W=437, U=0, E=0)
+2025-04-25 18:25:55.332 INFO  <ETL_TRANSACTIONEntry - Filter rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=16, W=15, U=0, E=0)
+2025-04-25 18:25:55.332 INFO  <ETL_TRANSACTIONEntry - Registros Nuevos> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=2, W=1, U=0, E=0)
+2025-04-25 18:25:55.332 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=3653, U=0, E=0)
+2025-04-25 18:25:55.910 INFO  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-25 18:25:55.910 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:25:55.911 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:25:55.917 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 18:25:55.937 WARN  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 18:25:55.937 WARN  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 19:01:58.204 INFO  <Thread-23> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 19:01:59.780 INFO  <init of Output.0 (Thread-41)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 19:02:01.198 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 19:02:01.202 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransactionEntry.csv'
+2025-04-25 19:02:01.202 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 19:02:02.761 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 19:02:03.028 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 19:02:03.147 INFO  <ETL_TRANSACTIONEntry - Sales.Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=16562, O=0, R=0, W=16562, U=0, E=0)
+2025-04-25 19:02:03.853 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:02:04.644 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:02:07.093 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 19:02:07.904 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:02:08.708 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:02:11.141 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 19:02:11.932 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:02:12.718 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:02:15.118 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 19:02:15.938 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:02:16.782 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 19:02:16.891 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:02:17.794 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:02:18.742 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:02:22.092 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:02:23.145 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 50000
+2025-04-25 19:02:25.235 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:02:26.287 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 100000
+2025-04-25 19:02:28.372 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:02:29.431 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 150000
+2025-04-25 19:02:31.558 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:02:32.644 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 200000
+2025-04-25 19:02:33.958 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=235234, W=218672, U=0, E=0)
+2025-04-25 19:02:33.959 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=218672, U=0, E=0)
+2025-04-25 19:02:34.291 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Error in step, asking everyone to stop because of:
+2025-04-25 19:02:34.291 ERROR <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+Entry to update with following key could not be found: [1], [N], [ 00000000000000000000000000000040.00]
+
+	at org.pentaho.di.trans.steps.update.Update.lookupValues(Update.java:131)
+	at org.pentaho.di.trans.steps.update.Update.processRow(Update.java:319)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-25 19:02:34.293 INFO  <ETL_TRANSACTIONEntry - Registros Nuevos> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=12200, W=12200, U=0, E=0)
+2025-04-25 19:02:34.308 INFO  <ETL_TRANSACTIONEntry - Unique rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=32203, W=32202, U=0, E=0)
+2025-04-25 19:02:34.308 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=42204, U=0, E=0)
+2025-04-25 19:02:34.339 INFO  <ETL_TRANSACTIONEntry - Filter rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=22201, W=22201, U=0, E=0)
+2025-04-25 19:02:34.913 INFO  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=1, O=0, R=1, W=0, U=0, E=1)
+2025-04-25 19:02:34.913 WARN  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 19:02:34.914 WARN  <ETL_TRANSACTIONEntry - Update> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 19:02:36.527 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Because of an error, this step can't continue: 
+2025-04-25 19:02:36.528 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [TransactionEntry].
+Errors encountered (first 10):
+
+
+Error updating batch
+Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-25 19:02:37.103 INFO  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=9, R=10, W=0, U=0, E=1)
+2025-04-25 19:02:37.105 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:02:37.106 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:02:37.123 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:02:37.139 WARN  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 19:02:37.139 WARN  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 19:08:06.497 INFO  <Thread-66> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 19:08:07.821 INFO  <init of Output.0 (Thread-84)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 19:08:09.252 ERROR <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  No lookup step specified.
+2025-04-25 19:08:09.252 ERROR <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Unable to read data from lookup-stream.
+2025-04-25 19:08:09.253 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=0, W=0, U=0, E=1)
+2025-04-25 19:08:09.253 WARN  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 19:08:09.253 WARN  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 19:08:09.254 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 19:08:09.254 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransactionEntry.csv'
+2025-04-25 19:08:09.254 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-04-25 19:08:09.254 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=0, U=0, E=0)
+2025-04-25 19:08:09.440 INFO  <ETL_TRANSACTIONEntry - Sales.TransactionEntry> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 19:08:09.831 ERROR <ETL_TRANSACTIONEntry - Sales.TransactionEntry> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:08:09.833 ERROR <ETL_TRANSACTIONEntry - Sales.TransactionEntry> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:08:09.848 ERROR <ETL_TRANSACTIONEntry - Sales.TransactionEntry> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:08:22.541 INFO  <Thread-106> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 19:08:23.615 INFO  <init of Output.0 (Thread-124)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 19:08:23.813 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 19:08:23.813 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransactionEntry.csv'
+2025-04-25 19:08:23.814 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 19:08:24.000 INFO  <ETL_TRANSACTIONEntry - Sales.TransactionEntry> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 19:08:25.498 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 19:08:26.306 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:08:27.102 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:08:29.516 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 19:08:30.304 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:08:31.101 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:08:33.516 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 19:08:33.828 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=134027, W=134027, U=0, E=0)
+2025-04-25 19:08:33.828 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=143922, W=143922, U=0, E=0)
+2025-04-25 19:08:33.828 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=124028, W=0, U=0, E=0)
+2025-04-25 19:08:33.891 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=153924, O=0, R=0, W=153923, U=0, E=0)
+2025-04-25 19:08:36.331 INFO  <Thread-145> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 19:08:37.329 INFO  <init of Output.0 (Thread-163)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 19:08:37.607 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransactionEntry.csv'
+2025-04-25 19:08:37.607 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 19:08:37.607 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 19:08:37.787 INFO  <ETL_TRANSACTIONEntry - Sales.TransactionEntry> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 19:08:39.222 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 19:08:40.026 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:08:40.809 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:08:43.195 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 19:08:43.990 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:08:44.781 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:08:47.166 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 19:08:47.963 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:08:48.747 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:08:51.172 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 19:08:51.968 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:08:52.673 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 19:08:52.770 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:08:53.508 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:08:54.312 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:08:58.100 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:08:58.105 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 50000
+2025-04-25 19:09:00.990 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:09:00.996 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 100000
+2025-04-25 19:09:03.841 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:09:03.847 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 150000
+2025-04-25 19:09:06.718 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:09:06.726 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 200000
+2025-04-25 19:09:07.951 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=218672, U=0, E=0)
+2025-04-25 19:09:07.955 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:09:10.304 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Because of an error, this step can't continue: 
+2025-04-25 19:09:10.304 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [TransactionEntry].
+Errors encountered (first 10):
+
+
+Error updating batch
+Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-25 19:09:10.313 INFO  <ETL_TRANSACTIONEntry - Filter rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=20012, W=20012, U=0, E=0)
+2025-04-25 19:09:10.328 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=40015, U=0, E=0)
+2025-04-25 19:09:10.328 INFO  <ETL_TRANSACTIONEntry - Unique rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=30014, W=30013, U=0, E=0)
+2025-04-25 19:09:10.328 INFO  <ETL_TRANSACTIONEntry - Registros Nuevos> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=10011, W=10011, U=0, E=0)
+2025-04-25 19:09:10.867 INFO  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=9, R=10, W=0, U=0, E=1)
+2025-04-25 19:09:10.869 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:09:10.869 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:09:10.878 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:09:10.898 WARN  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 19:09:10.898 WARN  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!
+2025-04-25 19:11:28.214 INFO  <Thread-187> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Dispatching started for transformation [ETL_TRANSACTIONEntry]
+2025-04-25 19:11:29.542 INFO  <init of Output.0 (Thread-205)> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Connected to database [AZURE_IDB] (commit=10)
+2025-04-25 19:11:29.749 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:/Users/joine/OneDrive - Gipsy/BDI/ETL/ETL's SAI18/TransactionEntry.csv'
+2025-04-25 19:11:29.750 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Header row skipped in file 'C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\metadataTransactionEntry.csv'
+2025-04-25 19:11:29.750 INFO  <ETL_TRANSACTIONEntry - CSV missing fields and its metadata> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=2, O=0, R=0, W=1, U=0, E=0)
+2025-04-25 19:11:29.946 INFO  <ETL_TRANSACTIONEntry - Sales.TransactionEntry> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished reading query, closing connection
+2025-04-25 19:11:31.401 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 50000
+2025-04-25 19:11:32.254 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:11:33.032 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:11:35.413 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 100000
+2025-04-25 19:11:36.198 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:11:36.980 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:11:39.387 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 150000
+2025-04-25 19:11:40.183 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:11:40.968 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:11:43.369 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Line number : 200000
+2025-04-25 19:11:44.153 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:11:44.830 INFO  <ETL_TRANSACTIONEntry - CSV Input - Transaction> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=218673, O=0, R=0, W=218672, U=0, E=0)
+2025-04-25 19:11:44.926 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:11:45.639 INFO  <ETL_TRANSACTIONEntry - Select values 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:11:46.402 INFO  <ETL_TRANSACTIONEntry - Select values 2 3> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:11:50.214 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 50000
+2025-04-25 19:11:50.221 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 50000
+2025-04-25 19:11:53.089 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 100000
+2025-04-25 19:11:53.094 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 100000
+2025-04-25 19:11:56.021 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 150000
+2025-04-25 19:11:56.026 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 150000
+2025-04-25 19:11:58.924 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  linenr 200000
+2025-04-25 19:11:58.932 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Linenr 200000
+2025-04-25 19:12:00.163 INFO  <ETL_TRANSACTIONEntry - Cartesian product> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218673, W=218672, U=0, E=0)
+2025-04-25 19:12:00.164 INFO  <ETL_TRANSACTIONEntry - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=218672, U=0, E=0)
+2025-04-25 19:12:02.541 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Because of an error, this step can't continue: 
+2025-04-25 19:12:02.541 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [TransactionEntry].
+Errors encountered (first 10):
+
+
+Error updating batch
+Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Implicit conversion from data type nvarchar to binary is not allowed. Use the CONVERT function to run this query.
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-25 19:12:02.566 INFO  <ETL_TRANSACTIONEntry - Registros Nuevos> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=10011, W=10011, U=0, E=0)
+2025-04-25 19:12:02.566 INFO  <ETL_TRANSACTIONEntry - Filter rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=20012, W=20012, U=0, E=0)
+2025-04-25 19:12:02.582 INFO  <ETL_TRANSACTIONEntry - Unique rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=30014, W=30013, U=0, E=0)
+2025-04-25 19:12:02.582 INFO  <ETL_TRANSACTIONEntry - Sort rows> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=0, R=218672, W=40015, U=0, E=0)
+2025-04-25 19:12:03.105 INFO  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Finished processing (I=0, O=9, R=10, W=0, U=0, E=1)
+2025-04-25 19:12:03.106 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:12:03.106 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:12:03.106 ERROR <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Errors detected!
+2025-04-25 19:12:03.140 WARN  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation detected one or more steps with errors.
+2025-04-25 19:12:03.140 WARN  <ETL_TRANSACTIONEntry - Output> [C:\Users\joine\OneDrive - Gipsy\BDI\ETL\ETL's SAI18\ETL_TRANSACTIONEntry.ktr]  Transformation is killing the other steps!

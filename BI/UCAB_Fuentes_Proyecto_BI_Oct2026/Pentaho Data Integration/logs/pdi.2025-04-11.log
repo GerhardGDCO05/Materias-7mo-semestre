@@ -1,0 +1,270 @@
+2025-04-11 13:06:43.590 INFO  <Thread-25> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-04-11 13:06:44.646 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-40)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-11 13:06:44.909 INFO  <ETL_CargaDimensiones - cashflow.Motion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:06:44.909 INFO  <ETL_CargaDimensiones - cashflow.Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:06:44.913 INFO  <ETL_CargaDimensiones - cashflow.Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:06:44.918 INFO  <ETL_CargaDimensiones - cashflow.Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:06:45.049 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:06:45.158 INFO  <ETL_CargaDimensiones - cashflow.Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=12, O=0, R=0, W=12, U=0, E=0)
+2025-04-11 13:06:45.158 INFO  <ETL_CargaDimensiones - cashflow.Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=256, O=0, R=0, W=256, U=0, E=0)
+2025-04-11 13:06:45.158 INFO  <ETL_CargaDimensiones - cashflow.Motion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-04-11 13:06:45.158 INFO  <ETL_CargaDimensiones - cashflow.Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=69, O=0, R=0, W=69, U=0, E=0)
+2025-04-11 13:06:45.165 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:06:45.171 INFO  <ETL_CargaDimensiones - Select Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:06:45.176 INFO  <ETL_CargaDimensiones - Observation IS NOT NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:06:45.213 INFO  <ETL_CargaDimensiones - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=5352, W=2760, U=0, E=0)
+2025-04-11 13:06:45.214 INFO  <ETL_CargaDimensiones - Join on MotionID> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=71, W=69, U=0, E=0)
+2025-04-11 13:06:45.218 INFO  <ETL_CargaDimensiones - Registros para update> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=2760, W=0, U=0, E=0)
+2025-04-11 13:06:45.218 INFO  <ETL_CargaDimensiones - Delete Field MotionIDinConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=69, W=69, U=0, E=0)
+2025-04-11 13:06:45.244 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=2592, O=0, R=0, W=2592, U=0, E=0)
+2025-04-11 13:06:45.358 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=2760, O=0, R=0, W=2760, U=0, E=0)
+2025-04-11 13:06:46.496 INFO  <ETL_CargaDimensiones - Insert / update DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=12, O=0, R=12, W=12, U=0, E=0)
+2025-04-11 13:06:52.117 INFO  <ETL_CargaDimensiones - Insert / update DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=69, O=0, R=69, W=69, U=0, E=0)
+2025-04-11 13:07:16.268 INFO  <ETL_CargaDimensiones - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=256, O=0, R=256, W=256, U=0, E=0)
+2025-04-11 13:08:04.455 INFO  <Thread-63> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Dispatching started for transformation [ETL_CargaDimensiones]
+2025-04-11 13:08:04.932 INFO  <init of Output DWcashflow.DimObservation.0 (Thread-78)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-04-11 13:08:06.205 INFO  <ETL_CargaDimensiones - cashflow.Motion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:06.206 INFO  <ETL_CargaDimensiones - cashflow.Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:06.206 INFO  <ETL_CargaDimensiones - cashflow.Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:06.209 INFO  <ETL_CargaDimensiones - cashflow.Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:06.405 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:06.406 INFO  <ETL_CargaDimensiones - cashflow.Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=256, O=0, R=0, W=256, U=0, E=0)
+2025-04-11 13:08:06.406 INFO  <ETL_CargaDimensiones - cashflow.Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=12, O=0, R=0, W=12, U=0, E=0)
+2025-04-11 13:08:06.406 INFO  <ETL_CargaDimensiones - cashflow.Motion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=2, O=0, R=0, W=2, U=0, E=0)
+2025-04-11 13:08:06.406 INFO  <ETL_CargaDimensiones - cashflow.Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=69, O=0, R=0, W=69, U=0, E=0)
+2025-04-11 13:08:06.530 INFO  <ETL_CargaDimensiones - Join on MotionID> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=71, W=69, U=0, E=0)
+2025-04-11 13:08:06.532 INFO  <ETL_CargaDimensiones - Delete Field MotionIDinConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=69, W=69, U=0, E=0)
+2025-04-11 13:08:06.664 INFO  <ETL_CargaDimensiones - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=2592, O=0, R=0, W=2592, U=0, E=0)
+2025-04-11 13:08:07.547 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:07.554 INFO  <ETL_CargaDimensiones - Select Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:08:07.557 INFO  <ETL_CargaDimensiones - Observation IS NOT NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:08:07.566 INFO  <ETL_CargaDimensiones - Existing Accounts> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=5352, W=2760, U=0, E=0)
+2025-04-11 13:08:07.599 INFO  <ETL_CargaDimensiones - Registros para update> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=0, O=0, R=2760, W=0, U=0, E=0)
+2025-04-11 13:08:07.695 INFO  <ETL_CargaDimensiones - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=2760, O=0, R=0, W=2760, U=0, E=0)
+2025-04-11 13:08:07.695 INFO  <ETL_CargaDimensiones - Insert / update DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=12, O=0, R=12, W=12, U=0, E=0)
+2025-04-11 13:08:13.546 INFO  <ETL_CargaDimensiones - Insert / update DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=69, O=0, R=69, W=69, U=0, E=0)
+2025-04-11 13:08:32.736 INFO  <ETL_CargaDimensiones - Insert / update DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_CargaDimensiones.ktr]  Finished processing (I=256, O=0, R=256, W=256, U=0, E=0)
+2025-04-11 13:08:50.961 INFO  <Thread-106> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_FactOperation]
+2025-04-11 13:08:51.449 INFO  <init of FactOperation.0 (Thread-122)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-11 13:08:52.852 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:52.858 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:52.867 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:53.083 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=69, O=0, R=0, W=69, U=0, E=0)
+2025-04-11 13:08:53.083 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:53.111 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=12, O=0, R=0, W=12, U=0, E=0)
+2025-04-11 13:08:53.127 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=256, O=0, R=0, W=256, U=0, E=0)
+2025-04-11 13:08:53.320 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:53.324 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2592, O=0, R=0, W=2592, U=0, E=0)
+2025-04-11 13:08:53.325 INFO  <ETL_FactOperation - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:08:53.331 INFO  <ETL_FactOperation - Look Up SK Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=5352, W=2760, U=0, E=0)
+2025-04-11 13:08:53.335 INFO  <ETL_FactOperation - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2829, W=2760, U=0, E=0)
+2025-04-11 13:08:53.339 INFO  <ETL_FactOperation - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3016, W=2760, U=0, E=0)
+2025-04-11 13:08:53.344 INFO  <ETL_FactOperation - Look Up SK Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2772, W=2760, U=0, E=0)
+2025-04-11 13:08:53.543 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2760, O=0, R=0, W=2760, U=0, E=0)
+2025-04-11 13:08:53.777 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:08:53.978 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=5000, O=0, R=0, W=5000, U=0, E=0)
+2025-04-11 13:08:53.985 INFO  <ETL_FactOperation - Look Up SK Time> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=7760, W=2760, U=0, E=0)
+2025-04-11 13:08:54.017 INFO  <ETL_FactOperation - Select values> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:09:04.741 ERROR <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Because of an error, this step can't continue: 
+2025-04-11 13:09:04.742 ERROR <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [FactOperation].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-11 13:09:04.743 INFO  <ETL_FactOperation - For Update> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=106, W=106, U=0, E=0)
+2025-04-11 13:09:05.032 INFO  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=99, R=100, W=0, U=0, E=1)
+2025-04-11 13:09:05.032 INFO  <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=107, O=0, R=107, W=106, U=0, E=0)
+2025-04-11 13:09:05.032 WARN  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-04-11 13:09:05.033 WARN  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-04-11 13:09:05.365 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:09:05.367 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:09:05.380 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:17:52.244 INFO  <Thread-143> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_FactOperation]
+2025-04-11 13:17:54.664 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:17:54.669 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:17:55.006 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=12, O=0, R=0, W=12, U=0, E=0)
+2025-04-11 13:17:55.007 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=256, O=0, R=0, W=256, U=0, E=0)
+2025-04-11 13:17:55.009 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:17:55.065 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:17:55.069 INFO  <ETL_FactOperation - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:17:55.220 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=69, O=0, R=0, W=69, U=0, E=0)
+2025-04-11 13:17:55.451 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2760, O=0, R=0, W=2760, U=0, E=0)
+2025-04-11 13:17:55.504 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:17:55.734 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=5000, O=0, R=0, W=5000, U=0, E=0)
+2025-04-11 13:17:55.901 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:17:56.119 INFO  <ETL_FactOperation - Look Up SK Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=5352, W=2760, U=0, E=0)
+2025-04-11 13:17:56.124 INFO  <ETL_FactOperation - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2829, W=2760, U=0, E=0)
+2025-04-11 13:17:56.125 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2592, O=0, R=0, W=2592, U=0, E=0)
+2025-04-11 13:17:56.127 INFO  <ETL_FactOperation - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3016, W=2760, U=0, E=0)
+2025-04-11 13:17:56.141 INFO  <ETL_FactOperation - Look Up SK Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2772, W=2760, U=0, E=0)
+2025-04-11 13:17:56.151 INFO  <ETL_FactOperation - Look Up SK Time> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=7760, W=2760, U=0, E=0)
+2025-04-11 13:17:56.183 INFO  <ETL_FactOperation - Select values> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:17:56.389 ERROR <ETL_FactOperation - New row> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Unexpected error
+2025-04-11 13:17:56.389 ERROR <ETL_FactOperation - New row> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleException: 
+Step [FactOperation] is invalid as target.
+
+	at org.pentaho.di.trans.steps.filterrows.FilterRows.processRow(FilterRows.java:100)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2025-04-11 13:17:56.389 INFO  <ETL_FactOperation - New row> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)
+2025-04-11 13:17:56.389 WARN  <ETL_FactOperation - New row> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-04-11 13:17:56.389 WARN  <ETL_FactOperation - New row> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-04-11 13:17:56.700 INFO  <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2, O=0, R=2, W=1, U=0, E=0)
+2025-04-11 13:17:56.812 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:17:56.812 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:17:56.865 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:20:43.661 INFO  <Thread-178> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_FactOperation]
+2025-04-11 13:20:44.404 INFO  <init of FactOperation.0 (Thread-194)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-11 13:20:45.878 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:20:45.878 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:20:45.879 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:20:46.311 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=256, O=0, R=0, W=256, U=0, E=0)
+2025-04-11 13:20:46.311 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=69, O=0, R=0, W=69, U=0, E=0)
+2025-04-11 13:20:46.312 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=12, O=0, R=0, W=12, U=0, E=0)
+2025-04-11 13:20:46.312 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:20:46.449 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:20:46.468 INFO  <ETL_FactOperation - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:20:46.482 INFO  <ETL_FactOperation - Look Up SK Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=5352, W=2760, U=0, E=0)
+2025-04-11 13:20:46.486 INFO  <ETL_FactOperation - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2829, W=2760, U=0, E=0)
+2025-04-11 13:20:46.490 INFO  <ETL_FactOperation - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3016, W=2760, U=0, E=0)
+2025-04-11 13:20:46.493 INFO  <ETL_FactOperation - Look Up SK Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2772, W=2760, U=0, E=0)
+2025-04-11 13:20:46.580 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2592, O=0, R=0, W=2592, U=0, E=0)
+2025-04-11 13:20:46.631 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:20:46.678 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2760, O=0, R=0, W=2760, U=0, E=0)
+2025-04-11 13:20:46.837 INFO  <ETL_FactOperation - Look Up SK Time> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=7760, W=2760, U=0, E=0)
+2025-04-11 13:20:46.837 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=5000, O=0, R=0, W=5000, U=0, E=0)
+2025-04-11 13:20:46.869 INFO  <ETL_FactOperation - Select values> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:20:58.568 ERROR <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Because of an error, this step can't continue: 
+2025-04-11 13:20:58.570 ERROR <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [FactOperation].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-11 13:20:58.573 INFO  <ETL_FactOperation - New row> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=106, W=106, U=0, E=0)
+2025-04-11 13:20:58.852 INFO  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=99, R=100, W=0, U=0, E=1)
+2025-04-11 13:20:58.852 INFO  <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=107, O=0, R=107, W=106, U=0, E=0)
+2025-04-11 13:20:58.852 WARN  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-04-11 13:20:58.862 WARN  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-04-11 13:20:59.193 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:20:59.196 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:21:01.744 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:21:31.794 INFO  <Thread-217> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_FactOperation]
+2025-04-11 13:21:32.553 INFO  <init of FactOperation.0 (Thread-233)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-11 13:21:33.913 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:21:33.922 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:21:33.922 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:21:34.234 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=256, O=0, R=0, W=256, U=0, E=0)
+2025-04-11 13:21:34.236 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:21:34.238 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=69, O=0, R=0, W=69, U=0, E=0)
+2025-04-11 13:21:34.238 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=12, O=0, R=0, W=12, U=0, E=0)
+2025-04-11 13:21:34.370 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:21:34.375 INFO  <ETL_FactOperation - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:21:34.399 INFO  <ETL_FactOperation - Look Up SK Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=5352, W=2760, U=0, E=0)
+2025-04-11 13:21:34.402 INFO  <ETL_FactOperation - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2829, W=2760, U=0, E=0)
+2025-04-11 13:21:34.407 INFO  <ETL_FactOperation - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3016, W=2760, U=0, E=0)
+2025-04-11 13:21:34.410 INFO  <ETL_FactOperation - Look Up SK Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2772, W=2760, U=0, E=0)
+2025-04-11 13:21:34.486 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:21:34.534 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2592, O=0, R=0, W=2592, U=0, E=0)
+2025-04-11 13:21:34.559 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2760, O=0, R=0, W=2760, U=0, E=0)
+2025-04-11 13:21:34.651 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=5000, O=0, R=0, W=5000, U=0, E=0)
+2025-04-11 13:21:34.652 INFO  <ETL_FactOperation - Look Up SK Time> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=7760, W=2760, U=0, E=0)
+2025-04-11 13:21:34.659 INFO  <ETL_FactOperation - Select values> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:21:46.176 ERROR <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Because of an error, this step can't continue: 
+2025-04-11 13:21:46.177 ERROR <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [FactOperation].
+Errors encountered (first 10):
+
+
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Violation of PRIMARY KEY constraint 'PK_FactOperation'. Cannot insert duplicate key in object 'DWcashflow.FactOperation'. The duplicate key value is (4, 157, 16, 1988, 1).
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeBatch(SQLServerPreparedStatement.java:2273)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+
+2025-04-11 13:21:46.193 INFO  <ETL_FactOperation - New row> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=107, W=107, U=0, E=0)
+2025-04-11 13:21:46.525 INFO  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=99, R=100, W=0, U=0, E=1)
+2025-04-11 13:21:46.525 INFO  <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=108, O=0, R=108, W=107, U=0, E=0)
+2025-04-11 13:21:46.525 WARN  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation detected one or more steps with errors.
+2025-04-11 13:21:46.539 WARN  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Transformation is killing the other steps!
+2025-04-11 13:21:46.874 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:21:46.876 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:21:46.903 ERROR <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Errors detected!
+2025-04-11 13:26:01.035 INFO  <Thread-259> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Dispatching started for transformation [ETL_FactOperation]
+2025-04-11 13:26:01.798 INFO  <init of FactOperation.0 (Thread-275)> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Connected to database [AZURE_IDB] (commit=100)
+2025-04-11 13:26:03.206 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:26:03.206 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:26:03.209 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:26:03.554 INFO  <ETL_FactOperation - DWcashflow.DimConcept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=69, O=0, R=0, W=69, U=0, E=0)
+2025-04-11 13:26:03.554 INFO  <ETL_FactOperation - DWcashflow.DimStore> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=12, O=0, R=0, W=12, U=0, E=0)
+2025-04-11 13:26:03.555 INFO  <ETL_FactOperation - DWcashflow.DimBeneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=256, O=0, R=0, W=256, U=0, E=0)
+2025-04-11 13:26:03.555 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:26:03.632 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:26:03.635 INFO  <ETL_FactOperation - If Observation IS NULL> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:26:03.714 INFO  <ETL_FactOperation - DWcashflow.DimObservation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2592, O=0, R=0, W=2592, U=0, E=0)
+2025-04-11 13:26:03.723 INFO  <ETL_FactOperation - Look Up SK Observation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=5352, W=2760, U=0, E=0)
+2025-04-11 13:26:03.729 INFO  <ETL_FactOperation - Look Up SK Concept> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2829, W=2760, U=0, E=0)
+2025-04-11 13:26:03.734 INFO  <ETL_FactOperation - Look Up SK Beneficiary> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=3016, W=2760, U=0, E=0)
+2025-04-11 13:26:03.738 INFO  <ETL_FactOperation - Look Up SK Store> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2772, W=2760, U=0, E=0)
+2025-04-11 13:26:03.809 INFO  <ETL_FactOperation - cashflow."Operation"> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2760, O=0, R=0, W=2760, U=0, E=0)
+2025-04-11 13:26:05.901 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished reading query, closing connection
+2025-04-11 13:26:06.100 INFO  <ETL_FactOperation - DWcashflow.DimTime> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=5000, O=0, R=0, W=5000, U=0, E=0)
+2025-04-11 13:26:06.108 INFO  <ETL_FactOperation - Look Up SK Time> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=7760, W=2760, U=0, E=0)
+2025-04-11 13:26:06.139 INFO  <ETL_FactOperation - Select values> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:31:05.274 INFO  <ETL_FactOperation - New rows> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=0, R=2760, W=1, U=0, E=0)
+2025-04-11 13:31:05.410 INFO  <ETL_FactOperation - Database lookup FactOperatiion> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=2759, O=0, R=2760, W=2760, U=0, E=0)
+2025-04-11 13:31:05.819 INFO  <ETL_FactOperation - FactOperation> [C:\Users\joine\OneDrive - Gipsy\CASHFLOW\ETL\ETL's Dimensional (BDI AZURE TO DW AZURE)\ETL_FactOperation.ktr]  Finished processing (I=0, O=1, R=1, W=1, U=0, E=0)

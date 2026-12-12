@@ -1,0 +1,35 @@
+2025-03-13 08:53:14.631 INFO  <Thread-21> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Dispatching started for transformation [carga]
+2025-03-13 08:53:15.584 INFO  <init of Output.0 (Thread-44)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-13 08:53:15.915 INFO  <carga - Main.Stores 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished reading query, closing connection
+2025-03-13 08:53:15.919 INFO  <carga - Main.SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished reading query, closing connection
+2025-03-13 08:53:15.920 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=6, W=12, U=0, E=0)
+2025-03-13 08:53:15.926 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=34, W=68, U=0, E=0)
+2025-03-13 08:53:16.075 INFO  <carga - Fuzzy match EMPRESA-Store> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=6, W=0, U=0, E=0)
+2025-03-13 08:53:16.080 INFO  <carga - Main.SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-13 08:53:16.085 INFO  <carga - Fuzzy match VENDEDOR-SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=34, W=0, U=0, E=0)
+2025-03-13 08:53:16.105 INFO  <carga - Main.Stores 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-13 08:53:16.400 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished reading query, closing connection
+2025-03-13 08:53:16.405 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=4729, W=9458, U=0, E=0)
+2025-03-13 08:53:16.524 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-13 08:53:16.564 INFO  <carga - Fuzzy match CLIENTE- Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=4729, W=0, U=0, E=0)
+2025-03-13 08:53:16.567 INFO  <carga - Lookup Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=4729, W=0, U=0, E=0)
+2025-03-13 08:53:16.571 INFO  <carga - LookUp SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=34, W=0, U=0, E=0)
+2025-03-13 08:53:16.575 INFO  <carga - Lookup Store> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=6, W=0, U=0, E=0)
+2025-03-13 08:53:32.279 INFO  <Thread-70> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Dispatching started for transformation [carga]
+2025-03-13 08:53:32.676 INFO  <init of Output.0 (Thread-93)> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Connected to database [AZURE_IDB] (commit=1000)
+2025-03-13 08:53:32.921 INFO  <carga - Main.SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished reading query, closing connection
+2025-03-13 08:53:32.926 INFO  <carga - String operations 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=34, W=68, U=0, E=0)
+2025-03-13 08:53:32.934 INFO  <carga - Main.Stores 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished reading query, closing connection
+2025-03-13 08:53:32.938 INFO  <carga - String operations 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=6, W=12, U=0, E=0)
+2025-03-13 08:53:33.047 INFO  <carga - Main.SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=34, O=0, R=0, W=34, U=0, E=0)
+2025-03-13 08:53:33.100 INFO  <carga - Main.Stores 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=6, O=0, R=0, W=6, U=0, E=0)
+2025-03-13 08:53:33.110 INFO  <carga - Fuzzy match EMPRESA-Store> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=6, W=0, U=0, E=0)
+2025-03-13 08:53:33.117 INFO  <carga - Fuzzy match VENDEDOR-SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=34, W=0, U=0, E=0)
+2025-03-13 08:53:33.591 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished reading query, closing connection
+2025-03-13 08:53:33.596 INFO  <carga - String operations 2 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=4729, W=9458, U=0, E=0)
+2025-03-13 08:53:33.714 INFO  <carga - Table input 2 2> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=4729, O=0, R=0, W=4729, U=0, E=0)
+2025-03-13 08:53:33.814 INFO  <carga - Fuzzy match CLIENTE- Main.Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=4729, W=0, U=0, E=0)
+2025-03-13 08:53:33.844 INFO  <carga - Lookup Customer> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=4729, W=0, U=0, E=0)
+2025-03-13 08:53:33.860 INFO  <carga - LookUp SalesRep> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=34, W=0, U=0, E=0)
+2025-03-13 08:53:33.875 INFO  <carga - Lookup Store> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr]  Finished processing (I=0, O=0, R=6, W=0, U=0, E=0)
+2025-03-13 08:53:42.444 INFO  <ModalContext> [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr : carga.ktr]  Dispatching started for transformation [C:\Users\joine\OneDrive\Documentos\PROYECTO GIPSY CORP\RECIBO\ETL's\carga - Copy.ktr : carga]
